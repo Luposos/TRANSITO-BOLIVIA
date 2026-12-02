@@ -48,15 +48,34 @@ TARGET_LABELS = {
 st.markdown(
     """
     <style>
+      :root {color-scheme:light;}
+      .stApp, [data-testid="stAppViewContainer"] {background-color:#f4f7fb; color:#172b4d;}
       .block-container {padding-top:1.6rem; padding-bottom:2.4rem; max-width:1550px;}
-      [data-testid="stSidebar"] {border-right:1px solid #dce5ee;}
+      [data-testid="stSidebar"] {background-color:#eef3f8; color:#172b4d; border-right:1px solid #dce5ee;}
+      [data-testid="stSidebar"] [data-testid="stRadio"] label {font-weight:600; color:#203b5b;}
+      .stMarkdown p, .stMarkdown li, .stText, [data-testid="stCaptionContainer"] {color:#34495e;}
+      [data-testid="stCaptionContainer"] {color:#52657d!important;}
       [data-testid="stMetric"] {background:#fff; border:1px solid #dce5ee;
         padding:15px 18px; border-radius:14px; box-shadow:0 3px 12px rgba(23,43,77,.055);}
       [data-testid="stMetricLabel"] {color:#52657d;}
       [data-testid="stMetricValue"] {color:#172b4d;}
       [data-testid="stDataFrame"] {border:1px solid #dce5ee; border-radius:10px;}
+      [data-testid="stDataFrame"] *, [data-testid="stTable"] * {color:#172b4d;}
+      div[data-baseweb="select"] > div {background:#fff; color:#172b4d; border-color:#bdcbd9;}
+      div[data-baseweb="select"] * {color:#172b4d;}
+      [data-testid="stTextInput"] input, [data-testid="stNumberInput"] input {background:#fff; color:#172b4d;}
+      [data-testid="stDownloadButton"] button, [data-testid="stButton"] button {color:#17354d;}
       h1 {letter-spacing:-.035em; color:#172b4d;}
       h2, h3 {color:#203b5b;}
+      .hero {background:linear-gradient(120deg,#102b46 0%,#176b78 100%); color:#fff;
+        border-radius:22px; padding:30px 34px; margin:4px 0 22px;}
+      .hero-kicker {text-transform:uppercase; letter-spacing:.14em; font-size:.76rem;
+        font-weight:700; color:#a6e4de; margin:0 0 9px;}
+      .hero h1 {color:#fff!important; font-size:2.45rem; margin:.1rem 0 .55rem;}
+      .hero p {color:#e4f1f5; font-size:1.06rem; max-width:1000px; margin:0; line-height:1.65;}
+      .step-card {background:#f5f8fb; border:1px solid #e0e9f0; border-radius:14px;
+        padding:15px 16px; min-height:123px; color:#203b5b;}
+      .step-card strong {color:#176b78;}
     </style>
     """,
     unsafe_allow_html=True,
@@ -452,29 +471,80 @@ def cargar_clases_accidente(departamento: str, year_range: tuple[int, int]) -> p
 
 
 with st.sidebar:
-    st.title("Tránsito Bolivia")
+    st.markdown("## 🚗 Tránsito Bolivia")
+    st.caption("Presentación interactiva del proyecto")
+    st.divider()
     seccion = st.radio(
-        "Sección",
-        ["Inicio", "Preparación y calidad", "Explorar CSV", "Modelos", "Storytelling", "Dashboard ejecutivo"],
+        "Recorrido del proyecto",
+        ["Inicio", "Preparación y calidad", "Explorar CSV", "Modelos", "Storytelling", "Dashboard ejecutivo", "Conclusiones"],
         label_visibility="collapsed",
     )
-    st.caption("INE · análisis de parque y seguridad vial")
+    st.divider()
+    st.caption("**Fuente principal**  \nInstituto Nacional de Estadística (INE) · registros de la Policía Boliviana")
+    st.caption("**Cobertura**  \nBolivia y sus nueve departamentos")
 
 
 if seccion == "Inicio":
-    titulo_principal("Problema, relevancia y pregunta de análisis")
     history = cargar_series_nacionales()
     park = history.get("Parque automotor", pd.DataFrame())
     accidents = history.get("Accidentes", pd.DataFrame())
     injuries = history.get("Personas heridas", pd.DataFrame())
     deaths = history.get("Personas muertas", pd.DataFrame())
 
-    st.title("¿Cómo cambia la seguridad vial mientras crece el parque automotor?")
     st.markdown(
-        "El parque vehicular boliviano creció con fuerza, pero el número de vehículos por sí solo no explica "
-        "cuántos accidentes ocurren ni cuán graves son. Este proyecto reúne las series del INE para describir "
-        "esa evolución, comparar departamentos y construir escenarios de 2025 a 2030."
+        "<section class='hero'><div class='hero-kicker'>Análisis de datos · Bolivia</div>"
+        "<h1>Parque automotor y seguridad vial</h1>"
+        "<p>¿Qué patrones temporales y territoriales relacionan el crecimiento de los vehículos con los accidentes, "
+        "las personas heridas y fallecidas, y otros indicadores viales? Esta presentación recorre los datos del INE, "
+        "su preparación, los modelos exploratorios y el dashboard.</p></section>",
+        unsafe_allow_html=True,
     )
+    st.markdown("## Objetivos del proyecto")
+    st.markdown(
+        "<div class='step-card'><strong>Objetivo general</strong><br>"
+        "Analizar los patrones temporales y territoriales que relacionan el crecimiento del parque automotor "
+        "con los indicadores de seguridad vial en Bolivia, y presentar escenarios exploratorios para 2025–2030.</div>",
+        unsafe_allow_html=True,
+    )
+    objective_cols = st.columns(2)
+    objective_items = [
+        "Describir la evolución y distribución departamental del parque automotor y de los indicadores viales.",
+        "Explorar la asociación entre el crecimiento vehicular, los accidentes, las víctimas y las infracciones.",
+        "Construir modelos y proyecciones con los registros históricos disponibles.",
+        "Evaluar el desempeño de los modelos y comunicar sus resultados y limitaciones.",
+    ]
+    with objective_cols[0]:
+        for item in objective_items[:2]:
+            st.markdown(f"- {item}")
+    with objective_cols[1]:
+        for item in objective_items[2:]:
+            st.markdown(f"- {item}")
+
+    overview = st.columns(2)
+    with overview[0], st.container(border=True):
+        st.markdown("### El análisis")
+        st.write("Se organizan series históricas del INE, se comparan tendencias y se exploran asociaciones con regresión lineal.")
+    with overview[1], st.container(border=True):
+        st.markdown("### El resultado")
+        st.write("Un dashboard permite consultar datos, preparación, validación y escenarios con filtros por indicador y territorio.")
+
+    st.markdown("### Recorrido de la presentación")
+    journey = st.columns(7)
+    journey_items = [
+        ("1. Objetivos", "Propósito del análisis"),
+        ("2. Problema", "Pregunta y relevancia"),
+        ("3. Datos", "Cobertura y fuentes"),
+        ("4. Preparación", "Calidad y transformaciones"),
+        ("5. Modelos", "Escenarios y métricas"),
+        ("6. Dashboard", "Exploración interactiva"),
+        ("7. Conclusiones", "Síntesis y límites"),
+    ]
+    for col, (heading, detail) in zip(journey, journey_items):
+        with col:
+            st.markdown(f"<div class='step-card'><strong>{heading}</strong><br>{detail}</div>", unsafe_allow_html=True)
+    st.caption("Avanza por las secciones desde el menú lateral. Las pestañas de exploración y modelos permiten profundizar en cada tema.")
+
+    st.markdown("### Indicadores destacados")
     cards = st.columns(4)
     park_extremes = comparar_extremos(park, 2003, 2024) if not park.empty else None
     accident_extremes = comparar_extremos(accidents, 2008, 2024) if not accidents.empty else None
@@ -488,21 +558,30 @@ if seccion == "Inicio":
     if death_extremes:
         cards[3].metric("Personas muertas · 2024", f"{death_extremes[1]:,.0f}", f"{(death_extremes[1]/death_extremes[0]-1)*100:+.1f}% desde 2008")
 
-    problem_col, value_col = st.columns(2)
+    problem_col, value_col = st.columns([1.05, 1])
     with problem_col:
         st.subheader("El problema concreto")
         st.write("Autoridades y ciudadanía necesitan entender si el aumento de vehículos coincide con cambios en accidentes, lesiones y muertes, y dónde se concentran esos cambios.")
         st.info("Pregunta guía: ¿qué patrones temporales y territoriales relacionan el crecimiento del parque con los resultados de seguridad vial en Bolivia?")
     with value_col:
-        st.subheader("Por qué estos datos aportan valor")
-        st.write("Los cuadros del INE aportan series anuales por departamento, servicio, clase de vehículo, tipo de accidente y situación de víctimas. Esa combinación permite observar magnitudes, cambios y diferencias territoriales que un dato nacional aislado ocultaría.")
-        st.warning("Las series cuentan vehículos y hechos registrados; no incluyen kilómetros recorridos, exposición al tránsito ni cambios de registro. El análisis muestra asociación y escenarios, no demuestra causalidad.")
+        st.subheader("Qué permiten responder los datos")
+        st.write("Los cuadros del INE reúnen parque por departamento y características del vehículo, accidentes por clase, víctimas, infracciones y robos. La app permite recorrer tendencias, distribuciones y diferencias territoriales en lugar de limitarse a una cifra nacional.")
+        st.warning("Son conteos administrativos: no incluyen kilómetros recorridos ni exposición efectiva al tránsito. Los modelos exploran asociaciones y escenarios; no demuestran causalidad.")
 
     st.subheader("Una lectura conjunta de las tendencias")
     st.caption("Índice para comparar magnitudes distintas: primer dato común, 2008 = 100. No representa tasas de riesgo.")
     grafico_indice(indice_series(history), 390)
     st.markdown("**Alcance temporal:** parque automotor, 2003–2024; accidentes y víctimas, 2008–2024; infracciones, 2004–2024; robos, según serie publicada por el INE.")
     st.markdown("**Fuentes:** cuadros estadísticos del Instituto Nacional de Estadística (INE) compartidos para este proyecto. Los periodos difieren entre indicadores y se indican en cada conjunto.")
+    with st.expander("Cómo leer esta presentación"):
+        st.markdown(
+            "- **Preparación y calidad:** origen de los CSV, cobertura, valores ausentes, duplicados y diagnóstico exploratorio.\n"
+            "- **Explorar CSV:** tendencias y desgloses con filas disponibles para consulta y descarga.\n"
+            "- **Modelos:** proyecciones exploratorias 2025–2030 y métricas del periodo de validación.\n"
+            "- **Storytelling:** una síntesis de la evidencia en tres estructuras narrativas.\n"
+            "- **Dashboard ejecutivo:** resumen nacional, comparación departamental y seguimiento operativo.\n"
+            "- **Conclusiones:** síntesis de tendencias, alcance de los modelos y límites del análisis."
+        )
 
 elif seccion == "Preparación y calidad":
     titulo_principal("Cómo se prepararon y exploraron los datos")
@@ -838,7 +917,8 @@ elif seccion == "Storytelling":
         st.subheader("STAR · Situación, tarea, acción, resultado")
         a, b = st.columns([1, 1.2])
         with a:
-            st.markdown("**Situación**  \nEl registro de vehículos se expande y los resultados viales tienen trayectorias distintas. Entre 2003 y 2024, el total del parque pasó de **443.888** a **2.583.283**.")
+            park_text = f"Entre {park_change[2]} y {park_change[3]}, el total registrado pasó de **{park_change[0]:,.0f}** a **{park_change[1]:,.0f}** vehículos." if park_change else "La serie del parque permite observar su evolución histórica."
+            st.markdown(f"**Situación**  \nEl registro de vehículos se expande y los resultados viales pueden seguir trayectorias diferentes. {park_text}")
             st.markdown("**Tarea**  \nDescribir cómo evolucionan accidentes, lesiones y muertes, e identificar diferencias territoriales que merecen atención.")
             st.markdown("**Acción**  \nSe homologaron años y departamentos, se separaron totales de desgloses y se compararon tendencias nacionales y departamentales. La regresión se evaluó con un bloque temporal reservado.")
             accident_text = f"Los accidentes registrados cambiaron {((accident_change[1]/accident_change[0]-1)*100):+.1f}% entre 2008 y 2024." if accident_change else "La serie de accidentes no está disponible."
@@ -857,7 +937,7 @@ elif seccion == "Storytelling":
             ("Hasta que un día", "Apareció una pregunta pública: ¿el crecimiento del número de vehículos coincide con más accidentes o con consecuencias más graves?"),
             ("Por eso", "Se reunieron accidentes, víctimas, infracciones, robos y desgloses del parque con claves anuales y geográficas comunes."),
             ("Por eso", "Se exploraron las tendencias, se cuidó no sumar los totales junto con sus componentes y se probaron regresiones con validación temporal."),
-            ("Hasta que finalmente", "Las series mostraron trayectorias diferentes: los accidentes registrados bajaron en el periodo comparable, mientras heridas y muertes aumentaron. La respuesta requiere mirar frecuencia, gravedad y territorio por separado."),
+            ("Hasta que finalmente", f"{accident_text} {injury_text} La lectura requiere mirar frecuencia, gravedad y territorio por separado."),
         ]
         for i in range(0, len(pixar_steps), 2):
             cols = st.columns(2)
@@ -889,7 +969,7 @@ elif seccion == "Storytelling":
         grafico_indice(index_data, 370)
         st.info("La siguiente etapa del análisis debe incorporar exposición al tránsito (por ejemplo, kilómetros recorridos) y contexto de vías y fiscalización para explicar mejor las diferencias.")
 
-else:
+elif seccion == "Dashboard ejecutivo":
     titulo_principal("Dashboard por nivel de decisión")
     dashboard_levels = {
         "Gerencial · decisión grupal": "Vista nacional para reconocer tendencias y orientar prioridades generales.",
@@ -1040,3 +1120,48 @@ else:
 
     st.divider()
     st.caption("Filtros activos cambian con el nivel de decisión. Para ver el tablero completo, deja el periodo entero, todos los departamentos y selecciona el nivel gerencial.")
+
+else:
+    titulo_principal("Conclusiones del proyecto")
+    history = cargar_series_nacionales()
+    park_change = comparar_extremos(history.get("Parque automotor", pd.DataFrame()), 2003, 2024)
+    accident_change = comparar_extremos(history.get("Accidentes", pd.DataFrame()), 2008, 2024)
+    injury_change = comparar_extremos(history.get("Personas heridas", pd.DataFrame()), 2008, 2024)
+    death_change = comparar_extremos(history.get("Personas muertas", pd.DataFrame()), 2008, 2024)
+
+    st.markdown(
+        "<section class='hero'><div class='hero-kicker'>Cierre de la presentación</div>"
+        "<h1>¿Qué aprendimos de los datos?</h1>"
+        "<p>La evidencia permite describir cómo evolucionan el parque automotor y los indicadores viales, "
+        "comparar territorios y plantear escenarios. Su interpretación debe considerar la cobertura y las "
+        "limitaciones de los registros administrativos.</p></section>",
+        unsafe_allow_html=True,
+    )
+
+    st.markdown("### Cambios observados en las series disponibles")
+    conclusion_cards = st.columns(4)
+    for col, label, change in zip(
+        conclusion_cards,
+        ["Parque automotor", "Accidentes", "Personas heridas", "Personas muertas"],
+        [park_change, accident_change, injury_change, death_change],
+    ):
+        if change:
+            pct = (change[1] / change[0] - 1) * 100 if change[0] else float("nan")
+            col.metric(label, f"{change[1]:,.0f}", f"{pct:+.1f}% · {change[2]}–{change[3]}")
+        else:
+            col.metric(label, "Sin serie disponible")
+
+    conclusion_cols = st.columns(3)
+    with conclusion_cols[0], st.container(border=True):
+        st.markdown("### 1 · Los registros se pueden integrar")
+        st.write("La organización de los cuadros en CSV facilita consultar tendencias y desgloses por año, departamento e indicador, conservando la referencia a los datos de origen.")
+    with conclusion_cols[1], st.container(border=True):
+        st.markdown("### 2 · Los indicadores deben leerse por separado")
+        st.write("Accidentes, lesiones y muertes describen dimensiones distintas. Sus conteos pueden presentar trayectorias diferentes y conviene analizarlos junto con las características territoriales.")
+    with conclusion_cols[2], st.container(border=True):
+        st.markdown("### 3 · Los modelos orientan la exploración")
+        st.write("Las regresiones y proyecciones resumen patrones históricos; no prueban que el aumento del parque cause cambios en los hechos de tránsito.")
+
+    st.subheader("Alcance y próximos pasos")
+    st.info("Las fuentes no miden kilómetros recorridos, horas de circulación, flujo vial ni condiciones de la infraestructura. Las proyecciones 2025–2030 son escenarios exploratorios. Para fortalecer el análisis se recomienda ampliar las series, revisar cambios de registro e incorporar variables de exposición al tránsito.")
+    st.caption("Los cambios porcentuales se calculan con el primer y último año disponible dentro del periodo indicado; las coberturas pueden variar entre indicadores.")
