@@ -1,0 +1,341 @@
+﻿anio,departamento,variable_objetivo,categoria_objetivo,nivel_registro,valor_objetivo,unidad,parque_automotor_departamento,parque_particular,parque_publico,parque_oficial,parque_automotor_bolivia,fila_origen_excel,archivo_origen
+2008,Bolivia,personas_heridas,Personas heridas,total_nacional,13309,personas,,,,,842857,8,3080302.xlsx
+2009,Bolivia,personas_heridas,Personas heridas,total_nacional,12934,personas,,,,,905870,8,3080302.xlsx
+2010,Bolivia,personas_heridas,Personas heridas,total_nacional,13673,personas,,,,,961228,8,3080302.xlsx
+2011,Bolivia,personas_heridas,Personas heridas,total_nacional,15077,personas,,,,,1082984,8,3080302.xlsx
+2012,Bolivia,personas_heridas,Personas heridas,total_nacional,16747,personas,,,,,1206751,8,3080302.xlsx
+2013,Bolivia,personas_heridas,Personas heridas,total_nacional,17204,personas,,,,,1326833,8,3080302.xlsx
+2014,Bolivia,personas_heridas,Personas heridas,total_nacional,15362,personas,,,,,1456428,8,3080302.xlsx
+2015,Bolivia,personas_heridas,Personas heridas,total_nacional,15574,personas,,,,,1574552,8,3080302.xlsx
+2016,Bolivia,personas_heridas,Personas heridas,total_nacional,15431,personas,,,,,1711003,8,3080302.xlsx
+2017,Bolivia,personas_heridas,Personas heridas,total_nacional,15091,personas,,,,,1800354,8,3080302.xlsx
+2018,Bolivia,personas_heridas,Personas heridas,total_nacional,13446,personas,,,,,1910127,8,3080302.xlsx
+2019,Bolivia,personas_heridas,Personas heridas,total_nacional,14998,personas,,,,,2013400,8,3080302.xlsx
+2020,Bolivia,personas_heridas,Personas heridas,total_nacional,10224,personas,,,,,2109117,8,3080302.xlsx
+2021,Bolivia,personas_heridas,Personas heridas,total_nacional,11156,personas,,,,,2226662,8,3080302.xlsx
+2022,Bolivia,personas_heridas,Personas heridas,total_nacional,13799,personas,,,,,2346392,8,3080302.xlsx
+2023,Bolivia,personas_heridas,Personas heridas,total_nacional,15051,personas,,,,,2470622,8,3080302.xlsx
+2024,Bolivia,personas_heridas,Personas heridas,total_nacional,15817,personas,,,,,2583283,8,3080302.xlsx
+2008,Bolivia,personas_muertas,Personas muertas,total_nacional,1248,personas,,,,,842857,9,3080302.xlsx
+2009,Bolivia,personas_muertas,Personas muertas,total_nacional,973,personas,,,,,905870,9,3080302.xlsx
+2010,Bolivia,personas_muertas,Personas muertas,total_nacional,1294,personas,,,,,961228,9,3080302.xlsx
+2011,Bolivia,personas_muertas,Personas muertas,total_nacional,1335,personas,,,,,1082984,9,3080302.xlsx
+2012,Bolivia,personas_muertas,Personas muertas,total_nacional,1557,personas,,,,,1206751,9,3080302.xlsx
+2013,Bolivia,personas_muertas,Personas muertas,total_nacional,1848,personas,,,,,1326833,9,3080302.xlsx
+2014,Bolivia,personas_muertas,Personas muertas,total_nacional,1581,personas,,,,,1456428,9,3080302.xlsx
+2015,Bolivia,personas_muertas,Personas muertas,total_nacional,1300,personas,,,,,1574552,9,3080302.xlsx
+2016,Bolivia,personas_muertas,Personas muertas,total_nacional,1259,personas,,,,,1711003,9,3080302.xlsx
+2017,Bolivia,personas_muertas,Personas muertas,total_nacional,1226,personas,,,,,1800354,9,3080302.xlsx
+2018,Bolivia,personas_muertas,Personas muertas,total_nacional,1139,personas,,,,,1910127,9,3080302.xlsx
+2019,Bolivia,personas_muertas,Personas muertas,total_nacional,1201,personas,,,,,2013400,9,3080302.xlsx
+2020,Bolivia,personas_muertas,Personas muertas,total_nacional,1022,personas,,,,,2109117,9,3080302.xlsx
+2021,Bolivia,personas_muertas,Personas muertas,total_nacional,1325,personas,,,,,2226662,9,3080302.xlsx
+2022,Bolivia,personas_muertas,Personas muertas,total_nacional,1467,personas,,,,,2346392,9,3080302.xlsx
+2023,Bolivia,personas_muertas,Personas muertas,total_nacional,1515,personas,,,,,2470622,9,3080302.xlsx
+2024,Bolivia,personas_muertas,Personas muertas,total_nacional,1748,personas,,,,,2583283,9,3080302.xlsx
+2008,Chuquisaca,personas_heridas,Personas heridas,total_departamento,588,personas,32811,29089,3045,677,842857,12,3080302.xlsx
+2009,Chuquisaca,personas_heridas,Personas heridas,total_departamento,486,personas,35970,31880,3298,792,905870,12,3080302.xlsx
+2010,Chuquisaca,personas_heridas,Personas heridas,total_departamento,554,personas,38591,34144,3619,828,961228,12,3080302.xlsx
+2011,Chuquisaca,personas_heridas,Personas heridas,total_departamento,535,personas,43274,38778,3563,933,1082984,12,3080302.xlsx
+2012,Chuquisaca,personas_heridas,Personas heridas,total_departamento,705,personas,47094,42193,3761,1140,1206751,12,3080302.xlsx
+2013,Chuquisaca,personas_heridas,Personas heridas,total_departamento,596,personas,52541,47219,3994,1328,1326833,12,3080302.xlsx
+2014,Chuquisaca,personas_heridas,Personas heridas,total_departamento,639,personas,56896,51258,4078,1560,1456428,12,3080302.xlsx
+2015,Chuquisaca,personas_heridas,Personas heridas,total_departamento,661,personas,62202,56377,4152,1673,1574552,12,3080302.xlsx
+2016,Chuquisaca,personas_heridas,Personas heridas,total_departamento,446,personas,67021,61049,4227,1745,1711003,12,3080302.xlsx
+2017,Chuquisaca,personas_heridas,Personas heridas,total_departamento,534,personas,70480,64485,4196,1799,1800354,12,3080302.xlsx
+2018,Chuquisaca,personas_heridas,Personas heridas,total_departamento,329,personas,74245,68167,4253,1825,1910127,12,3080302.xlsx
+2019,Chuquisaca,personas_heridas,Personas heridas,total_departamento,343,personas,78195,72084,4250,1861,2013400,12,3080302.xlsx
+2020,Chuquisaca,personas_heridas,Personas heridas,total_departamento,300,personas,80971,74794,4288,1889,2109117,12,3080302.xlsx
+2021,Chuquisaca,personas_heridas,Personas heridas,total_departamento,363,personas,84473,78299,4215,1959,2226662,12,3080302.xlsx
+2022,Chuquisaca,personas_heridas,Personas heridas,total_departamento,452,personas,88504,82397,4101,2006,2346392,12,3080302.xlsx
+2023,Chuquisaca,personas_heridas,Personas heridas,total_departamento,463,personas,92190,86078,4049,2063,2470622,12,3080302.xlsx
+2024,Chuquisaca,personas_heridas,Personas heridas,total_departamento,612,personas,95921,89824,4008,2089,2583283,12,3080302.xlsx
+2008,Chuquisaca,personas_muertas,Personas muertas,total_departamento,21,personas,32811,29089,3045,677,842857,13,3080302.xlsx
+2009,Chuquisaca,personas_muertas,Personas muertas,total_departamento,32,personas,35970,31880,3298,792,905870,13,3080302.xlsx
+2010,Chuquisaca,personas_muertas,Personas muertas,total_departamento,39,personas,38591,34144,3619,828,961228,13,3080302.xlsx
+2011,Chuquisaca,personas_muertas,Personas muertas,total_departamento,44,personas,43274,38778,3563,933,1082984,13,3080302.xlsx
+2012,Chuquisaca,personas_muertas,Personas muertas,total_departamento,67,personas,47094,42193,3761,1140,1206751,13,3080302.xlsx
+2013,Chuquisaca,personas_muertas,Personas muertas,total_departamento,80,personas,52541,47219,3994,1328,1326833,13,3080302.xlsx
+2014,Chuquisaca,personas_muertas,Personas muertas,total_departamento,72,personas,56896,51258,4078,1560,1456428,13,3080302.xlsx
+2015,Chuquisaca,personas_muertas,Personas muertas,total_departamento,64,personas,62202,56377,4152,1673,1574552,13,3080302.xlsx
+2016,Chuquisaca,personas_muertas,Personas muertas,total_departamento,39,personas,67021,61049,4227,1745,1711003,13,3080302.xlsx
+2017,Chuquisaca,personas_muertas,Personas muertas,total_departamento,36,personas,70480,64485,4196,1799,1800354,13,3080302.xlsx
+2018,Chuquisaca,personas_muertas,Personas muertas,total_departamento,22,personas,74245,68167,4253,1825,1910127,13,3080302.xlsx
+2019,Chuquisaca,personas_muertas,Personas muertas,total_departamento,22,personas,78195,72084,4250,1861,2013400,13,3080302.xlsx
+2020,Chuquisaca,personas_muertas,Personas muertas,total_departamento,26,personas,80971,74794,4288,1889,2109117,13,3080302.xlsx
+2021,Chuquisaca,personas_muertas,Personas muertas,total_departamento,39,personas,84473,78299,4215,1959,2226662,13,3080302.xlsx
+2022,Chuquisaca,personas_muertas,Personas muertas,total_departamento,69,personas,88504,82397,4101,2006,2346392,13,3080302.xlsx
+2023,Chuquisaca,personas_muertas,Personas muertas,total_departamento,65,personas,92190,86078,4049,2063,2470622,13,3080302.xlsx
+2024,Chuquisaca,personas_muertas,Personas muertas,total_departamento,88,personas,95921,89824,4008,2089,2583283,13,3080302.xlsx
+2008,La Paz,personas_heridas,Personas heridas,total_departamento,5591,personas,224252,201153,18424,4675,842857,16,3080302.xlsx
+2009,La Paz,personas_heridas,Personas heridas,total_departamento,5126,personas,235742,211589,18892,5261,905870,16,3080302.xlsx
+2010,La Paz,personas_heridas,Personas heridas,total_departamento,4874,personas,248490,223386,19387,5717,961228,16,3080302.xlsx
+2011,La Paz,personas_heridas,Personas heridas,total_departamento,5960,personas,275087,241141,27431,6515,1082984,16,3080302.xlsx
+2012,La Paz,personas_heridas,Personas heridas,total_departamento,6036,personas,302742,273261,20772,8709,1206751,16,3080302.xlsx
+2013,La Paz,personas_heridas,Personas heridas,total_departamento,6113,personas,331089,303213,17678,10198,1326833,16,3080302.xlsx
+2014,La Paz,personas_heridas,Personas heridas,total_departamento,4373,personas,358015,328197,18224,11594,1456428,16,3080302.xlsx
+2015,La Paz,personas_heridas,Personas heridas,total_departamento,4311,personas,380862,350299,18332,12231,1574552,16,3080302.xlsx
+2016,La Paz,personas_heridas,Personas heridas,total_departamento,4766,personas,407621,375144,19311,13166,1711003,16,3080302.xlsx
+2017,La Paz,personas_heridas,Personas heridas,total_departamento,4663,personas,427922,403771,10523,13628,1800354,16,3080302.xlsx
+2018,La Paz,personas_heridas,Personas heridas,total_departamento,4083,personas,449945,425032,10853,14060,1910127,16,3080302.xlsx
+2019,La Paz,personas_heridas,Personas heridas,total_departamento,3869,personas,471873,445835,11612,14426,2013400,16,3080302.xlsx
+2020,La Paz,personas_heridas,Personas heridas,total_departamento,1983,personas,493878,463761,15443,14674,2109117,16,3080302.xlsx
+2021,La Paz,personas_heridas,Personas heridas,total_departamento,3041,personas,517277,486523,15908,14846,2226662,16,3080302.xlsx
+2022,La Paz,personas_heridas,Personas heridas,total_departamento,3713,personas,538623,506823,16495,15305,2346392,16,3080302.xlsx
+2023,La Paz,personas_heridas,Personas heridas,total_departamento,3714,personas,560217,528185,16391,15641,2470622,16,3080302.xlsx
+2024,La Paz,personas_heridas,Personas heridas,total_departamento,4122,personas,579504,546653,17014,15837,2583283,16,3080302.xlsx
+2008,La Paz,personas_muertas,Personas muertas,total_departamento,341,personas,224252,201153,18424,4675,842857,17,3080302.xlsx
+2009,La Paz,personas_muertas,Personas muertas,total_departamento,284,personas,235742,211589,18892,5261,905870,17,3080302.xlsx
+2010,La Paz,personas_muertas,Personas muertas,total_departamento,396,personas,248490,223386,19387,5717,961228,17,3080302.xlsx
+2011,La Paz,personas_muertas,Personas muertas,total_departamento,516,personas,275087,241141,27431,6515,1082984,17,3080302.xlsx
+2012,La Paz,personas_muertas,Personas muertas,total_departamento,500,personas,302742,273261,20772,8709,1206751,17,3080302.xlsx
+2013,La Paz,personas_muertas,Personas muertas,total_departamento,579,personas,331089,303213,17678,10198,1326833,17,3080302.xlsx
+2014,La Paz,personas_muertas,Personas muertas,total_departamento,364,personas,358015,328197,18224,11594,1456428,17,3080302.xlsx
+2015,La Paz,personas_muertas,Personas muertas,total_departamento,438,personas,380862,350299,18332,12231,1574552,17,3080302.xlsx
+2016,La Paz,personas_muertas,Personas muertas,total_departamento,368,personas,407621,375144,19311,13166,1711003,17,3080302.xlsx
+2017,La Paz,personas_muertas,Personas muertas,total_departamento,366,personas,427922,403771,10523,13628,1800354,17,3080302.xlsx
+2018,La Paz,personas_muertas,Personas muertas,total_departamento,340,personas,449945,425032,10853,14060,1910127,17,3080302.xlsx
+2019,La Paz,personas_muertas,Personas muertas,total_departamento,378,personas,471873,445835,11612,14426,2013400,17,3080302.xlsx
+2020,La Paz,personas_muertas,Personas muertas,total_departamento,230,personas,493878,463761,15443,14674,2109117,17,3080302.xlsx
+2021,La Paz,personas_muertas,Personas muertas,total_departamento,366,personas,517277,486523,15908,14846,2226662,17,3080302.xlsx
+2022,La Paz,personas_muertas,Personas muertas,total_departamento,406,personas,538623,506823,16495,15305,2346392,17,3080302.xlsx
+2023,La Paz,personas_muertas,Personas muertas,total_departamento,310,personas,560217,528185,16391,15641,2470622,17,3080302.xlsx
+2024,La Paz,personas_muertas,Personas muertas,total_departamento,466,personas,579504,546653,17014,15837,2583283,17,3080302.xlsx
+2008,Cochabamba,personas_heridas,Personas heridas,total_departamento,1992,personas,197919,163230,32496,2193,842857,20,3080302.xlsx
+2009,Cochabamba,personas_heridas,Personas heridas,total_departamento,2232,personas,213085,177413,33369,2303,905870,20,3080302.xlsx
+2010,Cochabamba,personas_heridas,Personas heridas,total_departamento,2522,personas,223747,187723,33629,2395,961228,20,3080302.xlsx
+2011,Cochabamba,personas_heridas,Personas heridas,total_departamento,2289,personas,252967,216907,33474,2586,1082984,20,3080302.xlsx
+2012,Cochabamba,personas_heridas,Personas heridas,total_departamento,2751,personas,274759,237294,34430,3035,1206751,20,3080302.xlsx
+2013,Cochabamba,personas_heridas,Personas heridas,total_departamento,2516,personas,296538,257583,35523,3432,1326833,20,3080302.xlsx
+2014,Cochabamba,personas_heridas,Personas heridas,total_departamento,2060,personas,319538,278433,37088,4017,1456428,20,3080302.xlsx
+2015,Cochabamba,personas_heridas,Personas heridas,total_departamento,2540,personas,340544,297727,38471,4346,1574552,20,3080302.xlsx
+2016,Cochabamba,personas_heridas,Personas heridas,total_departamento,2244,personas,363603,318702,40232,4669,1711003,20,3080302.xlsx
+2017,Cochabamba,personas_heridas,Personas heridas,total_departamento,1883,personas,386952,339468,42641,4843,1800354,20,3080302.xlsx
+2018,Cochabamba,personas_heridas,Personas heridas,total_departamento,1522,personas,410391,359425,45976,4990,1910127,20,3080302.xlsx
+2019,Cochabamba,personas_heridas,Personas heridas,total_departamento,1897,personas,432431,378347,48963,5121,2013400,20,3080302.xlsx
+2020,Cochabamba,personas_heridas,Personas heridas,total_departamento,1726,personas,453500,397338,51018,5144,2109117,20,3080302.xlsx
+2021,Cochabamba,personas_heridas,Personas heridas,total_departamento,1719,personas,478251,419642,53406,5203,2226662,20,3080302.xlsx
+2022,Cochabamba,personas_heridas,Personas heridas,total_departamento,2007,personas,501855,441170,55319,5366,2346392,20,3080302.xlsx
+2023,Cochabamba,personas_heridas,Personas heridas,total_departamento,2085,personas,523685,461557,56585,5543,2470622,20,3080302.xlsx
+2024,Cochabamba,personas_heridas,Personas heridas,total_departamento,2025,personas,542145,478918,57628,5599,2583283,20,3080302.xlsx
+2008,Cochabamba,personas_muertas,Personas muertas,total_departamento,290,personas,197919,163230,32496,2193,842857,21,3080302.xlsx
+2009,Cochabamba,personas_muertas,Personas muertas,total_departamento,202,personas,213085,177413,33369,2303,905870,21,3080302.xlsx
+2010,Cochabamba,personas_muertas,Personas muertas,total_departamento,353,personas,223747,187723,33629,2395,961228,21,3080302.xlsx
+2011,Cochabamba,personas_muertas,Personas muertas,total_departamento,249,personas,252967,216907,33474,2586,1082984,21,3080302.xlsx
+2012,Cochabamba,personas_muertas,Personas muertas,total_departamento,297,personas,274759,237294,34430,3035,1206751,21,3080302.xlsx
+2013,Cochabamba,personas_muertas,Personas muertas,total_departamento,384,personas,296538,257583,35523,3432,1326833,21,3080302.xlsx
+2014,Cochabamba,personas_muertas,Personas muertas,total_departamento,312,personas,319538,278433,37088,4017,1456428,21,3080302.xlsx
+2015,Cochabamba,personas_muertas,Personas muertas,total_departamento,273,personas,340544,297727,38471,4346,1574552,21,3080302.xlsx
+2016,Cochabamba,personas_muertas,Personas muertas,total_departamento,287,personas,363603,318702,40232,4669,1711003,21,3080302.xlsx
+2017,Cochabamba,personas_muertas,Personas muertas,total_departamento,241,personas,386952,339468,42641,4843,1800354,21,3080302.xlsx
+2018,Cochabamba,personas_muertas,Personas muertas,total_departamento,242,personas,410391,359425,45976,4990,1910127,21,3080302.xlsx
+2019,Cochabamba,personas_muertas,Personas muertas,total_departamento,270,personas,432431,378347,48963,5121,2013400,21,3080302.xlsx
+2020,Cochabamba,personas_muertas,Personas muertas,total_departamento,251,personas,453500,397338,51018,5144,2109117,21,3080302.xlsx
+2021,Cochabamba,personas_muertas,Personas muertas,total_departamento,268,personas,478251,419642,53406,5203,2226662,21,3080302.xlsx
+2022,Cochabamba,personas_muertas,Personas muertas,total_departamento,275,personas,501855,441170,55319,5366,2346392,21,3080302.xlsx
+2023,Cochabamba,personas_muertas,Personas muertas,total_departamento,327,personas,523685,461557,56585,5543,2470622,21,3080302.xlsx
+2024,Cochabamba,personas_muertas,Personas muertas,total_departamento,291,personas,542145,478918,57628,5599,2583283,21,3080302.xlsx
+2008,Oruro,personas_heridas,Personas heridas,total_departamento,812,personas,50569,46003,3794,772,842857,24,3080302.xlsx
+2009,Oruro,personas_heridas,Personas heridas,total_departamento,647,personas,53929,52292,822,815,905870,24,3080302.xlsx
+2010,Oruro,personas_heridas,Personas heridas,total_departamento,813,personas,56341,54210,1300,831,961228,24,3080302.xlsx
+2011,Oruro,personas_heridas,Personas heridas,total_departamento,811,personas,64943,62142,1927,874,1082984,24,3080302.xlsx
+2012,Oruro,personas_heridas,Personas heridas,total_departamento,969,personas,71134,67865,2276,993,1206751,24,3080302.xlsx
+2013,Oruro,personas_heridas,Personas heridas,total_departamento,985,personas,76372,72789,2434,1149,1326833,24,3080302.xlsx
+2014,Oruro,personas_heridas,Personas heridas,total_departamento,1312,personas,82407,77979,3096,1332,1456428,24,3080302.xlsx
+2015,Oruro,personas_heridas,Personas heridas,total_departamento,1489,personas,86626,82022,3196,1408,1574552,24,3080302.xlsx
+2016,Oruro,personas_heridas,Personas heridas,total_departamento,1080,personas,93766,87701,4532,1533,1711003,24,3080302.xlsx
+2017,Oruro,personas_heridas,Personas heridas,total_departamento,1123,personas,94799,89960,3268,1571,1800354,24,3080302.xlsx
+2018,Oruro,personas_heridas,Personas heridas,total_departamento,1089,personas,99392,94158,3639,1595,1910127,24,3080302.xlsx
+2019,Oruro,personas_heridas,Personas heridas,total_departamento,1257,personas,103299,97521,4124,1654,2013400,24,3080302.xlsx
+2020,Oruro,personas_heridas,Personas heridas,total_departamento,819,personas,106644,100397,4560,1687,2109117,24,3080302.xlsx
+2021,Oruro,personas_heridas,Personas heridas,total_departamento,772,personas,111767,104771,5246,1750,2226662,24,3080302.xlsx
+2022,Oruro,personas_heridas,Personas heridas,total_departamento,1133,personas,115946,108287,5878,1781,2346392,24,3080302.xlsx
+2023,Oruro,personas_heridas,Personas heridas,total_departamento,1008,personas,120400,112186,6362,1852,2470622,24,3080302.xlsx
+2024,Oruro,personas_heridas,Personas heridas,total_departamento,661,personas,124008,115253,6843,1912,2583283,24,3080302.xlsx
+2008,Oruro,personas_muertas,Personas muertas,total_departamento,217,personas,50569,46003,3794,772,842857,25,3080302.xlsx
+2009,Oruro,personas_muertas,Personas muertas,total_departamento,123,personas,53929,52292,822,815,905870,25,3080302.xlsx
+2010,Oruro,personas_muertas,Personas muertas,total_departamento,152,personas,56341,54210,1300,831,961228,25,3080302.xlsx
+2011,Oruro,personas_muertas,Personas muertas,total_departamento,82,personas,64943,62142,1927,874,1082984,25,3080302.xlsx
+2012,Oruro,personas_muertas,Personas muertas,total_departamento,153,personas,71134,67865,2276,993,1206751,25,3080302.xlsx
+2013,Oruro,personas_muertas,Personas muertas,total_departamento,154,personas,76372,72789,2434,1149,1326833,25,3080302.xlsx
+2014,Oruro,personas_muertas,Personas muertas,total_departamento,197,personas,82407,77979,3096,1332,1456428,25,3080302.xlsx
+2015,Oruro,personas_muertas,Personas muertas,total_departamento,173,personas,86626,82022,3196,1408,1574552,25,3080302.xlsx
+2016,Oruro,personas_muertas,Personas muertas,total_departamento,93,personas,93766,87701,4532,1533,1711003,25,3080302.xlsx
+2017,Oruro,personas_muertas,Personas muertas,total_departamento,134,personas,94799,89960,3268,1571,1800354,25,3080302.xlsx
+2018,Oruro,personas_muertas,Personas muertas,total_departamento,105,personas,99392,94158,3639,1595,1910127,25,3080302.xlsx
+2019,Oruro,personas_muertas,Personas muertas,total_departamento,143,personas,103299,97521,4124,1654,2013400,25,3080302.xlsx
+2020,Oruro,personas_muertas,Personas muertas,total_departamento,119,personas,106644,100397,4560,1687,2109117,25,3080302.xlsx
+2021,Oruro,personas_muertas,Personas muertas,total_departamento,169,personas,111767,104771,5246,1750,2226662,25,3080302.xlsx
+2022,Oruro,personas_muertas,Personas muertas,total_departamento,158,personas,115946,108287,5878,1781,2346392,25,3080302.xlsx
+2023,Oruro,personas_muertas,Personas muertas,total_departamento,178,personas,120400,112186,6362,1852,2470622,25,3080302.xlsx
+2024,Oruro,personas_muertas,Personas muertas,total_departamento,182,personas,124008,115253,6843,1912,2583283,25,3080302.xlsx
+2008,Potosi,personas_heridas,Personas heridas,total_departamento,723,personas,30857,25020,5332,505,842857,28,3080302.xlsx
+2009,Potosi,personas_heridas,Personas heridas,total_departamento,673,personas,32527,26520,5445,562,905870,28,3080302.xlsx
+2010,Potosi,personas_heridas,Personas heridas,total_departamento,532,personas,34428,28358,5440,630,961228,28,3080302.xlsx
+2011,Potosi,personas_heridas,Personas heridas,total_departamento,685,personas,42806,36607,5526,673,1082984,28,3080302.xlsx
+2012,Potosi,personas_heridas,Personas heridas,total_departamento,711,personas,47122,40687,5550,885,1206751,28,3080302.xlsx
+2013,Potosi,personas_heridas,Personas heridas,total_departamento,884,personas,50936,44170,5685,1081,1326833,28,3080302.xlsx
+2014,Potosi,personas_heridas,Personas heridas,total_departamento,673,personas,54514,47399,5809,1306,1456428,28,3080302.xlsx
+2015,Potosi,personas_heridas,Personas heridas,total_departamento,520,personas,57204,49806,5969,1429,1574552,28,3080302.xlsx
+2016,Potosi,personas_heridas,Personas heridas,total_departamento,630,personas,61056,53220,6233,1603,1711003,28,3080302.xlsx
+2017,Potosi,personas_heridas,Personas heridas,total_departamento,591,personas,64221,56224,6337,1660,1800354,28,3080302.xlsx
+2018,Potosi,personas_heridas,Personas heridas,total_departamento,573,personas,67978,59618,6577,1783,1910127,28,3080302.xlsx
+2019,Potosi,personas_heridas,Personas heridas,total_departamento,927,personas,71132,62457,6826,1849,2013400,28,3080302.xlsx
+2020,Potosi,personas_heridas,Personas heridas,total_departamento,606,personas,73434,64545,6997,1892,2109117,28,3080302.xlsx
+2021,Potosi,personas_heridas,Personas heridas,total_departamento,760,personas,76650,67394,7164,2092,2226662,28,3080302.xlsx
+2022,Potosi,personas_heridas,Personas heridas,total_departamento,712,personas,79863,70260,7329,2274,2346392,28,3080302.xlsx
+2023,Potosi,personas_heridas,Personas heridas,total_departamento,676,personas,84026,74167,7475,2384,2470622,28,3080302.xlsx
+2024,Potosi,personas_heridas,Personas heridas,total_departamento,700,personas,88873,78807,7584,2482,2583283,28,3080302.xlsx
+2008,Potosi,personas_muertas,Personas muertas,total_departamento,143,personas,30857,25020,5332,505,842857,29,3080302.xlsx
+2009,Potosi,personas_muertas,Personas muertas,total_departamento,71,personas,32527,26520,5445,562,905870,29,3080302.xlsx
+2010,Potosi,personas_muertas,Personas muertas,total_departamento,90,personas,34428,28358,5440,630,961228,29,3080302.xlsx
+2011,Potosi,personas_muertas,Personas muertas,total_departamento,107,personas,42806,36607,5526,673,1082984,29,3080302.xlsx
+2012,Potosi,personas_muertas,Personas muertas,total_departamento,128,personas,47122,40687,5550,885,1206751,29,3080302.xlsx
+2013,Potosi,personas_muertas,Personas muertas,total_departamento,106,personas,50936,44170,5685,1081,1326833,29,3080302.xlsx
+2014,Potosi,personas_muertas,Personas muertas,total_departamento,114,personas,54514,47399,5809,1306,1456428,29,3080302.xlsx
+2015,Potosi,personas_muertas,Personas muertas,total_departamento,73,personas,57204,49806,5969,1429,1574552,29,3080302.xlsx
+2016,Potosi,personas_muertas,Personas muertas,total_departamento,119,personas,61056,53220,6233,1603,1711003,29,3080302.xlsx
+2017,Potosi,personas_muertas,Personas muertas,total_departamento,72,personas,64221,56224,6337,1660,1800354,29,3080302.xlsx
+2018,Potosi,personas_muertas,Personas muertas,total_departamento,106,personas,67978,59618,6577,1783,1910127,29,3080302.xlsx
+2019,Potosi,personas_muertas,Personas muertas,total_departamento,146,personas,71132,62457,6826,1849,2013400,29,3080302.xlsx
+2020,Potosi,personas_muertas,Personas muertas,total_departamento,106,personas,73434,64545,6997,1892,2109117,29,3080302.xlsx
+2021,Potosi,personas_muertas,Personas muertas,total_departamento,163,personas,76650,67394,7164,2092,2226662,29,3080302.xlsx
+2022,Potosi,personas_muertas,Personas muertas,total_departamento,164,personas,79863,70260,7329,2274,2346392,29,3080302.xlsx
+2023,Potosi,personas_muertas,Personas muertas,total_departamento,174,personas,84026,74167,7475,2384,2470622,29,3080302.xlsx
+2024,Potosi,personas_muertas,Personas muertas,total_departamento,176,personas,88873,78807,7584,2482,2583283,29,3080302.xlsx
+2008,Tarija,personas_heridas,Personas heridas,total_departamento,1327,personas,43910,41196,1829,885,842857,32,3080302.xlsx
+2009,Tarija,personas_heridas,Personas heridas,total_departamento,995,personas,48884,45854,1978,1052,905870,32,3080302.xlsx
+2010,Tarija,personas_heridas,Personas heridas,total_departamento,1141,personas,53668,50428,2050,1190,961228,32,3080302.xlsx
+2011,Tarija,personas_heridas,Personas heridas,total_departamento,1308,personas,59568,56137,2105,1326,1082984,32,3080302.xlsx
+2012,Tarija,personas_heridas,Personas heridas,total_departamento,1030,personas,65533,61580,2167,1786,1206751,32,3080302.xlsx
+2013,Tarija,personas_heridas,Personas heridas,total_departamento,900,personas,71835,67243,2435,2157,1326833,32,3080302.xlsx
+2014,Tarija,personas_heridas,Personas heridas,total_departamento,880,personas,79431,74204,2689,2538,1456428,32,3080302.xlsx
+2015,Tarija,personas_heridas,Personas heridas,total_departamento,968,personas,87301,81773,2800,2728,1574552,32,3080302.xlsx
+2016,Tarija,personas_heridas,Personas heridas,total_departamento,952,personas,95711,89607,3228,2876,1711003,32,3080302.xlsx
+2017,Tarija,personas_heridas,Personas heridas,total_departamento,1097,personas,102203,96154,3132,2917,1800354,32,3080302.xlsx
+2018,Tarija,personas_heridas,Personas heridas,total_departamento,914,personas,108596,102278,3328,2990,1910127,32,3080302.xlsx
+2019,Tarija,personas_heridas,Personas heridas,total_departamento,1060,personas,114423,107827,3670,2926,2013400,32,3080302.xlsx
+2020,Tarija,personas_heridas,Personas heridas,total_departamento,698,personas,118439,111463,3914,3062,2109117,32,3080302.xlsx
+2021,Tarija,personas_heridas,Personas heridas,total_departamento,755,personas,125024,117546,4430,3048,2226662,32,3080302.xlsx
+2022,Tarija,personas_heridas,Personas heridas,total_departamento,883,personas,132949,125114,4736,3099,2346392,32,3080302.xlsx
+2023,Tarija,personas_heridas,Personas heridas,total_departamento,890,personas,141189,133109,4899,3181,2470622,32,3080302.xlsx
+2024,Tarija,personas_heridas,Personas heridas,total_departamento,840,personas,148210,139753,5209,3248,2583283,32,3080302.xlsx
+2008,Tarija,personas_muertas,Personas muertas,total_departamento,113,personas,43910,41196,1829,885,842857,33,3080302.xlsx
+2009,Tarija,personas_muertas,Personas muertas,total_departamento,106,personas,48884,45854,1978,1052,905870,33,3080302.xlsx
+2010,Tarija,personas_muertas,Personas muertas,total_departamento,85,personas,53668,50428,2050,1190,961228,33,3080302.xlsx
+2011,Tarija,personas_muertas,Personas muertas,total_departamento,154,personas,59568,56137,2105,1326,1082984,33,3080302.xlsx
+2012,Tarija,personas_muertas,Personas muertas,total_departamento,80,personas,65533,61580,2167,1786,1206751,33,3080302.xlsx
+2013,Tarija,personas_muertas,Personas muertas,total_departamento,126,personas,71835,67243,2435,2157,1326833,33,3080302.xlsx
+2014,Tarija,personas_muertas,Personas muertas,total_departamento,70,personas,79431,74204,2689,2538,1456428,33,3080302.xlsx
+2015,Tarija,personas_muertas,Personas muertas,total_departamento,82,personas,87301,81773,2800,2728,1574552,33,3080302.xlsx
+2016,Tarija,personas_muertas,Personas muertas,total_departamento,82,personas,95711,89607,3228,2876,1711003,33,3080302.xlsx
+2017,Tarija,personas_muertas,Personas muertas,total_departamento,81,personas,102203,96154,3132,2917,1800354,33,3080302.xlsx
+2018,Tarija,personas_muertas,Personas muertas,total_departamento,183,personas,108596,102278,3328,2990,1910127,33,3080302.xlsx
+2019,Tarija,personas_muertas,Personas muertas,total_departamento,92,personas,114423,107827,3670,2926,2013400,33,3080302.xlsx
+2020,Tarija,personas_muertas,Personas muertas,total_departamento,71,personas,118439,111463,3914,3062,2109117,33,3080302.xlsx
+2021,Tarija,personas_muertas,Personas muertas,total_departamento,79,personas,125024,117546,4430,3048,2226662,33,3080302.xlsx
+2022,Tarija,personas_muertas,Personas muertas,total_departamento,82,personas,132949,125114,4736,3099,2346392,33,3080302.xlsx
+2023,Tarija,personas_muertas,Personas muertas,total_departamento,91,personas,141189,133109,4899,3181,2470622,33,3080302.xlsx
+2024,Tarija,personas_muertas,Personas muertas,total_departamento,90,personas,148210,139753,5209,3248,2583283,33,3080302.xlsx
+2008,Santa Cruz,personas_heridas,Personas heridas,total_departamento,1629,personas,252010,229821,20713,1476,842857,36,3080302.xlsx
+2009,Santa Cruz,personas_heridas,Personas heridas,total_departamento,1807,personas,273785,251495,20686,1604,905870,36,3080302.xlsx
+2010,Santa Cruz,personas_heridas,Personas heridas,total_departamento,2091,personas,292723,270628,20426,1669,961228,36,3080302.xlsx
+2011,Santa Cruz,personas_heridas,Personas heridas,total_departamento,2705,personas,327917,305954,20098,1865,1082984,36,3080302.xlsx
+2012,Santa Cruz,personas_heridas,Personas heridas,total_departamento,3639,personas,375482,352967,20280,2235,1206751,36,3080302.xlsx
+2013,Santa Cruz,personas_heridas,Personas heridas,total_departamento,4232,personas,419470,395781,20894,2795,1326833,36,3080302.xlsx
+2014,Santa Cruz,personas_heridas,Personas heridas,total_departamento,4375,personas,470378,445497,21387,3494,1456428,36,3080302.xlsx
+2015,Santa Cruz,personas_heridas,Personas heridas,total_departamento,4005,personas,519811,494034,22078,3699,1574552,36,3080302.xlsx
+2016,Santa Cruz,personas_heridas,Personas heridas,total_departamento,4356,personas,577552,546862,26516,4174,1711003,36,3080302.xlsx
+2017,Santa Cruz,personas_heridas,Personas heridas,total_departamento,4431,personas,605540,575872,25549,4119,1800354,36,3080302.xlsx
+2018,Santa Cruz,personas_heridas,Personas heridas,total_departamento,4506,personas,647028,614439,28296,4293,1910127,36,3080302.xlsx
+2019,Santa Cruz,personas_heridas,Personas heridas,total_departamento,5010,personas,686970,653070,29355,4545,2013400,36,3080302.xlsx
+2020,Santa Cruz,personas_heridas,Personas heridas,total_departamento,3758,personas,725549,690905,30018,4626,2109117,36,3080302.xlsx
+2021,Santa Cruz,personas_heridas,Personas heridas,total_departamento,3268,personas,774472,738759,30937,4776,2226662,36,3080302.xlsx
+2022,Santa Cruz,personas_heridas,Personas heridas,total_departamento,4162,personas,827603,791047,31673,4883,2346392,36,3080302.xlsx
+2023,Santa Cruz,personas_heridas,Personas heridas,total_departamento,5555,personas,885380,847971,32306,5103,2470622,36,3080302.xlsx
+2024,Santa Cruz,personas_heridas,Personas heridas,total_departamento,6276,personas,937799,904048,28575,5176,2583283,36,3080302.xlsx
+2008,Santa Cruz,personas_muertas,Personas muertas,total_departamento,92,personas,252010,229821,20713,1476,842857,37,3080302.xlsx
+2009,Santa Cruz,personas_muertas,Personas muertas,total_departamento,91,personas,273785,251495,20686,1604,905870,37,3080302.xlsx
+2010,Santa Cruz,personas_muertas,Personas muertas,total_departamento,137,personas,292723,270628,20426,1669,961228,37,3080302.xlsx
+2011,Santa Cruz,personas_muertas,Personas muertas,total_departamento,144,personas,327917,305954,20098,1865,1082984,37,3080302.xlsx
+2012,Santa Cruz,personas_muertas,Personas muertas,total_departamento,259,personas,375482,352967,20280,2235,1206751,37,3080302.xlsx
+2013,Santa Cruz,personas_muertas,Personas muertas,total_departamento,351,personas,419470,395781,20894,2795,1326833,37,3080302.xlsx
+2014,Santa Cruz,personas_muertas,Personas muertas,total_departamento,389,personas,470378,445497,21387,3494,1456428,37,3080302.xlsx
+2015,Santa Cruz,personas_muertas,Personas muertas,total_departamento,148,personas,519811,494034,22078,3699,1574552,37,3080302.xlsx
+2016,Santa Cruz,personas_muertas,Personas muertas,total_departamento,215,personas,577552,546862,26516,4174,1711003,37,3080302.xlsx
+2017,Santa Cruz,personas_muertas,Personas muertas,total_departamento,236,personas,605540,575872,25549,4119,1800354,37,3080302.xlsx
+2018,Santa Cruz,personas_muertas,Personas muertas,total_departamento,125,personas,647028,614439,28296,4293,1910127,37,3080302.xlsx
+2019,Santa Cruz,personas_muertas,Personas muertas,total_departamento,119,personas,686970,653070,29355,4545,2013400,37,3080302.xlsx
+2020,Santa Cruz,personas_muertas,Personas muertas,total_departamento,199,personas,725549,690905,30018,4626,2109117,37,3080302.xlsx
+2021,Santa Cruz,personas_muertas,Personas muertas,total_departamento,146,personas,774472,738759,30937,4776,2226662,37,3080302.xlsx
+2022,Santa Cruz,personas_muertas,Personas muertas,total_departamento,253,personas,827603,791047,31673,4883,2346392,37,3080302.xlsx
+2023,Santa Cruz,personas_muertas,Personas muertas,total_departamento,327,personas,885380,847971,32306,5103,2470622,37,3080302.xlsx
+2024,Santa Cruz,personas_muertas,Personas muertas,total_departamento,409,personas,937799,904048,28575,5176,2583283,37,3080302.xlsx
+2008,Beni,personas_heridas,Personas heridas,total_departamento,460,personas,10511,9,9,0,842857,40,3080302.xlsx
+2009,Beni,personas_heridas,Personas heridas,total_departamento,579,personas,11930,9,9,0,905870,40,3080302.xlsx
+2010,Beni,personas_heridas,Personas heridas,total_departamento,913,personas,13222,9,9,0,961228,40,3080302.xlsx
+2011,Beni,personas_heridas,Personas heridas,total_departamento,627,personas,15919,476,9,18,1082984,40,3080302.xlsx
+2012,Beni,personas_heridas,Personas heridas,total_departamento,752,personas,21824,963,38,60,1206751,40,3080302.xlsx
+2013,Beni,personas_heridas,Personas heridas,total_departamento,895,personas,26446,1379,60,167,1326833,40,3080302.xlsx
+2014,Beni,personas_heridas,Personas heridas,total_departamento,878,personas,32759,2071,66,353,1456428,40,3080302.xlsx
+2015,Beni,personas_heridas,Personas heridas,total_departamento,784,personas,36759,2746,77,420,1574552,40,3080302.xlsx
+2016,Beni,personas_heridas,Personas heridas,total_departamento,701,personas,41051,3093,90,439,1711003,40,3080302.xlsx
+2017,Beni,personas_heridas,Personas heridas,total_departamento,361,personas,44193,3495,92,457,1800354,40,3080302.xlsx
+2018,Beni,personas_heridas,Personas heridas,total_departamento,266,personas,47831,4139,101,481,1910127,40,3080302.xlsx
+2019,Beni,personas_heridas,Personas heridas,total_departamento,254,personas,49419,5055,99,504,2013400,40,3080302.xlsx
+2020,Beni,personas_heridas,Personas heridas,total_departamento,136,personas,50582,5508,104,508,2109117,40,3080302.xlsx
+2021,Beni,personas_heridas,Personas heridas,total_departamento,144,personas,52037,6068,109,534,2226662,40,3080302.xlsx
+2022,Beni,personas_heridas,Personas heridas,total_departamento,323,personas,53420,6966,112,551,2346392,40,3080302.xlsx
+2023,Beni,personas_heridas,Personas heridas,total_departamento,220,personas,54699,8125,107,604,2470622,40,3080302.xlsx
+2024,Beni,personas_heridas,Personas heridas,total_departamento,152,personas,56552,9562,101,608,2583283,40,3080302.xlsx
+2008,Beni,personas_muertas,Personas muertas,total_departamento,24,personas,10511,9,9,0,842857,41,3080302.xlsx
+2009,Beni,personas_muertas,Personas muertas,total_departamento,50,personas,11930,9,9,0,905870,41,3080302.xlsx
+2010,Beni,personas_muertas,Personas muertas,total_departamento,32,personas,13222,9,9,0,961228,41,3080302.xlsx
+2011,Beni,personas_muertas,Personas muertas,total_departamento,30,personas,15919,476,9,18,1082984,41,3080302.xlsx
+2012,Beni,personas_muertas,Personas muertas,total_departamento,59,personas,21824,963,38,60,1206751,41,3080302.xlsx
+2013,Beni,personas_muertas,Personas muertas,total_departamento,56,personas,26446,1379,60,167,1326833,41,3080302.xlsx
+2014,Beni,personas_muertas,Personas muertas,total_departamento,57,personas,32759,2071,66,353,1456428,41,3080302.xlsx
+2015,Beni,personas_muertas,Personas muertas,total_departamento,30,personas,36759,2746,77,420,1574552,41,3080302.xlsx
+2016,Beni,personas_muertas,Personas muertas,total_departamento,46,personas,41051,3093,90,439,1711003,41,3080302.xlsx
+2017,Beni,personas_muertas,Personas muertas,total_departamento,38,personas,44193,3495,92,457,1800354,41,3080302.xlsx
+2018,Beni,personas_muertas,Personas muertas,total_departamento,9,personas,47831,4139,101,481,1910127,41,3080302.xlsx
+2019,Beni,personas_muertas,Personas muertas,total_departamento,14,personas,49419,5055,99,504,2013400,41,3080302.xlsx
+2020,Beni,personas_muertas,Personas muertas,total_departamento,15,personas,50582,5508,104,508,2109117,41,3080302.xlsx
+2021,Beni,personas_muertas,Personas muertas,total_departamento,78,personas,52037,6068,109,534,2226662,41,3080302.xlsx
+2022,Beni,personas_muertas,Personas muertas,total_departamento,46,personas,53420,6966,112,551,2346392,41,3080302.xlsx
+2023,Beni,personas_muertas,Personas muertas,total_departamento,29,personas,54699,8125,107,604,2470622,41,3080302.xlsx
+2024,Beni,personas_muertas,Personas muertas,total_departamento,32,personas,56552,9562,101,608,2583283,41,3080302.xlsx
+2008,Pando,personas_heridas,Personas heridas,total_departamento,187,personas,,,,,842857,44,3080302.xlsx
+2009,Pando,personas_heridas,Personas heridas,total_departamento,389,personas,,,,,905870,44,3080302.xlsx
+2010,Pando,personas_heridas,Personas heridas,total_departamento,233,personas,,,,,961228,44,3080302.xlsx
+2011,Pando,personas_heridas,Personas heridas,total_departamento,157,personas,,,,,1082984,44,3080302.xlsx
+2012,Pando,personas_heridas,Personas heridas,total_departamento,154,personas,,,,,1206751,44,3080302.xlsx
+2013,Pando,personas_heridas,Personas heridas,total_departamento,83,personas,,,,,1326833,44,3080302.xlsx
+2014,Pando,personas_heridas,Personas heridas,total_departamento,172,personas,,,,,1456428,44,3080302.xlsx
+2015,Pando,personas_heridas,Personas heridas,total_departamento,296,personas,,,,,1574552,44,3080302.xlsx
+2016,Pando,personas_heridas,Personas heridas,total_departamento,256,personas,,,,,1711003,44,3080302.xlsx
+2017,Pando,personas_heridas,Personas heridas,total_departamento,408,personas,,,,,1800354,44,3080302.xlsx
+2018,Pando,personas_heridas,Personas heridas,total_departamento,164,personas,,,,,1910127,44,3080302.xlsx
+2019,Pando,personas_heridas,Personas heridas,total_departamento,381,personas,,,,,2013400,44,3080302.xlsx
+2020,Pando,personas_heridas,Personas heridas,total_departamento,198,personas,,,,,2109117,44,3080302.xlsx
+2021,Pando,personas_heridas,Personas heridas,total_departamento,334,personas,,,,,2226662,44,3080302.xlsx
+2022,Pando,personas_heridas,Personas heridas,total_departamento,414,personas,,,,,2346392,44,3080302.xlsx
+2023,Pando,personas_heridas,Personas heridas,total_departamento,440,personas,,,,,2470622,44,3080302.xlsx
+2024,Pando,personas_heridas,Personas heridas,total_departamento,429,personas,,,,,2583283,44,3080302.xlsx
+2008,Pando,personas_muertas,Personas muertas,total_departamento,7,personas,,,,,842857,45,3080302.xlsx
+2009,Pando,personas_muertas,Personas muertas,total_departamento,14,personas,,,,,905870,45,3080302.xlsx
+2010,Pando,personas_muertas,Personas muertas,total_departamento,10,personas,,,,,961228,45,3080302.xlsx
+2011,Pando,personas_muertas,Personas muertas,total_departamento,9,personas,,,,,1082984,45,3080302.xlsx
+2012,Pando,personas_muertas,Personas muertas,total_departamento,14,personas,,,,,1206751,45,3080302.xlsx
+2013,Pando,personas_muertas,Personas muertas,total_departamento,12,personas,,,,,1326833,45,3080302.xlsx
+2014,Pando,personas_muertas,Personas muertas,total_departamento,6,personas,,,,,1456428,45,3080302.xlsx
+2015,Pando,personas_muertas,Personas muertas,total_departamento,19,personas,,,,,1574552,45,3080302.xlsx
+2016,Pando,personas_muertas,Personas muertas,total_departamento,10,personas,,,,,1711003,45,3080302.xlsx
+2017,Pando,personas_muertas,Personas muertas,total_departamento,22,personas,,,,,1800354,45,3080302.xlsx
+2018,Pando,personas_muertas,Personas muertas,total_departamento,7,personas,,,,,1910127,45,3080302.xlsx
+2019,Pando,personas_muertas,Personas muertas,total_departamento,17,personas,,,,,2013400,45,3080302.xlsx
+2020,Pando,personas_muertas,Personas muertas,total_departamento,5,personas,,,,,2109117,45,3080302.xlsx
+2021,Pando,personas_muertas,Personas muertas,total_departamento,17,personas,,,,,2226662,45,3080302.xlsx
+2022,Pando,personas_muertas,Personas muertas,total_departamento,14,personas,,,,,2346392,45,3080302.xlsx
+2023,Pando,personas_muertas,Personas muertas,total_departamento,14,personas,,,,,2470622,45,3080302.xlsx
+2024,Pando,personas_muertas,Personas muertas,total_departamento,14,personas,,,,,2583283,45,3080302.xlsx

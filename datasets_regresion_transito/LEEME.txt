@@ -1,0 +1,13 @@
+CSV detallados para los tres análisis — Bolivia
+
+Los tres archivos model-ready preservan los desgloses que publican las fuentes. Cada fila es una observación por año, departamento y categoría del resultado; incluyen valor objetivo, nivel del registro y, cuando existe correspondencia geográfica, parque total departamental separado por servicio.
+
+01_modelo_accidentes_detallado.csv: accidente por departamento/clase/año; conserva además totales departamentales y nacionales. Filtrar nivel_registro=detalle_clase_departamento para modelar sin mezclar agregados.
+02_modelo_seguridad_detallado.csv: infracciones por departamento/año y robo de vehículos/autopartes por departamento, tipo y año. Las infracciones del archivo INE vienen solo por departamento, no por tipo de falta. El registro también incluye totales y detalles; filtrar nivel_registro según el objetivo.
+03_modelo_victimas_detallado.csv: personas muertas y heridas por departamento/año; conserva Bolivia y cada departamento.
+
+Los cinco archivos parque_XX_*_detalle.csv guardan todas las filas numéricas de cada uno de los cinco cuadros de parque automotor en formato largo: año, etiqueta original, cantidad, fila de origen y nombre del Excel. Son tablas alternativas de desglose del parque y no deben sumarse entre sí.
+
+Claves para el modelo: departamento + anio. El predictor departamental es parque_automotor_departamento; parque_particular, parque_publico y parque_oficial desglosan el total de la tabla 1.1. parque_automotor_bolivia es una variable contextual nacional (se repite por departamento).
+No uses filas de totales junto con sus componentes de detalle en el mismo entrenamiento, porque contarías los mismos casos más de una vez. Los campos vacíos indican dato no publicado/no aplicable, nunca cero. No rellenes automáticamente. Las categorías son variables categóricas; valor_objetivo es la respuesta numérica.
+El total departamental del parque proviene del cuadro 1.1, disponible de 2003 a 2024. El cuadro 1.2 presenta una diferencia de 2 vehículos en el total nacional de 2016 (tabla 1.1=1.711.003; tabla 1.2=1.711.005). El cuadro de robos 3.08.03.05 titula 2008-2021, aunque incluye datos hasta 2024, conservados aquí.

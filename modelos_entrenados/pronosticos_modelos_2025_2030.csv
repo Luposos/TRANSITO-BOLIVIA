@@ -1,0 +1,703 @@
+﻿objetivo,anio,departamento,categoria_objetivo,prediccion,parque_automotor_estimado,aumento_parque_estimado,modelo
+accidentes_por_clase,2025,Beni,Atropellos,0,58690,2138,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Beni,Caída de personas - pasajeros,0,58690,2138,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Beni,Choque a objeto fijo y vehículo detenido,11,58690,2138,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Beni,Colisiones,230,58690,2138,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Beni,"Embarrancamiento, deslizamiento y encunetamiento",0,58690,2138,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Beni,Otros hechos de tránsito,0,58690,2138,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Beni,Vuelcos,0,58690,2138,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Chuquisaca,Atropellos,47,99749,3828,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Chuquisaca,Caída de personas - pasajeros,0,99749,3828,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Chuquisaca,Choque a objeto fijo y vehículo detenido,133,99749,3828,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Chuquisaca,Colisiones,367,99749,3828,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Chuquisaca,"Embarrancamiento, deslizamiento y encunetamiento",0,99749,3828,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Chuquisaca,Otros hechos de tránsito,0,99749,3828,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Chuquisaca,Vuelcos,0,99749,3828,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Cochabamba,Atropellos,308,566210,24065,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Cochabamba,Caída de personas - pasajeros,0,566210,24065,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Cochabamba,Choque a objeto fijo y vehículo detenido,184,566210,24065,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Cochabamba,Colisiones,628,566210,24065,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Cochabamba,"Embarrancamiento, deslizamiento y encunetamiento",0,566210,24065,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Cochabamba,Otros hechos de tránsito,0,566210,24065,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Cochabamba,Vuelcos,0,566210,24065,dinamico_sin_realimentacion
+accidentes_por_clase,2025,La Paz,Atropellos,1216,604077,24573,dinamico_sin_realimentacion
+accidentes_por_clase,2025,La Paz,Caída de personas - pasajeros,134,604077,24573,dinamico_sin_realimentacion
+accidentes_por_clase,2025,La Paz,Choque a objeto fijo y vehículo detenido,1169,604077,24573,dinamico_sin_realimentacion
+accidentes_por_clase,2025,La Paz,Colisiones,1747,604077,24573,dinamico_sin_realimentacion
+accidentes_por_clase,2025,La Paz,"Embarrancamiento, deslizamiento y encunetamiento",252,604077,24573,dinamico_sin_realimentacion
+accidentes_por_clase,2025,La Paz,Otros hechos de tránsito,194,604077,24573,dinamico_sin_realimentacion
+accidentes_por_clase,2025,La Paz,Vuelcos,208,604077,24573,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Oruro,Atropellos,83,128634,4626,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Oruro,Caída de personas - pasajeros,0,128634,4626,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Oruro,Choque a objeto fijo y vehículo detenido,92,128634,4626,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Oruro,Colisiones,339,128634,4626,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Oruro,"Embarrancamiento, deslizamiento y encunetamiento",0,128634,4626,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Oruro,Otros hechos de tránsito,0,128634,4626,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Oruro,Vuelcos,0,128634,4626,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Pando,Atropellos,0,11198,928,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Pando,Caída de personas - pasajeros,0,11198,928,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Pando,Choque a objeto fijo y vehículo detenido,42,11198,928,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Pando,Colisiones,359,11198,928,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Pando,"Embarrancamiento, deslizamiento y encunetamiento",0,11198,928,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Pando,Otros hechos de tránsito,0,11198,928,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Pando,Vuelcos,0,11198,928,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Potosi,Atropellos,12,92828,3955,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Potosi,Caída de personas - pasajeros,0,92828,3955,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Potosi,Choque a objeto fijo y vehículo detenido,46,92828,3955,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Potosi,Colisiones,254,92828,3955,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Potosi,"Embarrancamiento, deslizamiento y encunetamiento",0,92828,3955,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Potosi,Otros hechos de tránsito,0,92828,3955,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Potosi,Vuelcos,0,92828,3955,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Santa Cruz,Atropellos,1039,989501,51702,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Santa Cruz,Caída de personas - pasajeros,461,989501,51702,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Santa Cruz,Choque a objeto fijo y vehículo detenido,1348,989501,51702,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Santa Cruz,Colisiones,4189,989501,51702,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Santa Cruz,"Embarrancamiento, deslizamiento y encunetamiento",48,989501,51702,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Santa Cruz,Otros hechos de tránsito,346,989501,51702,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Santa Cruz,Vuelcos,31,989501,51702,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Tarija,Atropellos,48,155189,6979,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Tarija,Caída de personas - pasajeros,0,155189,6979,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Tarija,Choque a objeto fijo y vehículo detenido,106,155189,6979,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Tarija,Colisiones,423,155189,6979,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Tarija,"Embarrancamiento, deslizamiento y encunetamiento",0,155189,6979,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Tarija,Otros hechos de tránsito,0,155189,6979,dinamico_sin_realimentacion
+accidentes_por_clase,2025,Tarija,Vuelcos,0,155189,6979,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Beni,Atropellos,0,60894,2204,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Beni,Caída de personas - pasajeros,0,60894,2204,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Beni,Choque a objeto fijo y vehículo detenido,2,60894,2204,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Beni,Colisiones,221,60894,2204,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Beni,"Embarrancamiento, deslizamiento y encunetamiento",0,60894,2204,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Beni,Otros hechos de tránsito,0,60894,2204,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Beni,Vuelcos,0,60894,2204,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Chuquisaca,Atropellos,38,103612,3863,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Chuquisaca,Caída de personas - pasajeros,0,103612,3863,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Chuquisaca,Choque a objeto fijo y vehículo detenido,124,103612,3863,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Chuquisaca,Colisiones,357,103612,3863,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Chuquisaca,"Embarrancamiento, deslizamiento y encunetamiento",0,103612,3863,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Chuquisaca,Otros hechos de tránsito,0,103612,3863,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Chuquisaca,Vuelcos,0,103612,3863,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Cochabamba,Atropellos,273,592404,26194,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Cochabamba,Caída de personas - pasajeros,0,592404,26194,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Cochabamba,Choque a objeto fijo y vehículo detenido,150,592404,26194,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Cochabamba,Colisiones,593,592404,26194,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Cochabamba,"Embarrancamiento, deslizamiento y encunetamiento",0,592404,26194,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Cochabamba,Otros hechos de tránsito,0,592404,26194,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Cochabamba,Vuelcos,0,592404,26194,dinamico_sin_realimentacion
+accidentes_por_clase,2026,La Paz,Atropellos,1183,630687,26610,dinamico_sin_realimentacion
+accidentes_por_clase,2026,La Paz,Caída de personas - pasajeros,100,630687,26610,dinamico_sin_realimentacion
+accidentes_por_clase,2026,La Paz,Choque a objeto fijo y vehículo detenido,1135,630687,26610,dinamico_sin_realimentacion
+accidentes_por_clase,2026,La Paz,Colisiones,1713,630687,26610,dinamico_sin_realimentacion
+accidentes_por_clase,2026,La Paz,"Embarrancamiento, deslizamiento y encunetamiento",219,630687,26610,dinamico_sin_realimentacion
+accidentes_por_clase,2026,La Paz,Otros hechos de tránsito,160,630687,26610,dinamico_sin_realimentacion
+accidentes_por_clase,2026,La Paz,Vuelcos,174,630687,26610,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Oruro,Atropellos,71,133601,4967,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Oruro,Caída de personas - pasajeros,0,133601,4967,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Oruro,Choque a objeto fijo y vehículo detenido,79,133601,4967,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Oruro,Colisiones,326,133601,4967,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Oruro,"Embarrancamiento, deslizamiento y encunetamiento",0,133601,4967,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Oruro,Otros hechos de tránsito,0,133601,4967,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Oruro,Vuelcos,0,133601,4967,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Pando,Atropellos,0,12126,928,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Pando,Caída de personas - pasajeros,0,12126,928,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Pando,Choque a objeto fijo y vehículo detenido,34,12126,928,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Pando,Colisiones,351,12126,928,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Pando,"Embarrancamiento, deslizamiento y encunetamiento",0,12126,928,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Pando,Otros hechos de tránsito,0,12126,928,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Pando,Vuelcos,0,12126,928,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Potosi,Atropellos,6,96506,3678,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Potosi,Caída de personas - pasajeros,0,96506,3678,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Potosi,Choque a objeto fijo y vehículo detenido,40,96506,3678,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Potosi,Colisiones,248,96506,3678,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Potosi,"Embarrancamiento, deslizamiento y encunetamiento",0,96506,3678,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Potosi,Otros hechos de tránsito,0,96506,3678,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Potosi,Vuelcos,0,96506,3678,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Santa Cruz,Atropellos,1017,1041792,52291,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Santa Cruz,Caída de personas - pasajeros,440,1041792,52291,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Santa Cruz,Choque a objeto fijo y vehículo detenido,1327,1041792,52291,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Santa Cruz,Colisiones,4168,1041792,52291,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Santa Cruz,"Embarrancamiento, deslizamiento y encunetamiento",27,1041792,52291,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Santa Cruz,Otros hechos de tránsito,325,1041792,52291,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Santa Cruz,Vuelcos,10,1041792,52291,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Tarija,Atropellos,39,162213,7024,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Tarija,Caída de personas - pasajeros,0,162213,7024,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Tarija,Choque a objeto fijo y vehículo detenido,96,162213,7024,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Tarija,Colisiones,413,162213,7024,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Tarija,"Embarrancamiento, deslizamiento y encunetamiento",0,162213,7024,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Tarija,Otros hechos de tránsito,0,162213,7024,dinamico_sin_realimentacion
+accidentes_por_clase,2026,Tarija,Vuelcos,0,162213,7024,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Beni,Atropellos,0,63096,2202,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Beni,Caída de personas - pasajeros,0,63096,2202,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Beni,Choque a objeto fijo y vehículo detenido,0,63096,2202,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Beni,Colisiones,212,63096,2202,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Beni,"Embarrancamiento, deslizamiento y encunetamiento",0,63096,2202,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Beni,Otros hechos de tránsito,0,63096,2202,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Beni,Vuelcos,0,63096,2202,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Chuquisaca,Atropellos,29,107491,3879,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Chuquisaca,Caída de personas - pasajeros,0,107491,3879,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Chuquisaca,Choque a objeto fijo y vehículo detenido,115,107491,3879,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Chuquisaca,Colisiones,348,107491,3879,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Chuquisaca,"Embarrancamiento, deslizamiento y encunetamiento",0,107491,3879,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Chuquisaca,Otros hechos de tránsito,0,107491,3879,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Chuquisaca,Vuelcos,0,107491,3879,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Cochabamba,Atropellos,250,619659,27255,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Cochabamba,Caída de personas - pasajeros,0,619659,27255,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Cochabamba,Choque a objeto fijo y vehículo detenido,127,619659,27255,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Cochabamba,Colisiones,570,619659,27255,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Cochabamba,"Embarrancamiento, deslizamiento y encunetamiento",0,619659,27255,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Cochabamba,Otros hechos de tránsito,0,619659,27255,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Cochabamba,Vuelcos,0,619659,27255,dinamico_sin_realimentacion
+accidentes_por_clase,2027,La Paz,Atropellos,1160,658335,27648,dinamico_sin_realimentacion
+accidentes_por_clase,2027,La Paz,Caída de personas - pasajeros,78,658335,27648,dinamico_sin_realimentacion
+accidentes_por_clase,2027,La Paz,Choque a objeto fijo y vehículo detenido,1112,658335,27648,dinamico_sin_realimentacion
+accidentes_por_clase,2027,La Paz,Colisiones,1691,658335,27648,dinamico_sin_realimentacion
+accidentes_por_clase,2027,La Paz,"Embarrancamiento, deslizamiento y encunetamiento",196,658335,27648,dinamico_sin_realimentacion
+accidentes_por_clase,2027,La Paz,Otros hechos de tránsito,137,658335,27648,dinamico_sin_realimentacion
+accidentes_por_clase,2027,La Paz,Vuelcos,152,658335,27648,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Oruro,Atropellos,61,138700,5099,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Oruro,Caída de personas - pasajeros,0,138700,5099,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Oruro,Choque a objeto fijo y vehículo detenido,69,138700,5099,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Oruro,Colisiones,316,138700,5099,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Oruro,"Embarrancamiento, deslizamiento y encunetamiento",0,138700,5099,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Oruro,Otros hechos de tránsito,0,138700,5099,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Oruro,Vuelcos,0,138700,5099,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Pando,Atropellos,0,13054,928,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Pando,Caída de personas - pasajeros,0,13054,928,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Pando,Choque a objeto fijo y vehículo detenido,25,13054,928,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Pando,Colisiones,342,13054,928,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Pando,"Embarrancamiento, deslizamiento y encunetamiento",0,13054,928,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Pando,Otros hechos de tránsito,0,13054,928,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Pando,Vuelcos,0,13054,928,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Potosi,Atropellos,0,100098,3592,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Potosi,Caída de personas - pasajeros,0,100098,3592,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Potosi,Choque a objeto fijo y vehículo detenido,32,100098,3592,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Potosi,Colisiones,240,100098,3592,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Potosi,"Embarrancamiento, deslizamiento y encunetamiento",0,100098,3592,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Potosi,Otros hechos de tránsito,0,100098,3592,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Potosi,Vuelcos,0,100098,3592,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Santa Cruz,Atropellos,992,1095097,53305,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Santa Cruz,Caída de personas - pasajeros,414,1095097,53305,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Santa Cruz,Choque a objeto fijo y vehículo detenido,1301,1095097,53305,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Santa Cruz,Colisiones,4142,1095097,53305,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Santa Cruz,"Embarrancamiento, deslizamiento y encunetamiento",1,1095097,53305,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Santa Cruz,Otros hechos de tránsito,299,1095097,53305,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Santa Cruz,Vuelcos,0,1095097,53305,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Tarija,Atropellos,29,169309,7096,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Tarija,Caída de personas - pasajeros,0,169309,7096,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Tarija,Choque a objeto fijo y vehículo detenido,86,169309,7096,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Tarija,Colisiones,403,169309,7096,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Tarija,"Embarrancamiento, deslizamiento y encunetamiento",0,169309,7096,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Tarija,Otros hechos de tránsito,0,169309,7096,dinamico_sin_realimentacion
+accidentes_por_clase,2027,Tarija,Vuelcos,0,169309,7096,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Beni,Atropellos,0,65274,2178,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Beni,Caída de personas - pasajeros,0,65274,2178,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Beni,Choque a objeto fijo y vehículo detenido,0,65274,2178,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Beni,Colisiones,204,65274,2178,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Beni,"Embarrancamiento, deslizamiento y encunetamiento",0,65274,2178,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Beni,Otros hechos de tránsito,0,65274,2178,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Beni,Vuelcos,0,65274,2178,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Chuquisaca,Atropellos,20,111381,3890,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Chuquisaca,Caída de personas - pasajeros,0,111381,3890,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Chuquisaca,Choque a objeto fijo y vehículo detenido,106,111381,3890,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Chuquisaca,Colisiones,339,111381,3890,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Chuquisaca,"Embarrancamiento, deslizamiento y encunetamiento",0,111381,3890,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Chuquisaca,Otros hechos de tránsito,0,111381,3890,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Chuquisaca,Vuelcos,0,111381,3890,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Cochabamba,Atropellos,231,647653,27994,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Cochabamba,Caída de personas - pasajeros,0,647653,27994,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Cochabamba,Choque a objeto fijo y vehículo detenido,107,647653,27994,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Cochabamba,Colisiones,551,647653,27994,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Cochabamba,"Embarrancamiento, deslizamiento y encunetamiento",0,647653,27994,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Cochabamba,Otros hechos de tránsito,0,647653,27994,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Cochabamba,Vuelcos,0,647653,27994,dinamico_sin_realimentacion
+accidentes_por_clase,2028,La Paz,Atropellos,1140,686721,28386,dinamico_sin_realimentacion
+accidentes_por_clase,2028,La Paz,Caída de personas - pasajeros,58,686721,28386,dinamico_sin_realimentacion
+accidentes_por_clase,2028,La Paz,Choque a objeto fijo y vehículo detenido,1093,686721,28386,dinamico_sin_realimentacion
+accidentes_por_clase,2028,La Paz,Colisiones,1671,686721,28386,dinamico_sin_realimentacion
+accidentes_por_clase,2028,La Paz,"Embarrancamiento, deslizamiento y encunetamiento",176,686721,28386,dinamico_sin_realimentacion
+accidentes_por_clase,2028,La Paz,Otros hechos de tránsito,118,686721,28386,dinamico_sin_realimentacion
+accidentes_por_clase,2028,La Paz,Vuelcos,132,686721,28386,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Oruro,Atropellos,51,143867,5167,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Oruro,Caída de personas - pasajeros,0,143867,5167,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Oruro,Choque a objeto fijo y vehículo detenido,59,143867,5167,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Oruro,Colisiones,306,143867,5167,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Oruro,"Embarrancamiento, deslizamiento y encunetamiento",0,143867,5167,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Oruro,Otros hechos de tránsito,0,143867,5167,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Oruro,Vuelcos,0,143867,5167,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Pando,Atropellos,0,13981,928,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Pando,Caída de personas - pasajeros,0,13981,928,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Pando,Choque a objeto fijo y vehículo detenido,17,13981,928,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Pando,Colisiones,334,13981,928,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Pando,"Embarrancamiento, deslizamiento y encunetamiento",0,13981,928,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Pando,Otros hechos de tránsito,0,13981,928,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Pando,Vuelcos,0,13981,928,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Potosi,Atropellos,0,103663,3565,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Potosi,Caída de personas - pasajeros,0,103663,3565,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Potosi,Choque a objeto fijo y vehículo detenido,24,103663,3565,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Potosi,Colisiones,232,103663,3565,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Potosi,"Embarrancamiento, deslizamiento y encunetamiento",0,103663,3565,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Potosi,Otros hechos de tránsito,0,103663,3565,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Potosi,Vuelcos,0,103663,3565,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Santa Cruz,Atropellos,964,1149568,54471,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Santa Cruz,Caída de personas - pasajeros,386,1149568,54471,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Santa Cruz,Choque a objeto fijo y vehículo detenido,1273,1149568,54471,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Santa Cruz,Colisiones,4115,1149568,54471,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Santa Cruz,"Embarrancamiento, deslizamiento y encunetamiento",0,1149568,54471,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Santa Cruz,Otros hechos de tránsito,272,1149568,54471,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Santa Cruz,Vuelcos,0,1149568,54471,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Tarija,Atropellos,19,176488,7179,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Tarija,Caída de personas - pasajeros,0,176488,7179,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Tarija,Choque a objeto fijo y vehículo detenido,76,176488,7179,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Tarija,Colisiones,393,176488,7179,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Tarija,"Embarrancamiento, deslizamiento y encunetamiento",0,176488,7179,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Tarija,Otros hechos de tránsito,0,176488,7179,dinamico_sin_realimentacion
+accidentes_por_clase,2028,Tarija,Vuelcos,0,176488,7179,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Beni,Atropellos,0,67421,2147,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Beni,Caída de personas - pasajeros,0,67421,2147,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Beni,Choque a objeto fijo y vehículo detenido,0,67421,2147,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Beni,Colisiones,196,67421,2147,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Beni,"Embarrancamiento, deslizamiento y encunetamiento",0,67421,2147,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Beni,Otros hechos de tránsito,0,67421,2147,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Beni,Vuelcos,0,67421,2147,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Chuquisaca,Atropellos,11,115279,3898,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Chuquisaca,Caída de personas - pasajeros,0,115279,3898,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Chuquisaca,Choque a objeto fijo y vehículo detenido,97,115279,3898,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Chuquisaca,Colisiones,331,115279,3898,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Chuquisaca,"Embarrancamiento, deslizamiento y encunetamiento",0,115279,3898,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Chuquisaca,Otros hechos de tránsito,0,115279,3898,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Chuquisaca,Vuelcos,0,115279,3898,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Cochabamba,Atropellos,212,676296,28643,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Cochabamba,Caída de personas - pasajeros,0,676296,28643,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Cochabamba,Choque a objeto fijo y vehículo detenido,88,676296,28643,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Cochabamba,Colisiones,532,676296,28643,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Cochabamba,"Embarrancamiento, deslizamiento y encunetamiento",0,676296,28643,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Cochabamba,Otros hechos de tránsito,0,676296,28643,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Cochabamba,Vuelcos,0,676296,28643,dinamico_sin_realimentacion
+accidentes_por_clase,2029,La Paz,Atropellos,1121,715763,29042,dinamico_sin_realimentacion
+accidentes_por_clase,2029,La Paz,Caída de personas - pasajeros,39,715763,29042,dinamico_sin_realimentacion
+accidentes_por_clase,2029,La Paz,Choque a objeto fijo y vehículo detenido,1074,715763,29042,dinamico_sin_realimentacion
+accidentes_por_clase,2029,La Paz,Colisiones,1652,715763,29042,dinamico_sin_realimentacion
+accidentes_por_clase,2029,La Paz,"Embarrancamiento, deslizamiento y encunetamiento",157,715763,29042,dinamico_sin_realimentacion
+accidentes_por_clase,2029,La Paz,Otros hechos de tránsito,99,715763,29042,dinamico_sin_realimentacion
+accidentes_por_clase,2029,La Paz,Vuelcos,113,715763,29042,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Oruro,Atropellos,41,149083,5216,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Oruro,Caída de personas - pasajeros,0,149083,5216,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Oruro,Choque a objeto fijo y vehículo detenido,50,149083,5216,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Oruro,Colisiones,296,149083,5216,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Oruro,"Embarrancamiento, deslizamiento y encunetamiento",0,149083,5216,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Oruro,Otros hechos de tránsito,0,149083,5216,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Oruro,Vuelcos,0,149083,5216,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Pando,Atropellos,0,14908,928,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Pando,Caída de personas - pasajeros,0,14908,928,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Pando,Choque a objeto fijo y vehículo detenido,9,14908,928,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Pando,Colisiones,326,14908,928,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Pando,"Embarrancamiento, deslizamiento y encunetamiento",0,14908,928,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Pando,Otros hechos de tránsito,0,14908,928,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Pando,Vuelcos,0,14908,928,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Potosi,Atropellos,0,107219,3556,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Potosi,Caída de personas - pasajeros,0,107219,3556,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Potosi,Choque a objeto fijo y vehículo detenido,15,107219,3556,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Potosi,Colisiones,223,107219,3556,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Potosi,"Embarrancamiento, deslizamiento y encunetamiento",0,107219,3556,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Potosi,Otros hechos de tránsito,0,107219,3556,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Potosi,Vuelcos,0,107219,3556,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Santa Cruz,Atropellos,936,1205274,55706,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Santa Cruz,Caída de personas - pasajeros,358,1205274,55706,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Santa Cruz,Choque a objeto fijo y vehículo detenido,1245,1205274,55706,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Santa Cruz,Colisiones,4086,1205274,55706,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Santa Cruz,"Embarrancamiento, deslizamiento y encunetamiento",0,1205274,55706,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Santa Cruz,Otros hechos de tránsito,243,1205274,55706,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Santa Cruz,Vuelcos,0,1205274,55706,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Tarija,Atropellos,8,183755,7267,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Tarija,Caída de personas - pasajeros,0,183755,7267,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Tarija,Choque a objeto fijo y vehículo detenido,66,183755,7267,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Tarija,Colisiones,383,183755,7267,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Tarija,"Embarrancamiento, deslizamiento y encunetamiento",0,183755,7267,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Tarija,Otros hechos de tránsito,0,183755,7267,dinamico_sin_realimentacion
+accidentes_por_clase,2029,Tarija,Vuelcos,0,183755,7267,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Beni,Atropellos,0,69534,2113,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Beni,Caída de personas - pasajeros,0,69534,2113,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Beni,Choque a objeto fijo y vehículo detenido,0,69534,2113,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Beni,Colisiones,187,69534,2113,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Beni,"Embarrancamiento, deslizamiento y encunetamiento",0,69534,2113,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Beni,Otros hechos de tránsito,0,69534,2113,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Beni,Vuelcos,0,69534,2113,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Chuquisaca,Atropellos,2,119186,3907,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Chuquisaca,Caída de personas - pasajeros,0,119186,3907,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Chuquisaca,Choque a objeto fijo y vehículo detenido,88,119186,3907,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Chuquisaca,Colisiones,322,119186,3907,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Chuquisaca,"Embarrancamiento, deslizamiento y encunetamiento",0,119186,3907,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Chuquisaca,Otros hechos de tránsito,0,119186,3907,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Chuquisaca,Vuelcos,0,119186,3907,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Cochabamba,Atropellos,193,705571,29275,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Cochabamba,Caída de personas - pasajeros,0,705571,29275,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Cochabamba,Choque a objeto fijo y vehículo detenido,69,705571,29275,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Cochabamba,Colisiones,513,705571,29275,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Cochabamba,"Embarrancamiento, deslizamiento y encunetamiento",0,705571,29275,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Cochabamba,Otros hechos de tránsito,0,705571,29275,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Cochabamba,Vuelcos,0,705571,29275,dinamico_sin_realimentacion
+accidentes_por_clase,2030,La Paz,Atropellos,1103,745445,29682,dinamico_sin_realimentacion
+accidentes_por_clase,2030,La Paz,Caída de personas - pasajeros,20,745445,29682,dinamico_sin_realimentacion
+accidentes_por_clase,2030,La Paz,Choque a objeto fijo y vehículo detenido,1055,745445,29682,dinamico_sin_realimentacion
+accidentes_por_clase,2030,La Paz,Colisiones,1633,745445,29682,dinamico_sin_realimentacion
+accidentes_por_clase,2030,La Paz,"Embarrancamiento, deslizamiento y encunetamiento",138,745445,29682,dinamico_sin_realimentacion
+accidentes_por_clase,2030,La Paz,Otros hechos de tránsito,80,745445,29682,dinamico_sin_realimentacion
+accidentes_por_clase,2030,La Paz,Vuelcos,94,745445,29682,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Oruro,Atropellos,32,154342,5259,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Oruro,Caída de personas - pasajeros,0,154342,5259,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Oruro,Choque a objeto fijo y vehículo detenido,40,154342,5259,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Oruro,Colisiones,287,154342,5259,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Oruro,"Embarrancamiento, deslizamiento y encunetamiento",0,154342,5259,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Oruro,Otros hechos de tránsito,0,154342,5259,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Oruro,Vuelcos,0,154342,5259,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Pando,Atropellos,0,15836,928,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Pando,Caída de personas - pasajeros,0,15836,928,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Pando,Choque a objeto fijo y vehículo detenido,0,15836,928,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Pando,Colisiones,317,15836,928,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Pando,"Embarrancamiento, deslizamiento y encunetamiento",0,15836,928,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Pando,Otros hechos de tránsito,0,15836,928,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Pando,Vuelcos,0,15836,928,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Potosi,Atropellos,0,110772,3553,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Potosi,Caída de personas - pasajeros,0,110772,3553,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Potosi,Choque a objeto fijo y vehículo detenido,7,110772,3553,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Potosi,Colisiones,214,110772,3553,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Potosi,"Embarrancamiento, deslizamiento y encunetamiento",0,110772,3553,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Potosi,Otros hechos de tránsito,0,110772,3553,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Potosi,Vuelcos,0,110772,3553,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Santa Cruz,Atropellos,907,1262257,56983,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Santa Cruz,Caída de personas - pasajeros,329,1262257,56983,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Santa Cruz,Choque a objeto fijo y vehículo detenido,1216,1262257,56983,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Santa Cruz,Colisiones,4057,1262257,56983,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Santa Cruz,"Embarrancamiento, deslizamiento y encunetamiento",0,1262257,56983,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Santa Cruz,Otros hechos de tránsito,214,1262257,56983,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Santa Cruz,Vuelcos,0,1262257,56983,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Tarija,Atropellos,0,191112,7357,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Tarija,Caída de personas - pasajeros,0,191112,7357,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Tarija,Choque a objeto fijo y vehículo detenido,55,191112,7357,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Tarija,Colisiones,372,191112,7357,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Tarija,"Embarrancamiento, deslizamiento y encunetamiento",0,191112,7357,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Tarija,Otros hechos de tránsito,0,191112,7357,dinamico_sin_realimentacion
+accidentes_por_clase,2030,Tarija,Vuelcos,0,191112,7357,dinamico_sin_realimentacion
+autopartes_robadas,2025,Beni,autopartes_robadas,9,58690,2138,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2025,Chuquisaca,autopartes_robadas,2,99749,3828,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2025,Cochabamba,autopartes_robadas,85,566210,24065,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2025,La Paz,autopartes_robadas,200,604077,24573,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2025,Oruro,autopartes_robadas,26,128634,4626,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2025,Pando,autopartes_robadas,12,11198,928,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2025,Potosi,autopartes_robadas,12,92828,3955,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2025,Santa Cruz,autopartes_robadas,45,989501,51702,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2025,Tarija,autopartes_robadas,19,155189,6979,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,Beni,autopartes_robadas,9,60894,2204,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,Chuquisaca,autopartes_robadas,2,103612,3863,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,Cochabamba,autopartes_robadas,89,592404,26194,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,La Paz,autopartes_robadas,210,630687,26610,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,Oruro,autopartes_robadas,27,133601,4967,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,Pando,autopartes_robadas,13,12126,928,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,Potosi,autopartes_robadas,13,96506,3678,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,Santa Cruz,autopartes_robadas,47,1041792,52291,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2026,Tarija,autopartes_robadas,19,162213,7024,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,Beni,autopartes_robadas,10,63096,2202,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,Chuquisaca,autopartes_robadas,2,107491,3879,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,Cochabamba,autopartes_robadas,93,619659,27255,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,La Paz,autopartes_robadas,219,658335,27648,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,Oruro,autopartes_robadas,29,138700,5099,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,Pando,autopartes_robadas,13,13054,928,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,Potosi,autopartes_robadas,13,100098,3592,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,Santa Cruz,autopartes_robadas,49,1095097,53305,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2027,Tarija,autopartes_robadas,20,169309,7096,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,Beni,autopartes_robadas,10,65274,2178,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,Chuquisaca,autopartes_robadas,3,111381,3890,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,Cochabamba,autopartes_robadas,98,647653,27994,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,La Paz,autopartes_robadas,229,686721,28386,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,Oruro,autopartes_robadas,30,143867,5167,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,Pando,autopartes_robadas,14,13981,928,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,Potosi,autopartes_robadas,14,103663,3565,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,Santa Cruz,autopartes_robadas,51,1149568,54471,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2028,Tarija,autopartes_robadas,21,176488,7179,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,Beni,autopartes_robadas,10,67421,2147,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,Chuquisaca,autopartes_robadas,3,115279,3898,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,Cochabamba,autopartes_robadas,102,676296,28643,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,La Paz,autopartes_robadas,239,715763,29042,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,Oruro,autopartes_robadas,31,149083,5216,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,Pando,autopartes_robadas,14,14908,928,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,Potosi,autopartes_robadas,14,107219,3556,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,Santa Cruz,autopartes_robadas,54,1205274,55706,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2029,Tarija,autopartes_robadas,22,183755,7267,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,Beni,autopartes_robadas,11,69534,2113,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,Chuquisaca,autopartes_robadas,3,119186,3907,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,Cochabamba,autopartes_robadas,106,705571,29275,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,La Paz,autopartes_robadas,250,745445,29682,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,Oruro,autopartes_robadas,33,154342,5259,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,Pando,autopartes_robadas,15,15836,928,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,Potosi,autopartes_robadas,15,110772,3553,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,Santa Cruz,autopartes_robadas,56,1262257,56983,mediana_nacional_2021_2024_ajustada_por_parque
+autopartes_robadas,2030,Tarija,autopartes_robadas,23,191112,7357,mediana_nacional_2021_2024_ajustada_por_parque
+crecimiento_parque_automotor,2025,Beni,crecimiento_vehiculos,2138,58690,2138,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2025,Chuquisaca,crecimiento_vehiculos,3828,99749,3828,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2025,Cochabamba,crecimiento_vehiculos,24065,566210,24065,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2025,La Paz,crecimiento_vehiculos,24573,604077,24573,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2025,Oruro,crecimiento_vehiculos,4626,128634,4626,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2025,Pando,crecimiento_vehiculos,928,11198,928,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2025,Potosi,crecimiento_vehiculos,3955,92828,3955,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2025,Santa Cruz,crecimiento_vehiculos,51702,989501,51702,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2025,Tarija,crecimiento_vehiculos,6979,155189,6979,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,Beni,crecimiento_vehiculos,2204,60894,2204,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,Chuquisaca,crecimiento_vehiculos,3863,103612,3863,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,Cochabamba,crecimiento_vehiculos,26194,592404,26194,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,La Paz,crecimiento_vehiculos,26610,630687,26610,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,Oruro,crecimiento_vehiculos,4967,133601,4967,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,Pando,crecimiento_vehiculos,928,12126,928,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,Potosi,crecimiento_vehiculos,3678,96506,3678,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,Santa Cruz,crecimiento_vehiculos,52291,1041792,52291,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2026,Tarija,crecimiento_vehiculos,7024,162213,7024,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,Beni,crecimiento_vehiculos,2202,63096,2202,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,Chuquisaca,crecimiento_vehiculos,3879,107491,3879,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,Cochabamba,crecimiento_vehiculos,27255,619659,27255,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,La Paz,crecimiento_vehiculos,27648,658335,27648,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,Oruro,crecimiento_vehiculos,5099,138700,5099,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,Pando,crecimiento_vehiculos,928,13054,928,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,Potosi,crecimiento_vehiculos,3592,100098,3592,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,Santa Cruz,crecimiento_vehiculos,53305,1095097,53305,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2027,Tarija,crecimiento_vehiculos,7096,169309,7096,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,Beni,crecimiento_vehiculos,2178,65274,2178,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,Chuquisaca,crecimiento_vehiculos,3890,111381,3890,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,Cochabamba,crecimiento_vehiculos,27994,647653,27994,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,La Paz,crecimiento_vehiculos,28386,686721,28386,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,Oruro,crecimiento_vehiculos,5167,143867,5167,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,Pando,crecimiento_vehiculos,928,13981,928,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,Potosi,crecimiento_vehiculos,3565,103663,3565,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,Santa Cruz,crecimiento_vehiculos,54471,1149568,54471,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2028,Tarija,crecimiento_vehiculos,7179,176488,7179,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,Beni,crecimiento_vehiculos,2147,67421,2147,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,Chuquisaca,crecimiento_vehiculos,3898,115279,3898,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,Cochabamba,crecimiento_vehiculos,28643,676296,28643,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,La Paz,crecimiento_vehiculos,29042,715763,29042,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,Oruro,crecimiento_vehiculos,5216,149083,5216,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,Pando,crecimiento_vehiculos,928,14908,928,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,Potosi,crecimiento_vehiculos,3556,107219,3556,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,Santa Cruz,crecimiento_vehiculos,55706,1205274,55706,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2029,Tarija,crecimiento_vehiculos,7267,183755,7267,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,Beni,crecimiento_vehiculos,2113,69534,2113,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,Chuquisaca,crecimiento_vehiculos,3907,119186,3907,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,Cochabamba,crecimiento_vehiculos,29275,705571,29275,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,La Paz,crecimiento_vehiculos,29682,745445,29682,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,Oruro,crecimiento_vehiculos,5259,154342,5259,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,Pando,crecimiento_vehiculos,928,15836,928,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,Potosi,crecimiento_vehiculos,3553,110772,3553,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,Santa Cruz,crecimiento_vehiculos,56983,1262257,56983,crecimiento_lineal_reparado_con_referencia_historica
+crecimiento_parque_automotor,2030,Tarija,crecimiento_vehiculos,7357,191112,7357,crecimiento_lineal_reparado_con_referencia_historica
+infracciones_transito,2025,Beni,infracciones_transito,11009,58690,2138,simple_parque_sin_realimentacion
+infracciones_transito,2025,Chuquisaca,infracciones_transito,14464,99749,3828,simple_parque_sin_realimentacion
+infracciones_transito,2025,Cochabamba,infracciones_transito,53718,566210,24065,simple_parque_sin_realimentacion
+infracciones_transito,2025,La Paz,infracciones_transito,56905,604077,24573,simple_parque_sin_realimentacion
+infracciones_transito,2025,Oruro,infracciones_transito,16895,128634,4626,simple_parque_sin_realimentacion
+infracciones_transito,2025,Pando,infracciones_transito,7013,11198,928,simple_parque_sin_realimentacion
+infracciones_transito,2025,Potosi,infracciones_transito,13882,92828,3955,simple_parque_sin_realimentacion
+infracciones_transito,2025,Santa Cruz,infracciones_transito,89339,989501,51702,simple_parque_sin_realimentacion
+infracciones_transito,2025,Tarija,infracciones_transito,19130,155189,6979,simple_parque_sin_realimentacion
+infracciones_transito,2026,Beni,infracciones_transito,11195,60894,2204,simple_parque_sin_realimentacion
+infracciones_transito,2026,Chuquisaca,infracciones_transito,14789,103612,3863,simple_parque_sin_realimentacion
+infracciones_transito,2026,Cochabamba,infracciones_transito,55923,592404,26194,simple_parque_sin_realimentacion
+infracciones_transito,2026,La Paz,infracciones_transito,59144,630687,26610,simple_parque_sin_realimentacion
+infracciones_transito,2026,Oruro,infracciones_transito,17313,133601,4967,simple_parque_sin_realimentacion
+infracciones_transito,2026,Pando,infracciones_transito,7091,12126,928,simple_parque_sin_realimentacion
+infracciones_transito,2026,Potosi,infracciones_transito,14191,96506,3678,simple_parque_sin_realimentacion
+infracciones_transito,2026,Santa Cruz,infracciones_transito,93740,1041792,52291,simple_parque_sin_realimentacion
+infracciones_transito,2026,Tarija,infracciones_transito,19721,162213,7024,simple_parque_sin_realimentacion
+infracciones_transito,2027,Beni,infracciones_transito,11380,63096,2202,simple_parque_sin_realimentacion
+infracciones_transito,2027,Chuquisaca,infracciones_transito,15116,107491,3879,simple_parque_sin_realimentacion
+infracciones_transito,2027,Cochabamba,infracciones_transito,58216,619659,27255,simple_parque_sin_realimentacion
+infracciones_transito,2027,La Paz,infracciones_transito,61471,658335,27648,simple_parque_sin_realimentacion
+infracciones_transito,2027,Oruro,infracciones_transito,17742,138700,5099,simple_parque_sin_realimentacion
+infracciones_transito,2027,Pando,infracciones_transito,7169,13054,928,simple_parque_sin_realimentacion
+infracciones_transito,2027,Potosi,infracciones_transito,14494,100098,3592,simple_parque_sin_realimentacion
+infracciones_transito,2027,Santa Cruz,infracciones_transito,98226,1095097,53305,simple_parque_sin_realimentacion
+infracciones_transito,2027,Tarija,infracciones_transito,20318,169309,7096,simple_parque_sin_realimentacion
+infracciones_transito,2028,Beni,infracciones_transito,11563,65274,2178,simple_parque_sin_realimentacion
+infracciones_transito,2028,Chuquisaca,infracciones_transito,15443,111381,3890,simple_parque_sin_realimentacion
+infracciones_transito,2028,Cochabamba,infracciones_transito,60572,647653,27994,simple_parque_sin_realimentacion
+infracciones_transito,2028,La Paz,infracciones_transito,63860,686721,28386,simple_parque_sin_realimentacion
+infracciones_transito,2028,Oruro,infracciones_transito,18177,143867,5167,simple_parque_sin_realimentacion
+infracciones_transito,2028,Pando,infracciones_transito,7247,13981,928,simple_parque_sin_realimentacion
+infracciones_transito,2028,Potosi,infracciones_transito,14794,103663,3565,simple_parque_sin_realimentacion
+infracciones_transito,2028,Santa Cruz,infracciones_transito,102810,1149568,54471,simple_parque_sin_realimentacion
+infracciones_transito,2028,Tarija,infracciones_transito,20922,176488,7179,simple_parque_sin_realimentacion
+infracciones_transito,2029,Beni,infracciones_transito,11744,67421,2147,simple_parque_sin_realimentacion
+infracciones_transito,2029,Chuquisaca,infracciones_transito,15771,115279,3898,simple_parque_sin_realimentacion
+infracciones_transito,2029,Cochabamba,infracciones_transito,62982,676296,28643,simple_parque_sin_realimentacion
+infracciones_transito,2029,La Paz,infracciones_transito,66304,715763,29042,simple_parque_sin_realimentacion
+infracciones_transito,2029,Oruro,infracciones_transito,18616,149083,5216,simple_parque_sin_realimentacion
+infracciones_transito,2029,Pando,infracciones_transito,7325,14908,928,simple_parque_sin_realimentacion
+infracciones_transito,2029,Potosi,infracciones_transito,15093,107219,3556,simple_parque_sin_realimentacion
+infracciones_transito,2029,Santa Cruz,infracciones_transito,107497,1205274,55706,simple_parque_sin_realimentacion
+infracciones_transito,2029,Tarija,infracciones_transito,21534,183755,7267,simple_parque_sin_realimentacion
+infracciones_transito,2030,Beni,infracciones_transito,11922,69534,2113,simple_parque_sin_realimentacion
+infracciones_transito,2030,Chuquisaca,infracciones_transito,16100,119186,3907,simple_parque_sin_realimentacion
+infracciones_transito,2030,Cochabamba,infracciones_transito,65446,705571,29275,simple_parque_sin_realimentacion
+infracciones_transito,2030,La Paz,infracciones_transito,68801,745445,29682,simple_parque_sin_realimentacion
+infracciones_transito,2030,Oruro,infracciones_transito,19058,154342,5259,simple_parque_sin_realimentacion
+infracciones_transito,2030,Pando,infracciones_transito,7403,15836,928,simple_parque_sin_realimentacion
+infracciones_transito,2030,Potosi,infracciones_transito,15392,110772,3553,simple_parque_sin_realimentacion
+infracciones_transito,2030,Santa Cruz,infracciones_transito,112293,1262257,56983,simple_parque_sin_realimentacion
+infracciones_transito,2030,Tarija,infracciones_transito,22153,191112,7357,simple_parque_sin_realimentacion
+personas_heridas,2025,Beni,personas_heridas,154,58690,2138,dinamico_sin_realimentacion
+personas_heridas,2025,Chuquisaca,personas_heridas,394,99749,3828,dinamico_sin_realimentacion
+personas_heridas,2025,Cochabamba,personas_heridas,2083,566210,24065,dinamico_sin_realimentacion
+personas_heridas,2025,La Paz,personas_heridas,4386,604077,24573,dinamico_sin_realimentacion
+personas_heridas,2025,Oruro,personas_heridas,689,128634,4626,dinamico_sin_realimentacion
+personas_heridas,2025,Pando,personas_heridas,174,11198,928,dinamico_sin_realimentacion
+personas_heridas,2025,Potosi,personas_heridas,540,92828,3955,dinamico_sin_realimentacion
+personas_heridas,2025,Santa Cruz,personas_heridas,5280,989501,51702,dinamico_sin_realimentacion
+personas_heridas,2025,Tarija,personas_heridas,787,155189,6979,dinamico_sin_realimentacion
+personas_heridas,2026,Beni,personas_heridas,138,60894,2204,dinamico_sin_realimentacion
+personas_heridas,2026,Chuquisaca,personas_heridas,378,103612,3863,dinamico_sin_realimentacion
+personas_heridas,2026,Cochabamba,personas_heridas,2115,592404,26194,dinamico_sin_realimentacion
+personas_heridas,2026,La Paz,personas_heridas,4416,630687,26610,dinamico_sin_realimentacion
+personas_heridas,2026,Oruro,personas_heridas,679,133601,4967,dinamico_sin_realimentacion
+personas_heridas,2026,Pando,personas_heridas,157,12126,928,dinamico_sin_realimentacion
+personas_heridas,2026,Potosi,personas_heridas,518,96506,3678,dinamico_sin_realimentacion
+personas_heridas,2026,Santa Cruz,personas_heridas,5291,1041792,52291,dinamico_sin_realimentacion
+personas_heridas,2026,Tarija,personas_heridas,772,162213,7024,dinamico_sin_realimentacion
+personas_heridas,2027,Beni,personas_heridas,121,63096,2202,dinamico_sin_realimentacion
+personas_heridas,2027,Chuquisaca,personas_heridas,362,107491,3879,dinamico_sin_realimentacion
+personas_heridas,2027,Cochabamba,personas_heridas,2127,619659,27255,dinamico_sin_realimentacion
+personas_heridas,2027,La Paz,personas_heridas,4428,658335,27648,dinamico_sin_realimentacion
+personas_heridas,2027,Oruro,personas_heridas,666,138700,5099,dinamico_sin_realimentacion
+personas_heridas,2027,Pando,personas_heridas,139,13054,928,dinamico_sin_realimentacion
+personas_heridas,2027,Potosi,personas_heridas,499,100098,3592,dinamico_sin_realimentacion
+personas_heridas,2027,Santa Cruz,personas_heridas,5311,1095097,53305,dinamico_sin_realimentacion
+personas_heridas,2027,Tarija,personas_heridas,758,169309,7096,dinamico_sin_realimentacion
+personas_heridas,2028,Beni,personas_heridas,104,65274,2178,dinamico_sin_realimentacion
+personas_heridas,2028,Chuquisaca,personas_heridas,345,111381,3890,dinamico_sin_realimentacion
+personas_heridas,2028,Cochabamba,personas_heridas,2133,647653,27994,dinamico_sin_realimentacion
+personas_heridas,2028,La Paz,personas_heridas,4434,686721,28386,dinamico_sin_realimentacion
+personas_heridas,2028,Oruro,personas_heridas,651,143867,5167,dinamico_sin_realimentacion
+personas_heridas,2028,Pando,personas_heridas,121,13981,928,dinamico_sin_realimentacion
+personas_heridas,2028,Potosi,personas_heridas,482,103663,3565,dinamico_sin_realimentacion
+personas_heridas,2028,Santa Cruz,personas_heridas,5335,1149568,54471,dinamico_sin_realimentacion
+personas_heridas,2028,Tarija,personas_heridas,744,176488,7179,dinamico_sin_realimentacion
+personas_heridas,2029,Beni,personas_heridas,86,67421,2147,dinamico_sin_realimentacion
+personas_heridas,2029,Chuquisaca,personas_heridas,329,115279,3898,dinamico_sin_realimentacion
+personas_heridas,2029,Cochabamba,personas_heridas,2137,676296,28643,dinamico_sin_realimentacion
+personas_heridas,2029,La Paz,personas_heridas,4439,715763,29042,dinamico_sin_realimentacion
+personas_heridas,2029,Oruro,personas_heridas,636,149083,5216,dinamico_sin_realimentacion
+personas_heridas,2029,Pando,personas_heridas,104,14908,928,dinamico_sin_realimentacion
+personas_heridas,2029,Potosi,personas_heridas,465,107219,3556,dinamico_sin_realimentacion
+personas_heridas,2029,Santa Cruz,personas_heridas,5360,1205274,55706,dinamico_sin_realimentacion
+personas_heridas,2029,Tarija,personas_heridas,730,183755,7267,dinamico_sin_realimentacion
+personas_heridas,2030,Beni,personas_heridas,68,69534,2113,dinamico_sin_realimentacion
+personas_heridas,2030,Chuquisaca,personas_heridas,313,119186,3907,dinamico_sin_realimentacion
+personas_heridas,2030,Cochabamba,personas_heridas,2142,705571,29275,dinamico_sin_realimentacion
+personas_heridas,2030,La Paz,personas_heridas,4444,745445,29682,dinamico_sin_realimentacion
+personas_heridas,2030,Oruro,personas_heridas,621,154342,5259,dinamico_sin_realimentacion
+personas_heridas,2030,Pando,personas_heridas,86,15836,928,dinamico_sin_realimentacion
+personas_heridas,2030,Potosi,personas_heridas,449,110772,3553,dinamico_sin_realimentacion
+personas_heridas,2030,Santa Cruz,personas_heridas,5386,1262257,56983,dinamico_sin_realimentacion
+personas_heridas,2030,Tarija,personas_heridas,717,191112,7357,dinamico_sin_realimentacion
+personas_muertas,2025,Beni,personas_muertas,96,58690,2138,simple_parque_sin_realimentacion
+personas_muertas,2025,Chuquisaca,personas_muertas,114,99749,3828,simple_parque_sin_realimentacion
+personas_muertas,2025,Cochabamba,personas_muertas,312,566210,24065,simple_parque_sin_realimentacion
+personas_muertas,2025,La Paz,personas_muertas,328,604077,24573,simple_parque_sin_realimentacion
+personas_muertas,2025,Oruro,personas_muertas,126,128634,4626,simple_parque_sin_realimentacion
+personas_muertas,2025,Pando,personas_muertas,76,11198,928,simple_parque_sin_realimentacion
+personas_muertas,2025,Potosi,personas_muertas,111,92828,3955,simple_parque_sin_realimentacion
+personas_muertas,2025,Santa Cruz,personas_muertas,492,989501,51702,simple_parque_sin_realimentacion
+personas_muertas,2025,Tarija,personas_muertas,137,155189,6979,simple_parque_sin_realimentacion
+personas_muertas,2026,Beni,personas_muertas,97,60894,2204,simple_parque_sin_realimentacion
+personas_muertas,2026,Chuquisaca,personas_muertas,115,103612,3863,simple_parque_sin_realimentacion
+personas_muertas,2026,Cochabamba,personas_muertas,323,592404,26194,simple_parque_sin_realimentacion
+personas_muertas,2026,La Paz,personas_muertas,339,630687,26610,simple_parque_sin_realimentacion
+personas_muertas,2026,Oruro,personas_muertas,128,133601,4967,simple_parque_sin_realimentacion
+personas_muertas,2026,Pando,personas_muertas,77,12126,928,simple_parque_sin_realimentacion
+personas_muertas,2026,Potosi,personas_muertas,112,96506,3678,simple_parque_sin_realimentacion
+personas_muertas,2026,Santa Cruz,personas_muertas,514,1041792,52291,simple_parque_sin_realimentacion
+personas_muertas,2026,Tarija,personas_muertas,140,162213,7024,simple_parque_sin_realimentacion
+personas_muertas,2027,Beni,personas_muertas,98,63096,2202,simple_parque_sin_realimentacion
+personas_muertas,2027,Chuquisaca,personas_muertas,117,107491,3879,simple_parque_sin_realimentacion
+personas_muertas,2027,Cochabamba,personas_muertas,335,619659,27255,simple_parque_sin_realimentacion
+personas_muertas,2027,La Paz,personas_muertas,351,658335,27648,simple_parque_sin_realimentacion
+personas_muertas,2027,Oruro,personas_muertas,130,138700,5099,simple_parque_sin_realimentacion
+personas_muertas,2027,Pando,personas_muertas,77,13054,928,simple_parque_sin_realimentacion
+personas_muertas,2027,Potosi,personas_muertas,114,100098,3592,simple_parque_sin_realimentacion
+personas_muertas,2027,Santa Cruz,personas_muertas,536,1095097,53305,simple_parque_sin_realimentacion
+personas_muertas,2027,Tarija,personas_muertas,143,169309,7096,simple_parque_sin_realimentacion
+personas_muertas,2028,Beni,personas_muertas,99,65274,2178,simple_parque_sin_realimentacion
+personas_muertas,2028,Chuquisaca,personas_muertas,119,111381,3890,simple_parque_sin_realimentacion
+personas_muertas,2028,Cochabamba,personas_muertas,346,647653,27994,simple_parque_sin_realimentacion
+personas_muertas,2028,La Paz,personas_muertas,363,686721,28386,simple_parque_sin_realimentacion
+personas_muertas,2028,Oruro,personas_muertas,132,143867,5167,simple_parque_sin_realimentacion
+personas_muertas,2028,Pando,personas_muertas,77,13981,928,simple_parque_sin_realimentacion
+personas_muertas,2028,Potosi,personas_muertas,115,103663,3565,simple_parque_sin_realimentacion
+personas_muertas,2028,Santa Cruz,personas_muertas,560,1149568,54471,simple_parque_sin_realimentacion
+personas_muertas,2028,Tarija,personas_muertas,146,176488,7179,simple_parque_sin_realimentacion
+personas_muertas,2029,Beni,personas_muertas,100,67421,2147,simple_parque_sin_realimentacion
+personas_muertas,2029,Chuquisaca,personas_muertas,120,115279,3898,simple_parque_sin_realimentacion
+personas_muertas,2029,Cochabamba,personas_muertas,359,676296,28643,simple_parque_sin_realimentacion
+personas_muertas,2029,La Paz,personas_muertas,375,715763,29042,simple_parque_sin_realimentacion
+personas_muertas,2029,Oruro,personas_muertas,135,149083,5216,simple_parque_sin_realimentacion
+personas_muertas,2029,Pando,personas_muertas,78,14908,928,simple_parque_sin_realimentacion
+personas_muertas,2029,Potosi,personas_muertas,117,107219,3556,simple_parque_sin_realimentacion
+personas_muertas,2029,Santa Cruz,personas_muertas,583,1205274,55706,simple_parque_sin_realimentacion
+personas_muertas,2029,Tarija,personas_muertas,149,183755,7267,simple_parque_sin_realimentacion
+personas_muertas,2030,Beni,personas_muertas,101,69534,2113,simple_parque_sin_realimentacion
+personas_muertas,2030,Chuquisaca,personas_muertas,122,119186,3907,simple_parque_sin_realimentacion
+personas_muertas,2030,Cochabamba,personas_muertas,371,705571,29275,simple_parque_sin_realimentacion
+personas_muertas,2030,La Paz,personas_muertas,388,745445,29682,simple_parque_sin_realimentacion
+personas_muertas,2030,Oruro,personas_muertas,137,154342,5259,simple_parque_sin_realimentacion
+personas_muertas,2030,Pando,personas_muertas,78,15836,928,simple_parque_sin_realimentacion
+personas_muertas,2030,Potosi,personas_muertas,118,110772,3553,simple_parque_sin_realimentacion
+personas_muertas,2030,Santa Cruz,personas_muertas,607,1262257,56983,simple_parque_sin_realimentacion
+personas_muertas,2030,Tarija,personas_muertas,153,191112,7357,simple_parque_sin_realimentacion
+vehiculos_robados,2025,Beni,vehiculos_robados,622,58690,2138,dinamico_sin_realimentacion
+vehiculos_robados,2025,Chuquisaca,vehiculos_robados,58,99749,3828,dinamico_sin_realimentacion
+vehiculos_robados,2025,Cochabamba,vehiculos_robados,910,566210,24065,dinamico_sin_realimentacion
+vehiculos_robados,2025,La Paz,vehiculos_robados,318,604077,24573,dinamico_sin_realimentacion
+vehiculos_robados,2025,Oruro,vehiculos_robados,54,128634,4626,dinamico_sin_realimentacion
+vehiculos_robados,2025,Pando,vehiculos_robados,319,11198,928,dinamico_sin_realimentacion
+vehiculos_robados,2025,Potosi,vehiculos_robados,52,92828,3955,dinamico_sin_realimentacion
+vehiculos_robados,2025,Santa Cruz,vehiculos_robados,1008,989501,51702,dinamico_sin_realimentacion
+vehiculos_robados,2025,Tarija,vehiculos_robados,319,155189,6979,dinamico_sin_realimentacion
+vehiculos_robados,2026,Beni,vehiculos_robados,619,60894,2204,dinamico_sin_realimentacion
+vehiculos_robados,2026,Chuquisaca,vehiculos_robados,55,103612,3863,dinamico_sin_realimentacion
+vehiculos_robados,2026,Cochabamba,vehiculos_robados,901,592404,26194,dinamico_sin_realimentacion
+vehiculos_robados,2026,La Paz,vehiculos_robados,309,630687,26610,dinamico_sin_realimentacion
+vehiculos_robados,2026,Oruro,vehiculos_robados,51,133601,4967,dinamico_sin_realimentacion
+vehiculos_robados,2026,Pando,vehiculos_robados,316,12126,928,dinamico_sin_realimentacion
+vehiculos_robados,2026,Potosi,vehiculos_robados,51,96506,3678,dinamico_sin_realimentacion
+vehiculos_robados,2026,Santa Cruz,vehiculos_robados,1007,1041792,52291,dinamico_sin_realimentacion
+vehiculos_robados,2026,Tarija,vehiculos_robados,316,162213,7024,dinamico_sin_realimentacion
+vehiculos_robados,2027,Beni,vehiculos_robados,617,63096,2202,dinamico_sin_realimentacion
+vehiculos_robados,2027,Chuquisaca,vehiculos_robados,52,107491,3879,dinamico_sin_realimentacion
+vehiculos_robados,2027,Cochabamba,vehiculos_robados,895,619659,27255,dinamico_sin_realimentacion
+vehiculos_robados,2027,La Paz,vehiculos_robados,304,658335,27648,dinamico_sin_realimentacion
+vehiculos_robados,2027,Oruro,vehiculos_robados,48,138700,5099,dinamico_sin_realimentacion
+vehiculos_robados,2027,Pando,vehiculos_robados,313,13054,928,dinamico_sin_realimentacion
+vehiculos_robados,2027,Potosi,vehiculos_robados,49,100098,3592,dinamico_sin_realimentacion
+vehiculos_robados,2027,Santa Cruz,vehiculos_robados,1003,1095097,53305,dinamico_sin_realimentacion
+vehiculos_robados,2027,Tarija,vehiculos_robados,314,169309,7096,dinamico_sin_realimentacion
+vehiculos_robados,2028,Beni,vehiculos_robados,614,65274,2178,dinamico_sin_realimentacion
+vehiculos_robados,2028,Chuquisaca,vehiculos_robados,50,111381,3890,dinamico_sin_realimentacion
+vehiculos_robados,2028,Cochabamba,vehiculos_robados,891,647653,27994,dinamico_sin_realimentacion
+vehiculos_robados,2028,La Paz,vehiculos_robados,300,686721,28386,dinamico_sin_realimentacion
+vehiculos_robados,2028,Oruro,vehiculos_robados,45,143867,5167,dinamico_sin_realimentacion
+vehiculos_robados,2028,Pando,vehiculos_robados,311,13981,928,dinamico_sin_realimentacion
+vehiculos_robados,2028,Potosi,vehiculos_robados,46,103663,3565,dinamico_sin_realimentacion
+vehiculos_robados,2028,Santa Cruz,vehiculos_robados,1000,1149568,54471,dinamico_sin_realimentacion
+vehiculos_robados,2028,Tarija,vehiculos_robados,311,176488,7179,dinamico_sin_realimentacion
+vehiculos_robados,2029,Beni,vehiculos_robados,611,67421,2147,dinamico_sin_realimentacion
+vehiculos_robados,2029,Chuquisaca,vehiculos_robados,47,115279,3898,dinamico_sin_realimentacion
+vehiculos_robados,2029,Cochabamba,vehiculos_robados,888,676296,28643,dinamico_sin_realimentacion
+vehiculos_robados,2029,La Paz,vehiculos_robados,296,715763,29042,dinamico_sin_realimentacion
+vehiculos_robados,2029,Oruro,vehiculos_robados,42,149083,5216,dinamico_sin_realimentacion
+vehiculos_robados,2029,Pando,vehiculos_robados,308,14908,928,dinamico_sin_realimentacion
+vehiculos_robados,2029,Potosi,vehiculos_robados,43,107219,3556,dinamico_sin_realimentacion
+vehiculos_robados,2029,Santa Cruz,vehiculos_robados,996,1205274,55706,dinamico_sin_realimentacion
+vehiculos_robados,2029,Tarija,vehiculos_robados,308,183755,7267,dinamico_sin_realimentacion
+vehiculos_robados,2030,Beni,vehiculos_robados,609,69534,2113,dinamico_sin_realimentacion
+vehiculos_robados,2030,Chuquisaca,vehiculos_robados,44,119186,3907,dinamico_sin_realimentacion
+vehiculos_robados,2030,Cochabamba,vehiculos_robados,885,705571,29275,dinamico_sin_realimentacion
+vehiculos_robados,2030,La Paz,vehiculos_robados,293,745445,29682,dinamico_sin_realimentacion
+vehiculos_robados,2030,Oruro,vehiculos_robados,39,154342,5259,dinamico_sin_realimentacion
+vehiculos_robados,2030,Pando,vehiculos_robados,305,15836,928,dinamico_sin_realimentacion
+vehiculos_robados,2030,Potosi,vehiculos_robados,41,110772,3553,dinamico_sin_realimentacion
+vehiculos_robados,2030,Santa Cruz,vehiculos_robados,992,1262257,56983,dinamico_sin_realimentacion
+vehiculos_robados,2030,Tarija,vehiculos_robados,306,191112,7357,dinamico_sin_realimentacion

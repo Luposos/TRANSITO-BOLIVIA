@@ -1,0 +1,1360 @@
+﻿anio,departamento,variable_objetivo,categoria_objetivo,nivel_registro,valor_objetivo,unidad,parque_automotor_departamento,parque_particular,parque_publico,parque_oficial,parque_automotor_bolivia,fila_origen_excel,archivo_origen
+2008,Bolivia,accidentes_registrados,TOTAL,total_nacional,39874,accidentes,,,,,842857,7,3080301.xlsx
+2009,Bolivia,accidentes_registrados,TOTAL,total_nacional,41882,accidentes,,,,,905870,7,3080301.xlsx
+2010,Bolivia,accidentes_registrados,TOTAL,total_nacional,39035,accidentes,,,,,961228,7,3080301.xlsx
+2011,Bolivia,accidentes_registrados,TOTAL,total_nacional,39407,accidentes,,,,,1082984,7,3080301.xlsx
+2012,Bolivia,accidentes_registrados,TOTAL,total_nacional,39799,accidentes,,,,,1206751,7,3080301.xlsx
+2013,Bolivia,accidentes_registrados,TOTAL,total_nacional,36512,accidentes,,,,,1326833,7,3080301.xlsx
+2014,Bolivia,accidentes_registrados,TOTAL,total_nacional,31782,accidentes,,,,,1456428,7,3080301.xlsx
+2015,Bolivia,accidentes_registrados,TOTAL,total_nacional,30792,accidentes,,,,,1574552,7,3080301.xlsx
+2016,Bolivia,accidentes_registrados,TOTAL,total_nacional,28665,accidentes,,,,,1711003,7,3080301.xlsx
+2017,Bolivia,accidentes_registrados,TOTAL,total_nacional,25498,accidentes,,,,,1800354,7,3080301.xlsx
+2018,Bolivia,accidentes_registrados,TOTAL,total_nacional,20972,accidentes,,,,,1910127,7,3080301.xlsx
+2019,Bolivia,accidentes_registrados,TOTAL,total_nacional,20532,accidentes,,,,,2013400,7,3080301.xlsx
+2020,Bolivia,accidentes_registrados,TOTAL,total_nacional,13741,accidentes,,,,,2109117,7,3080301.xlsx
+2021,Bolivia,accidentes_registrados,TOTAL,total_nacional,15377,accidentes,,,,,2226662,7,3080301.xlsx
+2022,Bolivia,accidentes_registrados,TOTAL,total_nacional,17761,accidentes,,,,,2346392,7,3080301.xlsx
+2023,Bolivia,accidentes_registrados,TOTAL,total_nacional,18570,accidentes,,,,,2470622,7,3080301.xlsx
+2024,Bolivia,accidentes_registrados,TOTAL,total_nacional,18304,accidentes,,,,,2583283,7,3080301.xlsx
+2008,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,5779,accidentes,,,,,842857,8,3080301.xlsx
+2009,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,6041,accidentes,,,,,905870,8,3080301.xlsx
+2010,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,6084,accidentes,,,,,961228,8,3080301.xlsx
+2011,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,6000,accidentes,,,,,1082984,8,3080301.xlsx
+2012,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,6520,accidentes,,,,,1206751,8,3080301.xlsx
+2013,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,6027,accidentes,,,,,1326833,8,3080301.xlsx
+2014,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,5035,accidentes,,,,,1456428,8,3080301.xlsx
+2015,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,4757,accidentes,,,,,1574552,8,3080301.xlsx
+2016,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,4273,accidentes,,,,,1711003,8,3080301.xlsx
+2017,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,4125,accidentes,,,,,1800354,8,3080301.xlsx
+2018,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,3686,accidentes,,,,,1910127,8,3080301.xlsx
+2019,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,3664,accidentes,,,,,2013400,8,3080301.xlsx
+2020,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,2069,accidentes,,,,,2109117,8,3080301.xlsx
+2021,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,2449,accidentes,,,,,2226662,8,3080301.xlsx
+2022,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,2854,accidentes,,,,,2346392,8,3080301.xlsx
+2023,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,3286,accidentes,,,,,2470622,8,3080301.xlsx
+2024,Bolivia,accidentes_registrados,Atropellos,detalle_clase_nacional,3418,accidentes,,,,,2583283,8,3080301.xlsx
+2008,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,471,accidentes,,,,,842857,9,3080301.xlsx
+2009,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,585,accidentes,,,,,905870,9,3080301.xlsx
+2010,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,793,accidentes,,,,,961228,9,3080301.xlsx
+2011,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,729,accidentes,,,,,1082984,9,3080301.xlsx
+2012,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,797,accidentes,,,,,1206751,9,3080301.xlsx
+2013,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,784,accidentes,,,,,1326833,9,3080301.xlsx
+2014,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,690,accidentes,,,,,1456428,9,3080301.xlsx
+2015,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,523,accidentes,,,,,1574552,9,3080301.xlsx
+2016,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,627,accidentes,,,,,1711003,9,3080301.xlsx
+2017,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,411,accidentes,,,,,1800354,9,3080301.xlsx
+2018,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,277,accidentes,,,,,1910127,9,3080301.xlsx
+2019,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,492,accidentes,,,,,2013400,9,3080301.xlsx
+2020,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,596,accidentes,,,,,2109117,9,3080301.xlsx
+2021,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,674,accidentes,,,,,2226662,9,3080301.xlsx
+2022,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,735,accidentes,,,,,2346392,9,3080301.xlsx
+2023,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,972,accidentes,,,,,2470622,9,3080301.xlsx
+2024,Bolivia,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_nacional,985,accidentes,,,,,2583283,9,3080301.xlsx
+2008,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,9663,accidentes,,,,,842857,10,3080301.xlsx
+2009,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,9559,accidentes,,,,,905870,10,3080301.xlsx
+2010,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,8528,accidentes,,,,,961228,10,3080301.xlsx
+2011,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,8754,accidentes,,,,,1082984,10,3080301.xlsx
+2012,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,8647,accidentes,,,,,1206751,10,3080301.xlsx
+2013,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,8209,accidentes,,,,,1326833,10,3080301.xlsx
+2014,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,7429,accidentes,,,,,1456428,10,3080301.xlsx
+2015,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,7897,accidentes,,,,,1574552,10,3080301.xlsx
+2016,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,6805,accidentes,,,,,1711003,10,3080301.xlsx
+2017,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,5812,accidentes,,,,,1800354,10,3080301.xlsx
+2018,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,4973,accidentes,,,,,1910127,10,3080301.xlsx
+2019,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,4534,accidentes,,,,,2013400,10,3080301.xlsx
+2020,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,3166,accidentes,,,,,2109117,10,3080301.xlsx
+2021,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,3536,accidentes,,,,,2226662,10,3080301.xlsx
+2022,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,3842,accidentes,,,,,2346392,10,3080301.xlsx
+2023,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,3595,accidentes,,,,,2470622,10,3080301.xlsx
+2024,Bolivia,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_nacional,3558,accidentes,,,,,2583283,10,3080301.xlsx
+2008,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,1091,accidentes,,,,,842857,11,3080301.xlsx
+2009,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,1020,accidentes,,,,,905870,11,3080301.xlsx
+2010,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,989,accidentes,,,,,961228,11,3080301.xlsx
+2011,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,1002,accidentes,,,,,1082984,11,3080301.xlsx
+2012,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,1723,accidentes,,,,,1206751,11,3080301.xlsx
+2013,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,1143,accidentes,,,,,1326833,11,3080301.xlsx
+2014,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,1044,accidentes,,,,,1456428,11,3080301.xlsx
+2015,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,770,accidentes,,,,,1574552,11,3080301.xlsx
+2016,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,689,accidentes,,,,,1711003,11,3080301.xlsx
+2017,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,772,accidentes,,,,,1800354,11,3080301.xlsx
+2018,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,554,accidentes,,,,,1910127,11,3080301.xlsx
+2019,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,690,accidentes,,,,,2013400,11,3080301.xlsx
+2020,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,451,accidentes,,,,,2109117,11,3080301.xlsx
+2021,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,652,accidentes,,,,,2226662,11,3080301.xlsx
+2022,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,659,accidentes,,,,,2346392,11,3080301.xlsx
+2023,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,646,accidentes,,,,,2470622,11,3080301.xlsx
+2024,Bolivia,accidentes_registrados,Vuelcos,detalle_clase_nacional,599,accidentes,,,,,2583283,11,3080301.xlsx
+2008,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,21484,accidentes,,,,,842857,12,3080301.xlsx
+2009,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,23279,accidentes,,,,,905870,12,3080301.xlsx
+2010,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,21259,accidentes,,,,,961228,12,3080301.xlsx
+2011,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,21594,accidentes,,,,,1082984,12,3080301.xlsx
+2012,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,20977,accidentes,,,,,1206751,12,3080301.xlsx
+2013,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,18800,accidentes,,,,,1326833,12,3080301.xlsx
+2014,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,16356,accidentes,,,,,1456428,12,3080301.xlsx
+2015,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,15213,accidentes,,,,,1574552,12,3080301.xlsx
+2016,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,14169,accidentes,,,,,1711003,12,3080301.xlsx
+2017,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,12445,accidentes,,,,,1800354,12,3080301.xlsx
+2018,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,9842,accidentes,,,,,1910127,12,3080301.xlsx
+2019,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,9322,accidentes,,,,,2013400,12,3080301.xlsx
+2020,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,6160,accidentes,,,,,2109117,12,3080301.xlsx
+2021,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,6460,accidentes,,,,,2226662,12,3080301.xlsx
+2022,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,7746,accidentes,,,,,2346392,12,3080301.xlsx
+2023,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,8317,accidentes,,,,,2470622,12,3080301.xlsx
+2024,Bolivia,accidentes_registrados,Colisiones,detalle_clase_nacional,8242,accidentes,,,,,2583283,12,3080301.xlsx
+2008,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1355,accidentes,,,,,842857,13,3080301.xlsx
+2009,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1368,accidentes,,,,,905870,13,3080301.xlsx
+2010,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1330,accidentes,,,,,961228,13,3080301.xlsx
+2011,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1312,accidentes,,,,,1082984,13,3080301.xlsx
+2012,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1076,accidentes,,,,,1206751,13,3080301.xlsx
+2013,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1439,accidentes,,,,,1326833,13,3080301.xlsx
+2014,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1138,accidentes,,,,,1456428,13,3080301.xlsx
+2015,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1376,accidentes,,,,,1574552,13,3080301.xlsx
+2016,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1013,accidentes,,,,,1711003,13,3080301.xlsx
+2017,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1200,accidentes,,,,,1800354,13,3080301.xlsx
+2018,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1098,accidentes,,,,,1910127,13,3080301.xlsx
+2019,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,1198,accidentes,,,,,2013400,13,3080301.xlsx
+2020,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,592,accidentes,,,,,2109117,13,3080301.xlsx
+2021,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,751,accidentes,,,,,2226662,13,3080301.xlsx
+2022,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,760,accidentes,,,,,2346392,13,3080301.xlsx
+2023,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,640,accidentes,,,,,2470622,13,3080301.xlsx
+2024,Bolivia,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_nacional,657,accidentes,,,,,2583283,13,3080301.xlsx
+2008,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,31,accidentes,,,,,842857,14,3080301.xlsx
+2009,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,30,accidentes,,,,,905870,14,3080301.xlsx
+2010,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,52,accidentes,,,,,961228,14,3080301.xlsx
+2011,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,16,accidentes,,,,,1082984,14,3080301.xlsx
+2012,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,59,accidentes,,,,,1206751,14,3080301.xlsx
+2013,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,110,accidentes,,,,,1326833,14,3080301.xlsx
+2014,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,90,accidentes,,,,,1456428,14,3080301.xlsx
+2015,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,256,accidentes,,,,,1574552,14,3080301.xlsx
+2016,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,1089,accidentes,,,,,1711003,14,3080301.xlsx
+2017,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,733,accidentes,,,,,1800354,14,3080301.xlsx
+2018,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,542,accidentes,,,,,1910127,14,3080301.xlsx
+2019,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,632,accidentes,,,,,2013400,14,3080301.xlsx
+2020,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,707,accidentes,,,,,2109117,14,3080301.xlsx
+2021,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,855,accidentes,,,,,2226662,14,3080301.xlsx
+2022,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,1165,accidentes,,,,,2346392,14,3080301.xlsx
+2023,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,1114,accidentes,,,,,2470622,14,3080301.xlsx
+2024,Bolivia,accidentes_registrados,Otros hechos de tránsito,detalle_clase_nacional,845,accidentes,,,,,2583283,14,3080301.xlsx
+2008,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,1978,accidentes,32811,29089,3045,677,842857,16,3080301.xlsx
+2009,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,2001,accidentes,35970,31880,3298,792,905870,16,3080301.xlsx
+2010,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,1992,accidentes,38591,34144,3619,828,961228,16,3080301.xlsx
+2011,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,2268,accidentes,43274,38778,3563,933,1082984,16,3080301.xlsx
+2012,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,2372,accidentes,47094,42193,3761,1140,1206751,16,3080301.xlsx
+2013,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,2158,accidentes,52541,47219,3994,1328,1326833,16,3080301.xlsx
+2014,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,1828,accidentes,56896,51258,4078,1560,1456428,16,3080301.xlsx
+2015,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,1415,accidentes,62202,56377,4152,1673,1574552,16,3080301.xlsx
+2016,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,1326,accidentes,67021,61049,4227,1745,1711003,16,3080301.xlsx
+2017,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,1178,accidentes,70480,64485,4196,1799,1800354,16,3080301.xlsx
+2018,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,411,accidentes,74245,68167,4253,1825,1910127,16,3080301.xlsx
+2019,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,478,accidentes,78195,72084,4250,1861,2013400,16,3080301.xlsx
+2020,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,449,accidentes,80971,74794,4288,1889,2109117,16,3080301.xlsx
+2021,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,440,accidentes,84473,78299,4215,1959,2226662,16,3080301.xlsx
+2022,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,407,accidentes,88504,82397,4101,2006,2346392,16,3080301.xlsx
+2023,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,525,accidentes,92190,86078,4049,2063,2470622,16,3080301.xlsx
+2024,Chuquisaca,accidentes_registrados,TOTAL,total_departamento,680,accidentes,95921,89824,4008,2089,2583283,16,3080301.xlsx
+2008,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,268,accidentes,32811,29089,3045,677,842857,17,3080301.xlsx
+2009,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,299,accidentes,35970,31880,3298,792,905870,17,3080301.xlsx
+2010,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,271,accidentes,38591,34144,3619,828,961228,17,3080301.xlsx
+2011,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,297,accidentes,43274,38778,3563,933,1082984,17,3080301.xlsx
+2012,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,292,accidentes,47094,42193,3761,1140,1206751,17,3080301.xlsx
+2013,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,246,accidentes,52541,47219,3994,1328,1326833,17,3080301.xlsx
+2014,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,233,accidentes,56896,51258,4078,1560,1456428,17,3080301.xlsx
+2015,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,204,accidentes,62202,56377,4152,1673,1574552,17,3080301.xlsx
+2016,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,169,accidentes,67021,61049,4227,1745,1711003,17,3080301.xlsx
+2017,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,169,accidentes,70480,64485,4196,1799,1800354,17,3080301.xlsx
+2018,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,88,accidentes,74245,68167,4253,1825,1910127,17,3080301.xlsx
+2019,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,97,accidentes,78195,72084,4250,1861,2013400,17,3080301.xlsx
+2020,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,43,accidentes,80971,74794,4288,1889,2109117,17,3080301.xlsx
+2021,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,74,accidentes,84473,78299,4215,1959,2226662,17,3080301.xlsx
+2022,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,71,accidentes,88504,82397,4101,2006,2346392,17,3080301.xlsx
+2023,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,84,accidentes,92190,86078,4049,2063,2470622,17,3080301.xlsx
+2024,Chuquisaca,accidentes_registrados,Atropellos,detalle_clase_departamento,100,accidentes,95921,89824,4008,2089,2583283,17,3080301.xlsx
+2008,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,22,accidentes,32811,29089,3045,677,842857,18,3080301.xlsx
+2009,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,21,accidentes,35970,31880,3298,792,905870,18,3080301.xlsx
+2010,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,37,accidentes,38591,34144,3619,828,961228,18,3080301.xlsx
+2011,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,55,accidentes,43274,38778,3563,933,1082984,18,3080301.xlsx
+2012,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,61,accidentes,47094,42193,3761,1140,1206751,18,3080301.xlsx
+2013,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,40,accidentes,52541,47219,3994,1328,1326833,18,3080301.xlsx
+2014,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,35,accidentes,56896,51258,4078,1560,1456428,18,3080301.xlsx
+2015,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,22,accidentes,62202,56377,4152,1673,1574552,18,3080301.xlsx
+2016,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,29,accidentes,67021,61049,4227,1745,1711003,18,3080301.xlsx
+2017,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,9,accidentes,70480,64485,4196,1799,1800354,18,3080301.xlsx
+2018,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,7,accidentes,74245,68167,4253,1825,1910127,18,3080301.xlsx
+2019,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,13,accidentes,78195,72084,4250,1861,2013400,18,3080301.xlsx
+2020,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,10,accidentes,80971,74794,4288,1889,2109117,18,3080301.xlsx
+2021,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,15,accidentes,84473,78299,4215,1959,2226662,18,3080301.xlsx
+2022,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,12,accidentes,88504,82397,4101,2006,2346392,18,3080301.xlsx
+2023,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,22,accidentes,92190,86078,4049,2063,2470622,18,3080301.xlsx
+2024,Chuquisaca,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,30,accidentes,95921,89824,4008,2089,2583283,18,3080301.xlsx
+2008,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,635,accidentes,32811,29089,3045,677,842857,19,3080301.xlsx
+2009,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,556,accidentes,35970,31880,3298,792,905870,19,3080301.xlsx
+2010,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,640,accidentes,38591,34144,3619,828,961228,19,3080301.xlsx
+2011,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,649,accidentes,43274,38778,3563,933,1082984,19,3080301.xlsx
+2012,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,727,accidentes,47094,42193,3761,1140,1206751,19,3080301.xlsx
+2013,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,616,accidentes,52541,47219,3994,1328,1326833,19,3080301.xlsx
+2014,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,464,accidentes,56896,51258,4078,1560,1456428,19,3080301.xlsx
+2015,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,392,accidentes,62202,56377,4152,1673,1574552,19,3080301.xlsx
+2016,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,475,accidentes,67021,61049,4227,1745,1711003,19,3080301.xlsx
+2017,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,319,accidentes,70480,64485,4196,1799,1800354,19,3080301.xlsx
+2018,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,103,accidentes,74245,68167,4253,1825,1910127,19,3080301.xlsx
+2019,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,98,accidentes,78195,72084,4250,1861,2013400,19,3080301.xlsx
+2020,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,103,accidentes,80971,74794,4288,1889,2109117,19,3080301.xlsx
+2021,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,94,accidentes,84473,78299,4215,1959,2226662,19,3080301.xlsx
+2022,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,77,accidentes,88504,82397,4101,2006,2346392,19,3080301.xlsx
+2023,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,115,accidentes,92190,86078,4049,2063,2470622,19,3080301.xlsx
+2024,Chuquisaca,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,162,accidentes,95921,89824,4008,2089,2583283,19,3080301.xlsx
+2008,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,39,accidentes,32811,29089,3045,677,842857,20,3080301.xlsx
+2009,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,36,accidentes,35970,31880,3298,792,905870,20,3080301.xlsx
+2010,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,35,accidentes,38591,34144,3619,828,961228,20,3080301.xlsx
+2011,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,71,accidentes,43274,38778,3563,933,1082984,20,3080301.xlsx
+2012,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,141,accidentes,47094,42193,3761,1140,1206751,20,3080301.xlsx
+2013,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,66,accidentes,52541,47219,3994,1328,1326833,20,3080301.xlsx
+2014,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,74,accidentes,56896,51258,4078,1560,1456428,20,3080301.xlsx
+2015,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,30,accidentes,62202,56377,4152,1673,1574552,20,3080301.xlsx
+2016,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,19,accidentes,67021,61049,4227,1745,1711003,20,3080301.xlsx
+2017,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,26,accidentes,70480,64485,4196,1799,1800354,20,3080301.xlsx
+2018,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,8,accidentes,74245,68167,4253,1825,1910127,20,3080301.xlsx
+2019,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,7,accidentes,78195,72084,4250,1861,2013400,20,3080301.xlsx
+2020,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,7,accidentes,80971,74794,4288,1889,2109117,20,3080301.xlsx
+2021,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,22,accidentes,84473,78299,4215,1959,2226662,20,3080301.xlsx
+2022,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,22,accidentes,88504,82397,4101,2006,2346392,20,3080301.xlsx
+2023,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,33,accidentes,92190,86078,4049,2063,2470622,20,3080301.xlsx
+2024,Chuquisaca,accidentes_registrados,Vuelcos,detalle_clase_departamento,34,accidentes,95921,89824,4008,2089,2583283,20,3080301.xlsx
+2008,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,877,accidentes,32811,29089,3045,677,842857,21,3080301.xlsx
+2009,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,947,accidentes,35970,31880,3298,792,905870,21,3080301.xlsx
+2010,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,843,accidentes,38591,34144,3619,828,961228,21,3080301.xlsx
+2011,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,1053,accidentes,43274,38778,3563,933,1082984,21,3080301.xlsx
+2012,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,1074,accidentes,47094,42193,3761,1140,1206751,21,3080301.xlsx
+2013,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,987,accidentes,52541,47219,3994,1328,1326833,21,3080301.xlsx
+2014,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,873,accidentes,56896,51258,4078,1560,1456428,21,3080301.xlsx
+2015,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,631,accidentes,62202,56377,4152,1673,1574552,21,3080301.xlsx
+2016,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,501,accidentes,67021,61049,4227,1745,1711003,21,3080301.xlsx
+2017,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,527,accidentes,70480,64485,4196,1799,1800354,21,3080301.xlsx
+2018,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,148,accidentes,74245,68167,4253,1825,1910127,21,3080301.xlsx
+2019,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,184,accidentes,78195,72084,4250,1861,2013400,21,3080301.xlsx
+2020,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,206,accidentes,80971,74794,4288,1889,2109117,21,3080301.xlsx
+2021,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,134,accidentes,84473,78299,4215,1959,2226662,21,3080301.xlsx
+2022,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,127,accidentes,88504,82397,4101,2006,2346392,21,3080301.xlsx
+2023,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,166,accidentes,92190,86078,4049,2063,2470622,21,3080301.xlsx
+2024,Chuquisaca,accidentes_registrados,Colisiones,detalle_clase_departamento,248,accidentes,95921,89824,4008,2089,2583283,21,3080301.xlsx
+2008,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,135,accidentes,32811,29089,3045,677,842857,22,3080301.xlsx
+2009,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,123,accidentes,35970,31880,3298,792,905870,22,3080301.xlsx
+2010,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,166,accidentes,38591,34144,3619,828,961228,22,3080301.xlsx
+2011,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,139,accidentes,43274,38778,3563,933,1082984,22,3080301.xlsx
+2012,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,74,accidentes,47094,42193,3761,1140,1206751,22,3080301.xlsx
+2013,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,194,accidentes,52541,47219,3994,1328,1326833,22,3080301.xlsx
+2014,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,129,accidentes,56896,51258,4078,1560,1456428,22,3080301.xlsx
+2015,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,108,accidentes,62202,56377,4152,1673,1574552,22,3080301.xlsx
+2016,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,101,accidentes,67021,61049,4227,1745,1711003,22,3080301.xlsx
+2017,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,91,accidentes,70480,64485,4196,1799,1800354,22,3080301.xlsx
+2018,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,38,accidentes,74245,68167,4253,1825,1910127,22,3080301.xlsx
+2019,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,52,accidentes,78195,72084,4250,1861,2013400,22,3080301.xlsx
+2020,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,30,accidentes,80971,74794,4288,1889,2109117,22,3080301.xlsx
+2021,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,64,accidentes,84473,78299,4215,1959,2226662,22,3080301.xlsx
+2022,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,76,accidentes,88504,82397,4101,2006,2346392,22,3080301.xlsx
+2023,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,83,accidentes,92190,86078,4049,2063,2470622,22,3080301.xlsx
+2024,Chuquisaca,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,92,accidentes,95921,89824,4008,2089,2583283,22,3080301.xlsx
+2008,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,32811,29089,3045,677,842857,23,3080301.xlsx
+2009,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,19,accidentes,35970,31880,3298,792,905870,23,3080301.xlsx
+2010,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,38591,34144,3619,828,961228,23,3080301.xlsx
+2011,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,4,accidentes,43274,38778,3563,933,1082984,23,3080301.xlsx
+2012,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,47094,42193,3761,1140,1206751,23,3080301.xlsx
+2013,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,9,accidentes,52541,47219,3994,1328,1326833,23,3080301.xlsx
+2014,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,20,accidentes,56896,51258,4078,1560,1456428,23,3080301.xlsx
+2015,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,28,accidentes,62202,56377,4152,1673,1574552,23,3080301.xlsx
+2016,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,32,accidentes,67021,61049,4227,1745,1711003,23,3080301.xlsx
+2017,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,37,accidentes,70480,64485,4196,1799,1800354,23,3080301.xlsx
+2018,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,19,accidentes,74245,68167,4253,1825,1910127,23,3080301.xlsx
+2019,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,27,accidentes,78195,72084,4250,1861,2013400,23,3080301.xlsx
+2020,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,50,accidentes,80971,74794,4288,1889,2109117,23,3080301.xlsx
+2021,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,37,accidentes,84473,78299,4215,1959,2226662,23,3080301.xlsx
+2022,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,22,accidentes,88504,82397,4101,2006,2346392,23,3080301.xlsx
+2023,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,22,accidentes,92190,86078,4049,2063,2470622,23,3080301.xlsx
+2024,Chuquisaca,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,14,accidentes,95921,89824,4008,2089,2583283,23,3080301.xlsx
+2008,La Paz,accidentes_registrados,TOTAL,total_departamento,18229,accidentes,224252,201153,18424,4675,842857,25,3080301.xlsx
+2009,La Paz,accidentes_registrados,TOTAL,total_departamento,17703,accidentes,235742,211589,18892,5261,905870,25,3080301.xlsx
+2010,La Paz,accidentes_registrados,TOTAL,total_departamento,15779,accidentes,248490,223386,19387,5717,961228,25,3080301.xlsx
+2011,La Paz,accidentes_registrados,TOTAL,total_departamento,17693,accidentes,275087,241141,27431,6515,1082984,25,3080301.xlsx
+2012,La Paz,accidentes_registrados,TOTAL,total_departamento,14992,accidentes,302742,273261,20772,8709,1206751,25,3080301.xlsx
+2013,La Paz,accidentes_registrados,TOTAL,total_departamento,13269,accidentes,331089,303213,17678,10198,1326833,25,3080301.xlsx
+2014,La Paz,accidentes_registrados,TOTAL,total_departamento,10834,accidentes,358015,328197,18224,11594,1456428,25,3080301.xlsx
+2015,La Paz,accidentes_registrados,TOTAL,total_departamento,10478,accidentes,380862,350299,18332,12231,1574552,25,3080301.xlsx
+2016,La Paz,accidentes_registrados,TOTAL,total_departamento,9854,accidentes,407621,375144,19311,13166,1711003,25,3080301.xlsx
+2017,La Paz,accidentes_registrados,TOTAL,total_departamento,7828,accidentes,427922,403771,10523,13628,1800354,25,3080301.xlsx
+2018,La Paz,accidentes_registrados,TOTAL,total_departamento,6809,accidentes,449945,425032,10853,14060,1910127,25,3080301.xlsx
+2019,La Paz,accidentes_registrados,TOTAL,total_departamento,5657,accidentes,471873,445835,11612,14426,2013400,25,3080301.xlsx
+2020,La Paz,accidentes_registrados,TOTAL,total_departamento,3169,accidentes,493878,463761,15443,14674,2109117,25,3080301.xlsx
+2021,La Paz,accidentes_registrados,TOTAL,total_departamento,4571,accidentes,517277,486523,15908,14846,2226662,25,3080301.xlsx
+2022,La Paz,accidentes_registrados,TOTAL,total_departamento,5367,accidentes,538623,506823,16495,15305,2346392,25,3080301.xlsx
+2023,La Paz,accidentes_registrados,TOTAL,total_departamento,4789,accidentes,560217,528185,16391,15641,2470622,25,3080301.xlsx
+2024,La Paz,accidentes_registrados,TOTAL,total_departamento,4858,accidentes,579504,546653,17014,15837,2583283,25,3080301.xlsx
+2008,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,2617,accidentes,224252,201153,18424,4675,842857,26,3080301.xlsx
+2009,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,2562,accidentes,235742,211589,18892,5261,905870,26,3080301.xlsx
+2010,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,2863,accidentes,248490,223386,19387,5717,961228,26,3080301.xlsx
+2011,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,2852,accidentes,275087,241141,27431,6515,1082984,26,3080301.xlsx
+2012,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,2871,accidentes,302742,273261,20772,8709,1206751,26,3080301.xlsx
+2013,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,2555,accidentes,331089,303213,17678,10198,1326833,26,3080301.xlsx
+2014,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1941,accidentes,358015,328197,18224,11594,1456428,26,3080301.xlsx
+2015,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1918,accidentes,380862,350299,18332,12231,1574552,26,3080301.xlsx
+2016,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1708,accidentes,407621,375144,19311,13166,1711003,26,3080301.xlsx
+2017,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1626,accidentes,427922,403771,10523,13628,1800354,26,3080301.xlsx
+2018,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1548,accidentes,449945,425032,10853,14060,1910127,26,3080301.xlsx
+2019,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1428,accidentes,471873,445835,11612,14426,2013400,26,3080301.xlsx
+2020,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,673,accidentes,493878,463761,15443,14674,2109117,26,3080301.xlsx
+2021,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,923,accidentes,517277,486523,15908,14846,2226662,26,3080301.xlsx
+2022,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1080,accidentes,538623,506823,16495,15305,2346392,26,3080301.xlsx
+2023,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1262,accidentes,560217,528185,16391,15641,2470622,26,3080301.xlsx
+2024,La Paz,accidentes_registrados,Atropellos,detalle_clase_departamento,1287,accidentes,579504,546653,17014,15837,2583283,26,3080301.xlsx
+2008,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,183,accidentes,224252,201153,18424,4675,842857,27,3080301.xlsx
+2009,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,146,accidentes,235742,211589,18892,5261,905870,27,3080301.xlsx
+2010,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,183,accidentes,248490,223386,19387,5717,961228,27,3080301.xlsx
+2011,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,165,accidentes,275087,241141,27431,6515,1082984,27,3080301.xlsx
+2012,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,146,accidentes,302742,273261,20772,8709,1206751,27,3080301.xlsx
+2013,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,128,accidentes,331089,303213,17678,10198,1326833,27,3080301.xlsx
+2014,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,99,accidentes,358015,328197,18224,11594,1456428,27,3080301.xlsx
+2015,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,100,accidentes,380862,350299,18332,12231,1574552,27,3080301.xlsx
+2016,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,108,accidentes,407621,375144,19311,13166,1711003,27,3080301.xlsx
+2017,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,146,accidentes,427922,403771,10523,13628,1800354,27,3080301.xlsx
+2018,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,77,accidentes,449945,425032,10853,14060,1910127,27,3080301.xlsx
+2019,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,82,accidentes,471873,445835,11612,14426,2013400,27,3080301.xlsx
+2020,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,52,accidentes,493878,463761,15443,14674,2109117,27,3080301.xlsx
+2021,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,79,accidentes,517277,486523,15908,14846,2226662,27,3080301.xlsx
+2022,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,96,accidentes,538623,506823,16495,15305,2346392,27,3080301.xlsx
+2023,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,116,accidentes,560217,528185,16391,15641,2470622,27,3080301.xlsx
+2024,La Paz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,100,accidentes,579504,546653,17014,15837,2583283,27,3080301.xlsx
+2008,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,4531,accidentes,224252,201153,18424,4675,842857,28,3080301.xlsx
+2009,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,3947,accidentes,235742,211589,18892,5261,905870,28,3080301.xlsx
+2010,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2980,accidentes,248490,223386,19387,5717,961228,28,3080301.xlsx
+2011,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,3870,accidentes,275087,241141,27431,6515,1082984,28,3080301.xlsx
+2012,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,3069,accidentes,302742,273261,20772,8709,1206751,28,3080301.xlsx
+2013,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,3237,accidentes,331089,303213,17678,10198,1326833,28,3080301.xlsx
+2014,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2807,accidentes,358015,328197,18224,11594,1456428,28,3080301.xlsx
+2015,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2845,accidentes,380862,350299,18332,12231,1574552,28,3080301.xlsx
+2016,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2531,accidentes,407621,375144,19311,13166,1711003,28,3080301.xlsx
+2017,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2021,accidentes,427922,403771,10523,13628,1800354,28,3080301.xlsx
+2018,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1847,accidentes,449945,425032,10853,14060,1910127,28,3080301.xlsx
+2019,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1547,accidentes,471873,445835,11612,14426,2013400,28,3080301.xlsx
+2020,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,981,accidentes,493878,463761,15443,14674,2109117,28,3080301.xlsx
+2021,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1370,accidentes,517277,486523,15908,14846,2226662,28,3080301.xlsx
+2022,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1433,accidentes,538623,506823,16495,15305,2346392,28,3080301.xlsx
+2023,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1245,accidentes,560217,528185,16391,15641,2470622,28,3080301.xlsx
+2024,La Paz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1191,accidentes,579504,546653,17014,15837,2583283,28,3080301.xlsx
+2008,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,363,accidentes,224252,201153,18424,4675,842857,29,3080301.xlsx
+2009,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,299,accidentes,235742,211589,18892,5261,905870,29,3080301.xlsx
+2010,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,330,accidentes,248490,223386,19387,5717,961228,29,3080301.xlsx
+2011,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,348,accidentes,275087,241141,27431,6515,1082984,29,3080301.xlsx
+2012,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,544,accidentes,302742,273261,20772,8709,1206751,29,3080301.xlsx
+2013,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,324,accidentes,331089,303213,17678,10198,1326833,29,3080301.xlsx
+2014,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,296,accidentes,358015,328197,18224,11594,1456428,29,3080301.xlsx
+2015,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,270,accidentes,380862,350299,18332,12231,1574552,29,3080301.xlsx
+2016,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,218,accidentes,407621,375144,19311,13166,1711003,29,3080301.xlsx
+2017,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,228,accidentes,427922,403771,10523,13628,1800354,29,3080301.xlsx
+2018,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,176,accidentes,449945,425032,10853,14060,1910127,29,3080301.xlsx
+2019,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,186,accidentes,471873,445835,11612,14426,2013400,29,3080301.xlsx
+2020,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,124,accidentes,493878,463761,15443,14674,2109117,29,3080301.xlsx
+2021,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,210,accidentes,517277,486523,15908,14846,2226662,29,3080301.xlsx
+2022,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,218,accidentes,538623,506823,16495,15305,2346392,29,3080301.xlsx
+2023,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,225,accidentes,560217,528185,16391,15641,2470622,29,3080301.xlsx
+2024,La Paz,accidentes_registrados,Vuelcos,detalle_clase_departamento,186,accidentes,579504,546653,17014,15837,2583283,29,3080301.xlsx
+2008,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,10152,accidentes,224252,201153,18424,4675,842857,30,3080301.xlsx
+2009,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,10406,accidentes,235742,211589,18892,5261,905870,30,3080301.xlsx
+2010,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,8992,accidentes,248490,223386,19387,5717,961228,30,3080301.xlsx
+2011,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,9963,accidentes,275087,241141,27431,6515,1082984,30,3080301.xlsx
+2012,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,8049,accidentes,302742,273261,20772,8709,1206751,30,3080301.xlsx
+2013,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,6575,accidentes,331089,303213,17678,10198,1326833,30,3080301.xlsx
+2014,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,5330,accidentes,358015,328197,18224,11594,1456428,30,3080301.xlsx
+2015,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,4737,accidentes,380862,350299,18332,12231,1574552,30,3080301.xlsx
+2016,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,4429,accidentes,407621,375144,19311,13166,1711003,30,3080301.xlsx
+2017,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,3140,accidentes,427922,403771,10523,13628,1800354,30,3080301.xlsx
+2018,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,2551,accidentes,449945,425032,10853,14060,1910127,30,3080301.xlsx
+2019,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,1772,accidentes,471873,445835,11612,14426,2013400,30,3080301.xlsx
+2020,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,921,accidentes,493878,463761,15443,14674,2109117,30,3080301.xlsx
+2021,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,1360,accidentes,517277,486523,15908,14846,2226662,30,3080301.xlsx
+2022,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,1803,accidentes,538623,506823,16495,15305,2346392,30,3080301.xlsx
+2023,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,1556,accidentes,560217,528185,16391,15641,2470622,30,3080301.xlsx
+2024,La Paz,accidentes_registrados,Colisiones,detalle_clase_departamento,1685,accidentes,579504,546653,17014,15837,2583283,30,3080301.xlsx
+2008,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,381,accidentes,224252,201153,18424,4675,842857,31,3080301.xlsx
+2009,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,341,accidentes,235742,211589,18892,5261,905870,31,3080301.xlsx
+2010,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,423,accidentes,248490,223386,19387,5717,961228,31,3080301.xlsx
+2011,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,494,accidentes,275087,241141,27431,6515,1082984,31,3080301.xlsx
+2012,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,307,accidentes,302742,273261,20772,8709,1206751,31,3080301.xlsx
+2013,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,439,accidentes,331089,303213,17678,10198,1326833,31,3080301.xlsx
+2014,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,345,accidentes,358015,328197,18224,11594,1456428,31,3080301.xlsx
+2015,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,466,accidentes,380862,350299,18332,12231,1574552,31,3080301.xlsx
+2016,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,383,accidentes,407621,375144,19311,13166,1711003,31,3080301.xlsx
+2017,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,317,accidentes,427922,403771,10523,13628,1800354,31,3080301.xlsx
+2018,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,332,accidentes,449945,425032,10853,14060,1910127,31,3080301.xlsx
+2019,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,295,accidentes,471873,445835,11612,14426,2013400,31,3080301.xlsx
+2020,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,160,accidentes,493878,463761,15443,14674,2109117,31,3080301.xlsx
+2021,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,276,accidentes,517277,486523,15908,14846,2226662,31,3080301.xlsx
+2022,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,318,accidentes,538623,506823,16495,15305,2346392,31,3080301.xlsx
+2023,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,236,accidentes,560217,528185,16391,15641,2470622,31,3080301.xlsx
+2024,La Paz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,234,accidentes,579504,546653,17014,15837,2583283,31,3080301.xlsx
+2008,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,224252,201153,18424,4675,842857,32,3080301.xlsx
+2009,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,235742,211589,18892,5261,905870,32,3080301.xlsx
+2010,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,8,accidentes,248490,223386,19387,5717,961228,32,3080301.xlsx
+2011,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,275087,241141,27431,6515,1082984,32,3080301.xlsx
+2012,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,6,accidentes,302742,273261,20772,8709,1206751,32,3080301.xlsx
+2013,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,11,accidentes,331089,303213,17678,10198,1326833,32,3080301.xlsx
+2014,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,16,accidentes,358015,328197,18224,11594,1456428,32,3080301.xlsx
+2015,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,142,accidentes,380862,350299,18332,12231,1574552,32,3080301.xlsx
+2016,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,477,accidentes,407621,375144,19311,13166,1711003,32,3080301.xlsx
+2017,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,350,accidentes,427922,403771,10523,13628,1800354,32,3080301.xlsx
+2018,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,278,accidentes,449945,425032,10853,14060,1910127,32,3080301.xlsx
+2019,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,347,accidentes,471873,445835,11612,14426,2013400,32,3080301.xlsx
+2020,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,258,accidentes,493878,463761,15443,14674,2109117,32,3080301.xlsx
+2021,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,353,accidentes,517277,486523,15908,14846,2226662,32,3080301.xlsx
+2022,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,419,accidentes,538623,506823,16495,15305,2346392,32,3080301.xlsx
+2023,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,149,accidentes,560217,528185,16391,15641,2470622,32,3080301.xlsx
+2024,La Paz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,175,accidentes,579504,546653,17014,15837,2583283,32,3080301.xlsx
+2008,Cochabamba,accidentes_registrados,TOTAL,total_departamento,5185,accidentes,197919,163230,32496,2193,842857,34,3080301.xlsx
+2009,Cochabamba,accidentes_registrados,TOTAL,total_departamento,5270,accidentes,213085,177413,33369,2303,905870,34,3080301.xlsx
+2010,Cochabamba,accidentes_registrados,TOTAL,total_departamento,5469,accidentes,223747,187723,33629,2395,961228,34,3080301.xlsx
+2011,Cochabamba,accidentes_registrados,TOTAL,total_departamento,3702,accidentes,252967,216907,33474,2586,1082984,34,3080301.xlsx
+2012,Cochabamba,accidentes_registrados,TOTAL,total_departamento,4106,accidentes,274759,237294,34430,3035,1206751,34,3080301.xlsx
+2013,Cochabamba,accidentes_registrados,TOTAL,total_departamento,3176,accidentes,296538,257583,35523,3432,1326833,34,3080301.xlsx
+2014,Cochabamba,accidentes_registrados,TOTAL,total_departamento,2538,accidentes,319538,278433,37088,4017,1456428,34,3080301.xlsx
+2015,Cochabamba,accidentes_registrados,TOTAL,total_departamento,3055,accidentes,340544,297727,38471,4346,1574552,34,3080301.xlsx
+2016,Cochabamba,accidentes_registrados,TOTAL,total_departamento,2405,accidentes,363603,318702,40232,4669,1711003,34,3080301.xlsx
+2017,Cochabamba,accidentes_registrados,TOTAL,total_departamento,1714,accidentes,386952,339468,42641,4843,1800354,34,3080301.xlsx
+2018,Cochabamba,accidentes_registrados,TOTAL,total_departamento,1385,accidentes,410391,359425,45976,4990,1910127,34,3080301.xlsx
+2019,Cochabamba,accidentes_registrados,TOTAL,total_departamento,1698,accidentes,432431,378347,48963,5121,2013400,34,3080301.xlsx
+2020,Cochabamba,accidentes_registrados,TOTAL,total_departamento,1881,accidentes,453500,397338,51018,5144,2109117,34,3080301.xlsx
+2021,Cochabamba,accidentes_registrados,TOTAL,total_departamento,1558,accidentes,478251,419642,53406,5203,2226662,34,3080301.xlsx
+2022,Cochabamba,accidentes_registrados,TOTAL,total_departamento,1775,accidentes,501855,441170,55319,5366,2346392,34,3080301.xlsx
+2023,Cochabamba,accidentes_registrados,TOTAL,total_departamento,1696,accidentes,523685,461557,56585,5543,2470622,34,3080301.xlsx
+2024,Cochabamba,accidentes_registrados,TOTAL,total_departamento,1500,accidentes,542145,478918,57628,5599,2583283,34,3080301.xlsx
+2008,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,1054,accidentes,197919,163230,32496,2193,842857,35,3080301.xlsx
+2009,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,1101,accidentes,213085,177413,33369,2303,905870,35,3080301.xlsx
+2010,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,943,accidentes,223747,187723,33629,2395,961228,35,3080301.xlsx
+2011,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,760,accidentes,252967,216907,33474,2586,1082984,35,3080301.xlsx
+2012,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,918,accidentes,274759,237294,34430,3035,1206751,35,3080301.xlsx
+2013,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,795,accidentes,296538,257583,35523,3432,1326833,35,3080301.xlsx
+2014,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,624,accidentes,319538,278433,37088,4017,1456428,35,3080301.xlsx
+2015,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,664,accidentes,340544,297727,38471,4346,1574552,35,3080301.xlsx
+2016,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,562,accidentes,363603,318702,40232,4669,1711003,35,3080301.xlsx
+2017,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,438,accidentes,386952,339468,42641,4843,1800354,35,3080301.xlsx
+2018,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,366,accidentes,410391,359425,45976,4990,1910127,35,3080301.xlsx
+2019,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,417,accidentes,432431,378347,48963,5121,2013400,35,3080301.xlsx
+2020,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,331,accidentes,453500,397338,51018,5144,2109117,35,3080301.xlsx
+2021,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,310,accidentes,478251,419642,53406,5203,2226662,35,3080301.xlsx
+2022,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,411,accidentes,501855,441170,55319,5366,2346392,35,3080301.xlsx
+2023,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,427,accidentes,523685,461557,56585,5543,2470622,35,3080301.xlsx
+2024,Cochabamba,accidentes_registrados,Atropellos,detalle_clase_departamento,432,accidentes,542145,478918,57628,5599,2583283,35,3080301.xlsx
+2008,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,65,accidentes,197919,163230,32496,2193,842857,36,3080301.xlsx
+2009,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,57,accidentes,213085,177413,33369,2303,905870,36,3080301.xlsx
+2010,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,62,accidentes,223747,187723,33629,2395,961228,36,3080301.xlsx
+2011,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,71,accidentes,252967,216907,33474,2586,1082984,36,3080301.xlsx
+2012,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,90,accidentes,274759,237294,34430,3035,1206751,36,3080301.xlsx
+2013,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,108,accidentes,296538,257583,35523,3432,1326833,36,3080301.xlsx
+2014,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,52,accidentes,319538,278433,37088,4017,1456428,36,3080301.xlsx
+2015,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,51,accidentes,340544,297727,38471,4346,1574552,36,3080301.xlsx
+2016,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,70,accidentes,363603,318702,40232,4669,1711003,36,3080301.xlsx
+2017,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,13,accidentes,386952,339468,42641,4843,1800354,36,3080301.xlsx
+2018,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,10,accidentes,410391,359425,45976,4990,1910127,36,3080301.xlsx
+2019,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,32,accidentes,432431,378347,48963,5121,2013400,36,3080301.xlsx
+2020,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,88,accidentes,453500,397338,51018,5144,2109117,36,3080301.xlsx
+2021,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,63,accidentes,478251,419642,53406,5203,2226662,36,3080301.xlsx
+2022,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,78,accidentes,501855,441170,55319,5366,2346392,36,3080301.xlsx
+2023,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,79,accidentes,523685,461557,56585,5543,2470622,36,3080301.xlsx
+2024,Cochabamba,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,44,accidentes,542145,478918,57628,5599,2583283,36,3080301.xlsx
+2008,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1168,accidentes,197919,163230,32496,2193,842857,37,3080301.xlsx
+2009,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1178,accidentes,213085,177413,33369,2303,905870,37,3080301.xlsx
+2010,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1298,accidentes,223747,187723,33629,2395,961228,37,3080301.xlsx
+2011,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,829,accidentes,252967,216907,33474,2586,1082984,37,3080301.xlsx
+2012,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,937,accidentes,274759,237294,34430,3035,1206751,37,3080301.xlsx
+2013,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,615,accidentes,296538,257583,35523,3432,1326833,37,3080301.xlsx
+2014,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,406,accidentes,319538,278433,37088,4017,1456428,37,3080301.xlsx
+2015,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,624,accidentes,340544,297727,38471,4346,1574552,37,3080301.xlsx
+2016,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,324,accidentes,363603,318702,40232,4669,1711003,37,3080301.xlsx
+2017,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,264,accidentes,386952,339468,42641,4843,1800354,37,3080301.xlsx
+2018,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,213,accidentes,410391,359425,45976,4990,1910127,37,3080301.xlsx
+2019,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,268,accidentes,432431,378347,48963,5121,2013400,37,3080301.xlsx
+2020,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,386,accidentes,453500,397338,51018,5144,2109117,37,3080301.xlsx
+2021,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,288,accidentes,478251,419642,53406,5203,2226662,37,3080301.xlsx
+2022,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,340,accidentes,501855,441170,55319,5366,2346392,37,3080301.xlsx
+2023,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,259,accidentes,523685,461557,56585,5543,2470622,37,3080301.xlsx
+2024,Cochabamba,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,246,accidentes,542145,478918,57628,5599,2583283,37,3080301.xlsx
+2008,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,153,accidentes,197919,163230,32496,2193,842857,38,3080301.xlsx
+2009,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,136,accidentes,213085,177413,33369,2303,905870,38,3080301.xlsx
+2010,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,148,accidentes,223747,187723,33629,2395,961228,38,3080301.xlsx
+2011,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,112,accidentes,252967,216907,33474,2586,1082984,38,3080301.xlsx
+2012,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,264,accidentes,274759,237294,34430,3035,1206751,38,3080301.xlsx
+2013,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,85,accidentes,296538,257583,35523,3432,1326833,38,3080301.xlsx
+2014,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,70,accidentes,319538,278433,37088,4017,1456428,38,3080301.xlsx
+2015,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,75,accidentes,340544,297727,38471,4346,1574552,38,3080301.xlsx
+2016,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,53,accidentes,363603,318702,40232,4669,1711003,38,3080301.xlsx
+2017,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,54,accidentes,386952,339468,42641,4843,1800354,38,3080301.xlsx
+2018,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,64,accidentes,410391,359425,45976,4990,1910127,38,3080301.xlsx
+2019,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,62,accidentes,432431,378347,48963,5121,2013400,38,3080301.xlsx
+2020,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,51,accidentes,453500,397338,51018,5144,2109117,38,3080301.xlsx
+2021,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,38,accidentes,478251,419642,53406,5203,2226662,38,3080301.xlsx
+2022,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,43,accidentes,501855,441170,55319,5366,2346392,38,3080301.xlsx
+2023,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,57,accidentes,523685,461557,56585,5543,2470622,38,3080301.xlsx
+2024,Cochabamba,accidentes_registrados,Vuelcos,detalle_clase_departamento,61,accidentes,542145,478918,57628,5599,2583283,38,3080301.xlsx
+2008,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,2516,accidentes,197919,163230,32496,2193,842857,39,3080301.xlsx
+2009,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,2496,accidentes,213085,177413,33369,2303,905870,39,3080301.xlsx
+2010,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,2767,accidentes,223747,187723,33629,2395,961228,39,3080301.xlsx
+2011,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,1772,accidentes,252967,216907,33474,2586,1082984,39,3080301.xlsx
+2012,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,1796,accidentes,274759,237294,34430,3035,1206751,39,3080301.xlsx
+2013,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,1407,accidentes,296538,257583,35523,3432,1326833,39,3080301.xlsx
+2014,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,1226,accidentes,319538,278433,37088,4017,1456428,39,3080301.xlsx
+2015,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,1442,accidentes,340544,297727,38471,4346,1574552,39,3080301.xlsx
+2016,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,912,accidentes,363603,318702,40232,4669,1711003,39,3080301.xlsx
+2017,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,616,accidentes,386952,339468,42641,4843,1800354,39,3080301.xlsx
+2018,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,504,accidentes,410391,359425,45976,4990,1910127,39,3080301.xlsx
+2019,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,714,accidentes,432431,378347,48963,5121,2013400,39,3080301.xlsx
+2020,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,852,accidentes,453500,397338,51018,5144,2109117,39,3080301.xlsx
+2021,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,679,accidentes,478251,419642,53406,5203,2226662,39,3080301.xlsx
+2022,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,758,accidentes,501855,441170,55319,5366,2346392,39,3080301.xlsx
+2023,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,711,accidentes,523685,461557,56585,5543,2470622,39,3080301.xlsx
+2024,Cochabamba,accidentes_registrados,Colisiones,detalle_clase_departamento,581,accidentes,542145,478918,57628,5599,2583283,39,3080301.xlsx
+2008,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,228,accidentes,197919,163230,32496,2193,842857,40,3080301.xlsx
+2009,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,302,accidentes,213085,177413,33369,2303,905870,40,3080301.xlsx
+2010,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,236,accidentes,223747,187723,33629,2395,961228,40,3080301.xlsx
+2011,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,158,accidentes,252967,216907,33474,2586,1082984,40,3080301.xlsx
+2012,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,98,accidentes,274759,237294,34430,3035,1206751,40,3080301.xlsx
+2013,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,165,accidentes,296538,257583,35523,3432,1326833,40,3080301.xlsx
+2014,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,150,accidentes,319538,278433,37088,4017,1456428,40,3080301.xlsx
+2015,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,177,accidentes,340544,297727,38471,4346,1574552,40,3080301.xlsx
+2016,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,91,accidentes,363603,318702,40232,4669,1711003,40,3080301.xlsx
+2017,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,144,accidentes,386952,339468,42641,4843,1800354,40,3080301.xlsx
+2018,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,140,accidentes,410391,359425,45976,4990,1910127,40,3080301.xlsx
+2019,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,119,accidentes,432431,378347,48963,5121,2013400,40,3080301.xlsx
+2020,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,96,accidentes,453500,397338,51018,5144,2109117,40,3080301.xlsx
+2021,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,112,accidentes,478251,419642,53406,5203,2226662,40,3080301.xlsx
+2022,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,78,accidentes,501855,441170,55319,5366,2346392,40,3080301.xlsx
+2023,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,68,accidentes,523685,461557,56585,5543,2470622,40,3080301.xlsx
+2024,Cochabamba,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,74,accidentes,542145,478918,57628,5599,2583283,40,3080301.xlsx
+2008,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,197919,163230,32496,2193,842857,41,3080301.xlsx
+2009,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,213085,177413,33369,2303,905870,41,3080301.xlsx
+2010,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,15,accidentes,223747,187723,33629,2395,961228,41,3080301.xlsx
+2011,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,252967,216907,33474,2586,1082984,41,3080301.xlsx
+2012,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,274759,237294,34430,3035,1206751,41,3080301.xlsx
+2013,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,296538,257583,35523,3432,1326833,41,3080301.xlsx
+2014,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,10,accidentes,319538,278433,37088,4017,1456428,41,3080301.xlsx
+2015,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,22,accidentes,340544,297727,38471,4346,1574552,41,3080301.xlsx
+2016,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,393,accidentes,363603,318702,40232,4669,1711003,41,3080301.xlsx
+2017,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,186,accidentes,386952,339468,42641,4843,1800354,41,3080301.xlsx
+2018,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,88,accidentes,410391,359425,45976,4990,1910127,41,3080301.xlsx
+2019,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,86,accidentes,432431,378347,48963,5121,2013400,41,3080301.xlsx
+2020,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,77,accidentes,453500,397338,51018,5144,2109117,41,3080301.xlsx
+2021,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,68,accidentes,478251,419642,53406,5203,2226662,41,3080301.xlsx
+2022,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,67,accidentes,501855,441170,55319,5366,2346392,41,3080301.xlsx
+2023,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,95,accidentes,523685,461557,56585,5543,2470622,41,3080301.xlsx
+2024,Cochabamba,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,62,accidentes,542145,478918,57628,5599,2583283,41,3080301.xlsx
+2008,Oruro,accidentes_registrados,TOTAL,total_departamento,2276,accidentes,50569,46003,3794,772,842857,43,3080301.xlsx
+2009,Oruro,accidentes_registrados,TOTAL,total_departamento,3164,accidentes,53929,52292,822,815,905870,43,3080301.xlsx
+2010,Oruro,accidentes_registrados,TOTAL,total_departamento,2218,accidentes,56341,54210,1300,831,961228,43,3080301.xlsx
+2011,Oruro,accidentes_registrados,TOTAL,total_departamento,1572,accidentes,64943,62142,1927,874,1082984,43,3080301.xlsx
+2012,Oruro,accidentes_registrados,TOTAL,total_departamento,2094,accidentes,71134,67865,2276,993,1206751,43,3080301.xlsx
+2013,Oruro,accidentes_registrados,TOTAL,total_departamento,1911,accidentes,76372,72789,2434,1149,1326833,43,3080301.xlsx
+2014,Oruro,accidentes_registrados,TOTAL,total_departamento,1682,accidentes,82407,77979,3096,1332,1456428,43,3080301.xlsx
+2015,Oruro,accidentes_registrados,TOTAL,total_departamento,1790,accidentes,86626,82022,3196,1408,1574552,43,3080301.xlsx
+2016,Oruro,accidentes_registrados,TOTAL,total_departamento,1490,accidentes,93766,87701,4532,1533,1711003,43,3080301.xlsx
+2017,Oruro,accidentes_registrados,TOTAL,total_departamento,1365,accidentes,94799,89960,3268,1571,1800354,43,3080301.xlsx
+2018,Oruro,accidentes_registrados,TOTAL,total_departamento,1117,accidentes,99392,94158,3639,1595,1910127,43,3080301.xlsx
+2019,Oruro,accidentes_registrados,TOTAL,total_departamento,1207,accidentes,103299,97521,4124,1654,2013400,43,3080301.xlsx
+2020,Oruro,accidentes_registrados,TOTAL,total_departamento,1033,accidentes,106644,100397,4560,1687,2109117,43,3080301.xlsx
+2021,Oruro,accidentes_registrados,TOTAL,total_departamento,1008,accidentes,111767,104771,5246,1750,2226662,43,3080301.xlsx
+2022,Oruro,accidentes_registrados,TOTAL,total_departamento,1004,accidentes,115946,108287,5878,1781,2346392,43,3080301.xlsx
+2023,Oruro,accidentes_registrados,TOTAL,total_departamento,775,accidentes,120400,112186,6362,1852,2470622,43,3080301.xlsx
+2024,Oruro,accidentes_registrados,TOTAL,total_departamento,582,accidentes,124008,115253,6843,1912,2583283,43,3080301.xlsx
+2008,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,272,accidentes,50569,46003,3794,772,842857,44,3080301.xlsx
+2009,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,337,accidentes,53929,52292,822,815,905870,44,3080301.xlsx
+2010,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,349,accidentes,56341,54210,1300,831,961228,44,3080301.xlsx
+2011,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,292,accidentes,64943,62142,1927,874,1082984,44,3080301.xlsx
+2012,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,325,accidentes,71134,67865,2276,993,1206751,44,3080301.xlsx
+2013,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,324,accidentes,76372,72789,2434,1149,1326833,44,3080301.xlsx
+2014,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,289,accidentes,82407,77979,3096,1332,1456428,44,3080301.xlsx
+2015,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,299,accidentes,86626,82022,3196,1408,1574552,44,3080301.xlsx
+2016,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,194,accidentes,93766,87701,4532,1533,1711003,44,3080301.xlsx
+2017,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,228,accidentes,94799,89960,3268,1571,1800354,44,3080301.xlsx
+2018,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,223,accidentes,99392,94158,3639,1595,1910127,44,3080301.xlsx
+2019,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,245,accidentes,103299,97521,4124,1654,2013400,44,3080301.xlsx
+2020,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,136,accidentes,106644,100397,4560,1687,2109117,44,3080301.xlsx
+2021,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,139,accidentes,111767,104771,5246,1750,2226662,44,3080301.xlsx
+2022,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,180,accidentes,115946,108287,5878,1781,2346392,44,3080301.xlsx
+2023,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,173,accidentes,120400,112186,6362,1852,2470622,44,3080301.xlsx
+2024,Oruro,accidentes_registrados,Atropellos,detalle_clase_departamento,140,accidentes,124008,115253,6843,1912,2583283,44,3080301.xlsx
+2008,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,28,accidentes,50569,46003,3794,772,842857,45,3080301.xlsx
+2009,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,10,accidentes,53929,52292,822,815,905870,45,3080301.xlsx
+2010,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,16,accidentes,56341,54210,1300,831,961228,45,3080301.xlsx
+2011,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,11,accidentes,64943,62142,1927,874,1082984,45,3080301.xlsx
+2012,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,17,accidentes,71134,67865,2276,993,1206751,45,3080301.xlsx
+2013,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,17,accidentes,76372,72789,2434,1149,1326833,45,3080301.xlsx
+2014,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,18,accidentes,82407,77979,3096,1332,1456428,45,3080301.xlsx
+2015,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,14,accidentes,86626,82022,3196,1408,1574552,45,3080301.xlsx
+2016,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,8,accidentes,93766,87701,4532,1533,1711003,45,3080301.xlsx
+2017,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,8,accidentes,94799,89960,3268,1571,1800354,45,3080301.xlsx
+2018,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,7,accidentes,99392,94158,3639,1595,1910127,45,3080301.xlsx
+2019,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,16,accidentes,103299,97521,4124,1654,2013400,45,3080301.xlsx
+2020,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,21,accidentes,106644,100397,4560,1687,2109117,45,3080301.xlsx
+2021,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,16,accidentes,111767,104771,5246,1750,2226662,45,3080301.xlsx
+2022,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,10,accidentes,115946,108287,5878,1781,2346392,45,3080301.xlsx
+2023,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,13,accidentes,120400,112186,6362,1852,2470622,45,3080301.xlsx
+2024,Oruro,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,2,accidentes,124008,115253,6843,1912,2583283,45,3080301.xlsx
+2008,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,526,accidentes,50569,46003,3794,772,842857,46,3080301.xlsx
+2009,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,704,accidentes,53929,52292,822,815,905870,46,3080301.xlsx
+2010,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,563,accidentes,56341,54210,1300,831,961228,46,3080301.xlsx
+2011,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,405,accidentes,64943,62142,1927,874,1082984,46,3080301.xlsx
+2012,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,563,accidentes,71134,67865,2276,993,1206751,46,3080301.xlsx
+2013,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,438,accidentes,76372,72789,2434,1149,1326833,46,3080301.xlsx
+2014,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,358,accidentes,82407,77979,3096,1332,1456428,46,3080301.xlsx
+2015,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,401,accidentes,86626,82022,3196,1408,1574552,46,3080301.xlsx
+2016,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,383,accidentes,93766,87701,4532,1533,1711003,46,3080301.xlsx
+2017,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,289,accidentes,94799,89960,3268,1571,1800354,46,3080301.xlsx
+2018,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,216,accidentes,99392,94158,3639,1595,1910127,46,3080301.xlsx
+2019,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,238,accidentes,103299,97521,4124,1654,2013400,46,3080301.xlsx
+2020,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,236,accidentes,106644,100397,4560,1687,2109117,46,3080301.xlsx
+2021,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,184,accidentes,111767,104771,5246,1750,2226662,46,3080301.xlsx
+2022,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,200,accidentes,115946,108287,5878,1781,2346392,46,3080301.xlsx
+2023,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,144,accidentes,120400,112186,6362,1852,2470622,46,3080301.xlsx
+2024,Oruro,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,110,accidentes,124008,115253,6843,1912,2583283,46,3080301.xlsx
+2008,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,148,accidentes,50569,46003,3794,772,842857,47,3080301.xlsx
+2009,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,161,accidentes,53929,52292,822,815,905870,47,3080301.xlsx
+2010,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,172,accidentes,56341,54210,1300,831,961228,47,3080301.xlsx
+2011,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,114,accidentes,64943,62142,1927,874,1082984,47,3080301.xlsx
+2012,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,199,accidentes,71134,67865,2276,993,1206751,47,3080301.xlsx
+2013,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,193,accidentes,76372,72789,2434,1149,1326833,47,3080301.xlsx
+2014,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,204,accidentes,82407,77979,3096,1332,1456428,47,3080301.xlsx
+2015,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,189,accidentes,86626,82022,3196,1408,1574552,47,3080301.xlsx
+2016,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,123,accidentes,93766,87701,4532,1533,1711003,47,3080301.xlsx
+2017,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,193,accidentes,94799,89960,3268,1571,1800354,47,3080301.xlsx
+2018,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,144,accidentes,99392,94158,3639,1595,1910127,47,3080301.xlsx
+2019,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,188,accidentes,103299,97521,4124,1654,2013400,47,3080301.xlsx
+2020,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,113,accidentes,106644,100397,4560,1687,2109117,47,3080301.xlsx
+2021,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,141,accidentes,111767,104771,5246,1750,2226662,47,3080301.xlsx
+2022,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,141,accidentes,115946,108287,5878,1781,2346392,47,3080301.xlsx
+2023,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,93,accidentes,120400,112186,6362,1852,2470622,47,3080301.xlsx
+2024,Oruro,accidentes_registrados,Vuelcos,detalle_clase_departamento,75,accidentes,124008,115253,6843,1912,2583283,47,3080301.xlsx
+2008,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,1212,accidentes,50569,46003,3794,772,842857,48,3080301.xlsx
+2009,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,1842,accidentes,53929,52292,822,815,905870,48,3080301.xlsx
+2010,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,1038,accidentes,56341,54210,1300,831,961228,48,3080301.xlsx
+2011,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,680,accidentes,64943,62142,1927,874,1082984,48,3080301.xlsx
+2012,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,885,accidentes,71134,67865,2276,993,1206751,48,3080301.xlsx
+2013,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,835,accidentes,76372,72789,2434,1149,1326833,48,3080301.xlsx
+2014,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,711,accidentes,82407,77979,3096,1332,1456428,48,3080301.xlsx
+2015,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,788,accidentes,86626,82022,3196,1408,1574552,48,3080301.xlsx
+2016,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,686,accidentes,93766,87701,4532,1533,1711003,48,3080301.xlsx
+2017,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,543,accidentes,94799,89960,3268,1571,1800354,48,3080301.xlsx
+2018,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,435,accidentes,99392,94158,3639,1595,1910127,48,3080301.xlsx
+2019,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,417,accidentes,103299,97521,4124,1654,2013400,48,3080301.xlsx
+2020,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,381,accidentes,106644,100397,4560,1687,2109117,48,3080301.xlsx
+2021,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,373,accidentes,111767,104771,5246,1750,2226662,48,3080301.xlsx
+2022,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,377,accidentes,115946,108287,5878,1781,2346392,48,3080301.xlsx
+2023,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,276,accidentes,120400,112186,6362,1852,2470622,48,3080301.xlsx
+2024,Oruro,accidentes_registrados,Colisiones,detalle_clase_departamento,212,accidentes,124008,115253,6843,1912,2583283,48,3080301.xlsx
+2008,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,88,accidentes,50569,46003,3794,772,842857,49,3080301.xlsx
+2009,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,109,accidentes,53929,52292,822,815,905870,49,3080301.xlsx
+2010,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,79,accidentes,56341,54210,1300,831,961228,49,3080301.xlsx
+2011,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,69,accidentes,64943,62142,1927,874,1082984,49,3080301.xlsx
+2012,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,105,accidentes,71134,67865,2276,993,1206751,49,3080301.xlsx
+2013,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,88,accidentes,76372,72789,2434,1149,1326833,49,3080301.xlsx
+2014,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,79,accidentes,82407,77979,3096,1332,1456428,49,3080301.xlsx
+2015,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,86,accidentes,86626,82022,3196,1408,1574552,49,3080301.xlsx
+2016,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,77,accidentes,93766,87701,4532,1533,1711003,49,3080301.xlsx
+2017,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,66,accidentes,94799,89960,3268,1571,1800354,49,3080301.xlsx
+2018,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,45,accidentes,99392,94158,3639,1595,1910127,49,3080301.xlsx
+2019,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,43,accidentes,103299,97521,4124,1654,2013400,49,3080301.xlsx
+2020,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,45,accidentes,106644,100397,4560,1687,2109117,49,3080301.xlsx
+2021,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,49,accidentes,111767,104771,5246,1750,2226662,49,3080301.xlsx
+2022,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,18,accidentes,115946,108287,5878,1781,2346392,49,3080301.xlsx
+2023,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,20,accidentes,120400,112186,6362,1852,2470622,49,3080301.xlsx
+2024,Oruro,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,8,accidentes,124008,115253,6843,1912,2583283,49,3080301.xlsx
+2008,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,50569,46003,3794,772,842857,50,3080301.xlsx
+2009,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,53929,52292,822,815,905870,50,3080301.xlsx
+2010,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,56341,54210,1300,831,961228,50,3080301.xlsx
+2011,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,64943,62142,1927,874,1082984,50,3080301.xlsx
+2012,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,71134,67865,2276,993,1206751,50,3080301.xlsx
+2013,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,16,accidentes,76372,72789,2434,1149,1326833,50,3080301.xlsx
+2014,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,23,accidentes,82407,77979,3096,1332,1456428,50,3080301.xlsx
+2015,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,13,accidentes,86626,82022,3196,1408,1574552,50,3080301.xlsx
+2016,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,19,accidentes,93766,87701,4532,1533,1711003,50,3080301.xlsx
+2017,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,38,accidentes,94799,89960,3268,1571,1800354,50,3080301.xlsx
+2018,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,47,accidentes,99392,94158,3639,1595,1910127,50,3080301.xlsx
+2019,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,60,accidentes,103299,97521,4124,1654,2013400,50,3080301.xlsx
+2020,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,101,accidentes,106644,100397,4560,1687,2109117,50,3080301.xlsx
+2021,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,106,accidentes,111767,104771,5246,1750,2226662,50,3080301.xlsx
+2022,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,78,accidentes,115946,108287,5878,1781,2346392,50,3080301.xlsx
+2023,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,56,accidentes,120400,112186,6362,1852,2470622,50,3080301.xlsx
+2024,Oruro,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,35,accidentes,124008,115253,6843,1912,2583283,50,3080301.xlsx
+2008,Potosi,accidentes_registrados,TOTAL,total_departamento,1782,accidentes,30857,25020,5332,505,842857,52,3080301.xlsx
+2009,Potosi,accidentes_registrados,TOTAL,total_departamento,1309,accidentes,32527,26520,5445,562,905870,52,3080301.xlsx
+2010,Potosi,accidentes_registrados,TOTAL,total_departamento,1279,accidentes,34428,28358,5440,630,961228,52,3080301.xlsx
+2011,Potosi,accidentes_registrados,TOTAL,total_departamento,1437,accidentes,42806,36607,5526,673,1082984,52,3080301.xlsx
+2012,Potosi,accidentes_registrados,TOTAL,total_departamento,1644,accidentes,47122,40687,5550,885,1206751,52,3080301.xlsx
+2013,Potosi,accidentes_registrados,TOTAL,total_departamento,1801,accidentes,50936,44170,5685,1081,1326833,52,3080301.xlsx
+2014,Potosi,accidentes_registrados,TOTAL,total_departamento,1382,accidentes,54514,47399,5809,1306,1456428,52,3080301.xlsx
+2015,Potosi,accidentes_registrados,TOTAL,total_departamento,669,accidentes,57204,49806,5969,1429,1574552,52,3080301.xlsx
+2016,Potosi,accidentes_registrados,TOTAL,total_departamento,951,accidentes,61056,53220,6233,1603,1711003,52,3080301.xlsx
+2017,Potosi,accidentes_registrados,TOTAL,total_departamento,828,accidentes,64221,56224,6337,1660,1800354,52,3080301.xlsx
+2018,Potosi,accidentes_registrados,TOTAL,total_departamento,424,accidentes,67978,59618,6577,1783,1910127,52,3080301.xlsx
+2019,Potosi,accidentes_registrados,TOTAL,total_departamento,667,accidentes,71132,62457,6826,1849,2013400,52,3080301.xlsx
+2020,Potosi,accidentes_registrados,TOTAL,total_departamento,451,accidentes,73434,64545,6997,1892,2109117,52,3080301.xlsx
+2021,Potosi,accidentes_registrados,TOTAL,total_departamento,640,accidentes,76650,67394,7164,2092,2226662,52,3080301.xlsx
+2022,Potosi,accidentes_registrados,TOTAL,total_departamento,575,accidentes,79863,70260,7329,2274,2346392,52,3080301.xlsx
+2023,Potosi,accidentes_registrados,TOTAL,total_departamento,442,accidentes,84026,74167,7475,2384,2470622,52,3080301.xlsx
+2024,Potosi,accidentes_registrados,TOTAL,total_departamento,428,accidentes,88873,78807,7584,2482,2583283,52,3080301.xlsx
+2008,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,270,accidentes,30857,25020,5332,505,842857,53,3080301.xlsx
+2009,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,255,accidentes,32527,26520,5445,562,905870,53,3080301.xlsx
+2010,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,201,accidentes,34428,28358,5440,630,961228,53,3080301.xlsx
+2011,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,253,accidentes,42806,36607,5526,673,1082984,53,3080301.xlsx
+2012,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,223,accidentes,47122,40687,5550,885,1206751,53,3080301.xlsx
+2013,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,245,accidentes,50936,44170,5685,1081,1326833,53,3080301.xlsx
+2014,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,195,accidentes,54514,47399,5809,1306,1456428,53,3080301.xlsx
+2015,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,122,accidentes,57204,49806,5969,1429,1574552,53,3080301.xlsx
+2016,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,141,accidentes,61056,53220,6233,1603,1711003,53,3080301.xlsx
+2017,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,132,accidentes,64221,56224,6337,1660,1800354,53,3080301.xlsx
+2018,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,89,accidentes,67978,59618,6577,1783,1910127,53,3080301.xlsx
+2019,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,114,accidentes,71132,62457,6826,1849,2013400,53,3080301.xlsx
+2020,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,73,accidentes,73434,64545,6997,1892,2109117,53,3080301.xlsx
+2021,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,91,accidentes,76650,67394,7164,2092,2226662,53,3080301.xlsx
+2022,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,77,accidentes,79863,70260,7329,2274,2346392,53,3080301.xlsx
+2023,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,65,accidentes,84026,74167,7475,2384,2470622,53,3080301.xlsx
+2024,Potosi,accidentes_registrados,Atropellos,detalle_clase_departamento,73,accidentes,88873,78807,7584,2482,2583283,53,3080301.xlsx
+2008,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,3,accidentes,30857,25020,5332,505,842857,54,3080301.xlsx
+2009,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,5,accidentes,32527,26520,5445,562,905870,54,3080301.xlsx
+2010,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,13,accidentes,34428,28358,5440,630,961228,54,3080301.xlsx
+2011,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,12,accidentes,42806,36607,5526,673,1082984,54,3080301.xlsx
+2012,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,27,accidentes,47122,40687,5550,885,1206751,54,3080301.xlsx
+2013,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,21,accidentes,50936,44170,5685,1081,1326833,54,3080301.xlsx
+2014,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,9,accidentes,54514,47399,5809,1306,1456428,54,3080301.xlsx
+2015,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,8,accidentes,57204,49806,5969,1429,1574552,54,3080301.xlsx
+2016,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,18,accidentes,61056,53220,6233,1603,1711003,54,3080301.xlsx
+2017,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,5,accidentes,64221,56224,6337,1660,1800354,54,3080301.xlsx
+2018,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,4,accidentes,67978,59618,6577,1783,1910127,54,3080301.xlsx
+2019,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,6,accidentes,71132,62457,6826,1849,2013400,54,3080301.xlsx
+2020,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,15,accidentes,73434,64545,6997,1892,2109117,54,3080301.xlsx
+2021,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,14,accidentes,76650,67394,7164,2092,2226662,54,3080301.xlsx
+2022,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,8,accidentes,79863,70260,7329,2274,2346392,54,3080301.xlsx
+2023,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,8,accidentes,84026,74167,7475,2384,2470622,54,3080301.xlsx
+2024,Potosi,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,6,accidentes,88873,78807,7584,2482,2583283,54,3080301.xlsx
+2008,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,513,accidentes,30857,25020,5332,505,842857,55,3080301.xlsx
+2009,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,332,accidentes,32527,26520,5445,562,905870,55,3080301.xlsx
+2010,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,348,accidentes,34428,28358,5440,630,961228,55,3080301.xlsx
+2011,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,380,accidentes,42806,36607,5526,673,1082984,55,3080301.xlsx
+2012,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,489,accidentes,47122,40687,5550,885,1206751,55,3080301.xlsx
+2013,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,509,accidentes,50936,44170,5685,1081,1326833,55,3080301.xlsx
+2014,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,375,accidentes,54514,47399,5809,1306,1456428,55,3080301.xlsx
+2015,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,178,accidentes,57204,49806,5969,1429,1574552,55,3080301.xlsx
+2016,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,272,accidentes,61056,53220,6233,1603,1711003,55,3080301.xlsx
+2017,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,179,accidentes,64221,56224,6337,1660,1800354,55,3080301.xlsx
+2018,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,95,accidentes,67978,59618,6577,1783,1910127,55,3080301.xlsx
+2019,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,118,accidentes,71132,62457,6826,1849,2013400,55,3080301.xlsx
+2020,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,95,accidentes,73434,64545,6997,1892,2109117,55,3080301.xlsx
+2021,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,125,accidentes,76650,67394,7164,2092,2226662,55,3080301.xlsx
+2022,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,120,accidentes,79863,70260,7329,2274,2346392,55,3080301.xlsx
+2023,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,71,accidentes,84026,74167,7475,2384,2470622,55,3080301.xlsx
+2024,Potosi,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,74,accidentes,88873,78807,7584,2482,2583283,55,3080301.xlsx
+2008,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,111,accidentes,30857,25020,5332,505,842857,56,3080301.xlsx
+2009,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,85,accidentes,32527,26520,5445,562,905870,56,3080301.xlsx
+2010,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,79,accidentes,34428,28358,5440,630,961228,56,3080301.xlsx
+2011,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,74,accidentes,42806,36607,5526,673,1082984,56,3080301.xlsx
+2012,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,142,accidentes,47122,40687,5550,885,1206751,56,3080301.xlsx
+2013,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,116,accidentes,50936,44170,5685,1081,1326833,56,3080301.xlsx
+2014,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,118,accidentes,54514,47399,5809,1306,1456428,56,3080301.xlsx
+2015,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,35,accidentes,57204,49806,5969,1429,1574552,56,3080301.xlsx
+2016,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,78,accidentes,61056,53220,6233,1603,1711003,56,3080301.xlsx
+2017,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,77,accidentes,64221,56224,6337,1660,1800354,56,3080301.xlsx
+2018,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,48,accidentes,67978,59618,6577,1783,1910127,56,3080301.xlsx
+2019,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,124,accidentes,71132,62457,6826,1849,2013400,56,3080301.xlsx
+2020,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,53,accidentes,73434,64545,6997,1892,2109117,56,3080301.xlsx
+2021,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,113,accidentes,76650,67394,7164,2092,2226662,56,3080301.xlsx
+2022,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,81,accidentes,79863,70260,7329,2274,2346392,56,3080301.xlsx
+2023,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,86,accidentes,84026,74167,7475,2384,2470622,56,3080301.xlsx
+2024,Potosi,accidentes_registrados,Vuelcos,detalle_clase_departamento,74,accidentes,88873,78807,7584,2482,2583283,56,3080301.xlsx
+2008,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,775,accidentes,30857,25020,5332,505,842857,57,3080301.xlsx
+2009,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,545,accidentes,32527,26520,5445,562,905870,57,3080301.xlsx
+2010,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,536,accidentes,34428,28358,5440,630,961228,57,3080301.xlsx
+2011,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,623,accidentes,42806,36607,5526,673,1082984,57,3080301.xlsx
+2012,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,647,accidentes,47122,40687,5550,885,1206751,57,3080301.xlsx
+2013,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,759,accidentes,50936,44170,5685,1081,1326833,57,3080301.xlsx
+2014,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,576,accidentes,54514,47399,5809,1306,1456428,57,3080301.xlsx
+2015,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,259,accidentes,57204,49806,5969,1429,1574552,57,3080301.xlsx
+2016,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,358,accidentes,61056,53220,6233,1603,1711003,57,3080301.xlsx
+2017,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,329,accidentes,64221,56224,6337,1660,1800354,57,3080301.xlsx
+2018,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,136,accidentes,67978,59618,6577,1783,1910127,57,3080301.xlsx
+2019,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,183,accidentes,71132,62457,6826,1849,2013400,57,3080301.xlsx
+2020,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,104,accidentes,73434,64545,6997,1892,2109117,57,3080301.xlsx
+2021,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,177,accidentes,76650,67394,7164,2092,2226662,57,3080301.xlsx
+2022,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,181,accidentes,79863,70260,7329,2274,2346392,57,3080301.xlsx
+2023,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,132,accidentes,84026,74167,7475,2384,2470622,57,3080301.xlsx
+2024,Potosi,accidentes_registrados,Colisiones,detalle_clase_departamento,130,accidentes,88873,78807,7584,2482,2583283,57,3080301.xlsx
+2008,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,109,accidentes,30857,25020,5332,505,842857,58,3080301.xlsx
+2009,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,87,accidentes,32527,26520,5445,562,905870,58,3080301.xlsx
+2010,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,100,accidentes,34428,28358,5440,630,961228,58,3080301.xlsx
+2011,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,95,accidentes,42806,36607,5526,673,1082984,58,3080301.xlsx
+2012,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,113,accidentes,47122,40687,5550,885,1206751,58,3080301.xlsx
+2013,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,144,accidentes,50936,44170,5685,1081,1326833,58,3080301.xlsx
+2014,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,108,accidentes,54514,47399,5809,1306,1456428,58,3080301.xlsx
+2015,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,62,accidentes,57204,49806,5969,1429,1574552,58,3080301.xlsx
+2016,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,74,accidentes,61056,53220,6233,1603,1711003,58,3080301.xlsx
+2017,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,93,accidentes,64221,56224,6337,1660,1800354,58,3080301.xlsx
+2018,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,49,accidentes,67978,59618,6577,1783,1910127,58,3080301.xlsx
+2019,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,100,accidentes,71132,62457,6826,1849,2013400,58,3080301.xlsx
+2020,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,65,accidentes,73434,64545,6997,1892,2109117,58,3080301.xlsx
+2021,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,89,accidentes,76650,67394,7164,2092,2226662,58,3080301.xlsx
+2022,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,93,accidentes,79863,70260,7329,2274,2346392,58,3080301.xlsx
+2023,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,57,accidentes,84026,74167,7475,2384,2470622,58,3080301.xlsx
+2024,Potosi,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,55,accidentes,88873,78807,7584,2482,2583283,58,3080301.xlsx
+2008,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,30857,25020,5332,505,842857,59,3080301.xlsx
+2009,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,32527,26520,5445,562,905870,59,3080301.xlsx
+2010,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,34428,28358,5440,630,961228,59,3080301.xlsx
+2011,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,42806,36607,5526,673,1082984,59,3080301.xlsx
+2012,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,47122,40687,5550,885,1206751,59,3080301.xlsx
+2013,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,7,accidentes,50936,44170,5685,1081,1326833,59,3080301.xlsx
+2014,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,54514,47399,5809,1306,1456428,59,3080301.xlsx
+2015,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,5,accidentes,57204,49806,5969,1429,1574552,59,3080301.xlsx
+2016,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,10,accidentes,61056,53220,6233,1603,1711003,59,3080301.xlsx
+2017,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,14,accidentes,64221,56224,6337,1660,1800354,59,3080301.xlsx
+2018,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,67978,59618,6577,1783,1910127,59,3080301.xlsx
+2019,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,22,accidentes,71132,62457,6826,1849,2013400,59,3080301.xlsx
+2020,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,46,accidentes,73434,64545,6997,1892,2109117,59,3080301.xlsx
+2021,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,31,accidentes,76650,67394,7164,2092,2226662,59,3080301.xlsx
+2022,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,15,accidentes,79863,70260,7329,2274,2346392,59,3080301.xlsx
+2023,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,23,accidentes,84026,74167,7475,2384,2470622,59,3080301.xlsx
+2024,Potosi,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,16,accidentes,88873,78807,7584,2482,2583283,59,3080301.xlsx
+2008,Tarija,accidentes_registrados,TOTAL,total_departamento,2353,accidentes,43910,41196,1829,885,842857,61,3080301.xlsx
+2009,Tarija,accidentes_registrados,TOTAL,total_departamento,2825,accidentes,48884,45854,1978,1052,905870,61,3080301.xlsx
+2010,Tarija,accidentes_registrados,TOTAL,total_departamento,3147,accidentes,53668,50428,2050,1190,961228,61,3080301.xlsx
+2011,Tarija,accidentes_registrados,TOTAL,total_departamento,3092,accidentes,59568,56137,2105,1326,1082984,61,3080301.xlsx
+2012,Tarija,accidentes_registrados,TOTAL,total_departamento,3012,accidentes,65533,61580,2167,1786,1206751,61,3080301.xlsx
+2013,Tarija,accidentes_registrados,TOTAL,total_departamento,2727,accidentes,71835,67243,2435,2157,1326833,61,3080301.xlsx
+2014,Tarija,accidentes_registrados,TOTAL,total_departamento,2170,accidentes,79431,74204,2689,2538,1456428,61,3080301.xlsx
+2015,Tarija,accidentes_registrados,TOTAL,total_departamento,1328,accidentes,87301,81773,2800,2728,1574552,61,3080301.xlsx
+2016,Tarija,accidentes_registrados,TOTAL,total_departamento,961,accidentes,95711,89607,3228,2876,1711003,61,3080301.xlsx
+2017,Tarija,accidentes_registrados,TOTAL,total_departamento,1263,accidentes,102203,96154,3132,2917,1800354,61,3080301.xlsx
+2018,Tarija,accidentes_registrados,TOTAL,total_departamento,985,accidentes,108596,102278,3328,2990,1910127,61,3080301.xlsx
+2019,Tarija,accidentes_registrados,TOTAL,total_departamento,1101,accidentes,114423,107827,3670,2926,2013400,61,3080301.xlsx
+2020,Tarija,accidentes_registrados,TOTAL,total_departamento,810,accidentes,118439,111463,3914,3062,2109117,61,3080301.xlsx
+2021,Tarija,accidentes_registrados,TOTAL,total_departamento,883,accidentes,125024,117546,4430,3048,2226662,61,3080301.xlsx
+2022,Tarija,accidentes_registrados,TOTAL,total_departamento,884,accidentes,132949,125114,4736,3099,2346392,61,3080301.xlsx
+2023,Tarija,accidentes_registrados,TOTAL,total_departamento,899,accidentes,141189,133109,4899,3181,2470622,61,3080301.xlsx
+2024,Tarija,accidentes_registrados,TOTAL,total_departamento,703,accidentes,148210,139753,5209,3248,2583283,61,3080301.xlsx
+2008,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,304,accidentes,43910,41196,1829,885,842857,62,3080301.xlsx
+2009,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,344,accidentes,48884,45854,1978,1052,905870,62,3080301.xlsx
+2010,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,322,accidentes,53668,50428,2050,1190,961228,62,3080301.xlsx
+2011,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,321,accidentes,59568,56137,2105,1326,1082984,62,3080301.xlsx
+2012,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,279,accidentes,65533,61580,2167,1786,1206751,62,3080301.xlsx
+2013,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,248,accidentes,71835,67243,2435,2157,1326833,62,3080301.xlsx
+2014,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,253,accidentes,79431,74204,2689,2538,1456428,62,3080301.xlsx
+2015,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,182,accidentes,87301,81773,2800,2728,1574552,62,3080301.xlsx
+2016,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,147,accidentes,95711,89607,3228,2876,1711003,62,3080301.xlsx
+2017,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,185,accidentes,102203,96154,3132,2917,1800354,62,3080301.xlsx
+2018,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,174,accidentes,108596,102278,3328,2990,1910127,62,3080301.xlsx
+2019,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,179,accidentes,114423,107827,3670,2926,2013400,62,3080301.xlsx
+2020,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,102,accidentes,118439,111463,3914,3062,2109117,62,3080301.xlsx
+2021,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,133,accidentes,125024,117546,4430,3048,2226662,62,3080301.xlsx
+2022,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,130,accidentes,132949,125114,4736,3099,2346392,62,3080301.xlsx
+2023,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,128,accidentes,141189,133109,4899,3181,2470622,62,3080301.xlsx
+2024,Tarija,accidentes_registrados,Atropellos,detalle_clase_departamento,103,accidentes,148210,139753,5209,3248,2583283,62,3080301.xlsx
+2008,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,48,accidentes,43910,41196,1829,885,842857,63,3080301.xlsx
+2009,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,80,accidentes,48884,45854,1978,1052,905870,63,3080301.xlsx
+2010,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,131,accidentes,53668,50428,2050,1190,961228,63,3080301.xlsx
+2011,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,88,accidentes,59568,56137,2105,1326,1082984,63,3080301.xlsx
+2012,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,85,accidentes,65533,61580,2167,1786,1206751,63,3080301.xlsx
+2013,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,75,accidentes,71835,67243,2435,2157,1326833,63,3080301.xlsx
+2014,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,79,accidentes,79431,74204,2689,2538,1456428,63,3080301.xlsx
+2015,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,28,accidentes,87301,81773,2800,2728,1574552,63,3080301.xlsx
+2016,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,53,accidentes,95711,89607,3228,2876,1711003,63,3080301.xlsx
+2017,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,61,accidentes,102203,96154,3132,2917,1800354,63,3080301.xlsx
+2018,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,7,accidentes,108596,102278,3328,2990,1910127,63,3080301.xlsx
+2019,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,29,accidentes,114423,107827,3670,2926,2013400,63,3080301.xlsx
+2020,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,61,accidentes,118439,111463,3914,3062,2109117,63,3080301.xlsx
+2021,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,43,accidentes,125024,117546,4430,3048,2226662,63,3080301.xlsx
+2022,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,38,accidentes,132949,125114,4736,3099,2346392,63,3080301.xlsx
+2023,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,48,accidentes,141189,133109,4899,3181,2470622,63,3080301.xlsx
+2024,Tarija,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,30,accidentes,148210,139753,5209,3248,2583283,63,3080301.xlsx
+2008,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,531,accidentes,43910,41196,1829,885,842857,64,3080301.xlsx
+2009,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,791,accidentes,48884,45854,1978,1052,905870,64,3080301.xlsx
+2010,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,842,accidentes,53668,50428,2050,1190,961228,64,3080301.xlsx
+2011,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,786,accidentes,59568,56137,2105,1326,1082984,64,3080301.xlsx
+2012,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,807,accidentes,65533,61580,2167,1786,1206751,64,3080301.xlsx
+2013,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,585,accidentes,71835,67243,2435,2157,1326833,64,3080301.xlsx
+2014,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,480,accidentes,79431,74204,2689,2538,1456428,64,3080301.xlsx
+2015,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,276,accidentes,87301,81773,2800,2728,1574552,64,3080301.xlsx
+2016,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,180,accidentes,95711,89607,3228,2876,1711003,64,3080301.xlsx
+2017,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,228,accidentes,102203,96154,3132,2917,1800354,64,3080301.xlsx
+2018,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,186,accidentes,108596,102278,3328,2990,1910127,64,3080301.xlsx
+2019,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,225,accidentes,114423,107827,3670,2926,2013400,64,3080301.xlsx
+2020,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,168,accidentes,118439,111463,3914,3062,2109117,64,3080301.xlsx
+2021,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,199,accidentes,125024,117546,4430,3048,2226662,64,3080301.xlsx
+2022,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,173,accidentes,132949,125114,4736,3099,2346392,64,3080301.xlsx
+2023,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,170,accidentes,141189,133109,4899,3181,2470622,64,3080301.xlsx
+2024,Tarija,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,131,accidentes,148210,139753,5209,3248,2583283,64,3080301.xlsx
+2008,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,141,accidentes,43910,41196,1829,885,842857,65,3080301.xlsx
+2009,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,128,accidentes,48884,45854,1978,1052,905870,65,3080301.xlsx
+2010,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,78,accidentes,53668,50428,2050,1190,961228,65,3080301.xlsx
+2011,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,103,accidentes,59568,56137,2105,1326,1082984,65,3080301.xlsx
+2012,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,133,accidentes,65533,61580,2167,1786,1206751,65,3080301.xlsx
+2013,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,80,accidentes,71835,67243,2435,2157,1326833,65,3080301.xlsx
+2014,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,78,accidentes,79431,74204,2689,2538,1456428,65,3080301.xlsx
+2015,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,61,accidentes,87301,81773,2800,2728,1574552,65,3080301.xlsx
+2016,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,54,accidentes,95711,89607,3228,2876,1711003,65,3080301.xlsx
+2017,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,65,accidentes,102203,96154,3132,2917,1800354,65,3080301.xlsx
+2018,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,49,accidentes,108596,102278,3328,2990,1910127,65,3080301.xlsx
+2019,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,58,accidentes,114423,107827,3670,2926,2013400,65,3080301.xlsx
+2020,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,30,accidentes,118439,111463,3914,3062,2109117,65,3080301.xlsx
+2021,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,66,accidentes,125024,117546,4430,3048,2226662,65,3080301.xlsx
+2022,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,78,accidentes,132949,125114,4736,3099,2346392,65,3080301.xlsx
+2023,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,59,accidentes,141189,133109,4899,3181,2470622,65,3080301.xlsx
+2024,Tarija,accidentes_registrados,Vuelcos,detalle_clase_departamento,51,accidentes,148210,139753,5209,3248,2583283,65,3080301.xlsx
+2008,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,1239,accidentes,43910,41196,1829,885,842857,66,3080301.xlsx
+2009,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,1381,accidentes,48884,45854,1978,1052,905870,66,3080301.xlsx
+2010,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,1626,accidentes,53668,50428,2050,1190,961228,66,3080301.xlsx
+2011,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,1648,accidentes,59568,56137,2105,1326,1082984,66,3080301.xlsx
+2012,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,1587,accidentes,65533,61580,2167,1786,1206751,66,3080301.xlsx
+2013,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,1605,accidentes,71835,67243,2435,2157,1326833,66,3080301.xlsx
+2014,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,1176,accidentes,79431,74204,2689,2538,1456428,66,3080301.xlsx
+2015,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,646,accidentes,87301,81773,2800,2728,1574552,66,3080301.xlsx
+2016,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,442,accidentes,95711,89607,3228,2876,1711003,66,3080301.xlsx
+2017,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,595,accidentes,102203,96154,3132,2917,1800354,66,3080301.xlsx
+2018,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,421,accidentes,108596,102278,3328,2990,1910127,66,3080301.xlsx
+2019,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,451,accidentes,114423,107827,3670,2926,2013400,66,3080301.xlsx
+2020,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,319,accidentes,118439,111463,3914,3062,2109117,66,3080301.xlsx
+2021,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,353,accidentes,125024,117546,4430,3048,2226662,66,3080301.xlsx
+2022,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,363,accidentes,132949,125114,4736,3099,2346392,66,3080301.xlsx
+2023,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,398,accidentes,141189,133109,4899,3181,2470622,66,3080301.xlsx
+2024,Tarija,accidentes_registrados,Colisiones,detalle_clase_departamento,316,accidentes,148210,139753,5209,3248,2583283,66,3080301.xlsx
+2008,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,88,accidentes,43910,41196,1829,885,842857,67,3080301.xlsx
+2009,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,99,accidentes,48884,45854,1978,1052,905870,67,3080301.xlsx
+2010,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,141,accidentes,53668,50428,2050,1190,961228,67,3080301.xlsx
+2011,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,141,accidentes,59568,56137,2105,1326,1082984,67,3080301.xlsx
+2012,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,110,accidentes,65533,61580,2167,1786,1206751,67,3080301.xlsx
+2013,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,127,accidentes,71835,67243,2435,2157,1326833,67,3080301.xlsx
+2014,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,103,accidentes,79431,74204,2689,2538,1456428,67,3080301.xlsx
+2015,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,123,accidentes,87301,81773,2800,2728,1574552,67,3080301.xlsx
+2016,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,59,accidentes,95711,89607,3228,2876,1711003,67,3080301.xlsx
+2017,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,95,accidentes,102203,96154,3132,2917,1800354,67,3080301.xlsx
+2018,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,128,accidentes,108596,102278,3328,2990,1910127,67,3080301.xlsx
+2019,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,133,accidentes,114423,107827,3670,2926,2013400,67,3080301.xlsx
+2020,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,71,accidentes,118439,111463,3914,3062,2109117,67,3080301.xlsx
+2021,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,71,accidentes,125024,117546,4430,3048,2226662,67,3080301.xlsx
+2022,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,80,accidentes,132949,125114,4736,3099,2346392,67,3080301.xlsx
+2023,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,69,accidentes,141189,133109,4899,3181,2470622,67,3080301.xlsx
+2024,Tarija,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,54,accidentes,148210,139753,5209,3248,2583283,67,3080301.xlsx
+2008,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,43910,41196,1829,885,842857,68,3080301.xlsx
+2009,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,48884,45854,1978,1052,905870,68,3080301.xlsx
+2010,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,7,accidentes,53668,50428,2050,1190,961228,68,3080301.xlsx
+2011,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,5,accidentes,59568,56137,2105,1326,1082984,68,3080301.xlsx
+2012,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,11,accidentes,65533,61580,2167,1786,1206751,68,3080301.xlsx
+2013,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,7,accidentes,71835,67243,2435,2157,1326833,68,3080301.xlsx
+2014,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,79431,74204,2689,2538,1456428,68,3080301.xlsx
+2015,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,12,accidentes,87301,81773,2800,2728,1574552,68,3080301.xlsx
+2016,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,26,accidentes,95711,89607,3228,2876,1711003,68,3080301.xlsx
+2017,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,34,accidentes,102203,96154,3132,2917,1800354,68,3080301.xlsx
+2018,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,20,accidentes,108596,102278,3328,2990,1910127,68,3080301.xlsx
+2019,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,26,accidentes,114423,107827,3670,2926,2013400,68,3080301.xlsx
+2020,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,59,accidentes,118439,111463,3914,3062,2109117,68,3080301.xlsx
+2021,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,18,accidentes,125024,117546,4430,3048,2226662,68,3080301.xlsx
+2022,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,22,accidentes,132949,125114,4736,3099,2346392,68,3080301.xlsx
+2023,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,27,accidentes,141189,133109,4899,3181,2470622,68,3080301.xlsx
+2024,Tarija,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,18,accidentes,148210,139753,5209,3248,2583283,68,3080301.xlsx
+2008,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,6787,accidentes,252010,229821,20713,1476,842857,70,3080301.xlsx
+2009,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,7886,accidentes,273785,251495,20686,1604,905870,70,3080301.xlsx
+2010,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,6917,accidentes,292723,270628,20426,1669,961228,70,3080301.xlsx
+2011,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,7818,accidentes,327917,305954,20098,1865,1082984,70,3080301.xlsx
+2012,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,9798,accidentes,375482,352967,20280,2235,1206751,70,3080301.xlsx
+2013,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,9423,accidentes,419470,395781,20894,2795,1326833,70,3080301.xlsx
+2014,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,9985,accidentes,470378,445497,21387,3494,1456428,70,3080301.xlsx
+2015,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,11012,accidentes,519811,494034,22078,3699,1574552,70,3080301.xlsx
+2016,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,10882,accidentes,577552,546862,26516,4174,1711003,70,3080301.xlsx
+2017,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,10569,accidentes,605540,575872,25549,4119,1800354,70,3080301.xlsx
+2018,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,9428,accidentes,647028,614439,28296,4293,1910127,70,3080301.xlsx
+2019,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,8993,accidentes,686970,653070,29355,4545,2013400,70,3080301.xlsx
+2020,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,5568,accidentes,725549,690905,30018,4626,2109117,70,3080301.xlsx
+2021,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,5616,accidentes,774472,738759,30937,4776,2226662,70,3080301.xlsx
+2022,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,7002,accidentes,827603,791047,31673,4883,2346392,70,3080301.xlsx
+2023,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,8724,accidentes,885380,847971,32306,5103,2470622,70,3080301.xlsx
+2024,Santa Cruz,accidentes_registrados,TOTAL,total_departamento,8827,accidentes,937799,904048,28575,5176,2583283,70,3080301.xlsx
+2008,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,836,accidentes,252010,229821,20713,1476,842857,71,3080301.xlsx
+2009,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,938,accidentes,273785,251495,20686,1604,905870,71,3080301.xlsx
+2010,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,890,accidentes,292723,270628,20426,1669,961228,71,3080301.xlsx
+2011,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1018,accidentes,327917,305954,20098,1865,1082984,71,3080301.xlsx
+2012,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1385,accidentes,375482,352967,20280,2235,1206751,71,3080301.xlsx
+2013,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1388,accidentes,419470,395781,20894,2795,1326833,71,3080301.xlsx
+2014,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1329,accidentes,470378,445497,21387,3494,1456428,71,3080301.xlsx
+2015,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1233,accidentes,519811,494034,22078,3699,1574552,71,3080301.xlsx
+2016,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1254,accidentes,577552,546862,26516,4174,1711003,71,3080301.xlsx
+2017,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1261,accidentes,605540,575872,25549,4119,1800354,71,3080301.xlsx
+2018,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1154,accidentes,647028,614439,28296,4293,1910127,71,3080301.xlsx
+2019,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1122,accidentes,686970,653070,29355,4545,2013400,71,3080301.xlsx
+2020,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,682,accidentes,725549,690905,30018,4626,2109117,71,3080301.xlsx
+2021,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,725,accidentes,774472,738759,30937,4776,2226662,71,3080301.xlsx
+2022,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,856,accidentes,827603,791047,31673,4883,2346392,71,3080301.xlsx
+2023,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1090,accidentes,885380,847971,32306,5103,2470622,71,3080301.xlsx
+2024,Santa Cruz,accidentes_registrados,Atropellos,detalle_clase_departamento,1214,accidentes,937799,904048,28575,5176,2583283,71,3080301.xlsx
+2008,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,60,accidentes,252010,229821,20713,1476,842857,72,3080301.xlsx
+2009,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,57,accidentes,273785,251495,20686,1604,905870,72,3080301.xlsx
+2010,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,83,accidentes,292723,270628,20426,1669,961228,72,3080301.xlsx
+2011,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,120,accidentes,327917,305954,20098,1865,1082984,72,3080301.xlsx
+2012,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,201,accidentes,375482,352967,20280,2235,1206751,72,3080301.xlsx
+2013,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,173,accidentes,419470,395781,20894,2795,1326833,72,3080301.xlsx
+2014,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,233,accidentes,470378,445497,21387,3494,1456428,72,3080301.xlsx
+2015,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,263,accidentes,519811,494034,22078,3699,1574552,72,3080301.xlsx
+2016,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,296,accidentes,577552,546862,26516,4174,1711003,72,3080301.xlsx
+2017,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,166,accidentes,605540,575872,25549,4119,1800354,72,3080301.xlsx
+2018,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,163,accidentes,647028,614439,28296,4293,1910127,72,3080301.xlsx
+2019,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,290,accidentes,686970,653070,29355,4545,2013400,72,3080301.xlsx
+2020,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,300,accidentes,725549,690905,30018,4626,2109117,72,3080301.xlsx
+2021,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,324,accidentes,774472,738759,30937,4776,2226662,72,3080301.xlsx
+2022,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,365,accidentes,827603,791047,31673,4883,2346392,72,3080301.xlsx
+2023,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,544,accidentes,885380,847971,32306,5103,2470622,72,3080301.xlsx
+2024,Santa Cruz,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,624,accidentes,937799,904048,28575,5176,2583283,72,3080301.xlsx
+2008,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1519,accidentes,252010,229821,20713,1476,842857,73,3080301.xlsx
+2009,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1661,accidentes,273785,251495,20686,1604,905870,73,3080301.xlsx
+2010,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1447,accidentes,292723,270628,20426,1669,961228,73,3080301.xlsx
+2011,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1506,accidentes,327917,305954,20098,1865,1082984,73,3080301.xlsx
+2012,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1775,accidentes,375482,352967,20280,2235,1206751,73,3080301.xlsx
+2013,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1917,accidentes,419470,395781,20894,2795,1326833,73,3080301.xlsx
+2014,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2299,accidentes,470378,445497,21387,3494,1456428,73,3080301.xlsx
+2015,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,3032,accidentes,519811,494034,22078,3699,1574552,73,3080301.xlsx
+2016,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2516,accidentes,577552,546862,26516,4174,1711003,73,3080301.xlsx
+2017,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2390,accidentes,605540,575872,25549,4119,1800354,73,3080301.xlsx
+2018,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,2264,accidentes,647028,614439,28296,4293,1910127,73,3080301.xlsx
+2019,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1902,accidentes,686970,653070,29355,4545,2013400,73,3080301.xlsx
+2020,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1123,accidentes,725549,690905,30018,4626,2109117,73,3080301.xlsx
+2021,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1151,accidentes,774472,738759,30937,4776,2226662,73,3080301.xlsx
+2022,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1370,accidentes,827603,791047,31673,4883,2346392,73,3080301.xlsx
+2023,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1479,accidentes,885380,847971,32306,5103,2470622,73,3080301.xlsx
+2024,Santa Cruz,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,1540,accidentes,937799,904048,28575,5176,2583283,73,3080301.xlsx
+2008,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,81,accidentes,252010,229821,20713,1476,842857,74,3080301.xlsx
+2009,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,134,accidentes,273785,251495,20686,1604,905870,74,3080301.xlsx
+2010,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,80,accidentes,292723,270628,20426,1669,961228,74,3080301.xlsx
+2011,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,128,accidentes,327917,305954,20098,1865,1082984,74,3080301.xlsx
+2012,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,240,accidentes,375482,352967,20280,2235,1206751,74,3080301.xlsx
+2013,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,200,accidentes,419470,395781,20894,2795,1326833,74,3080301.xlsx
+2014,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,172,accidentes,470378,445497,21387,3494,1456428,74,3080301.xlsx
+2015,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,73,accidentes,519811,494034,22078,3699,1574552,74,3080301.xlsx
+2016,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,88,accidentes,577552,546862,26516,4174,1711003,74,3080301.xlsx
+2017,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,86,accidentes,605540,575872,25549,4119,1800354,74,3080301.xlsx
+2018,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,51,accidentes,647028,614439,28296,4293,1910127,74,3080301.xlsx
+2019,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,50,accidentes,686970,653070,29355,4545,2013400,74,3080301.xlsx
+2020,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,55,accidentes,725549,690905,30018,4626,2109117,74,3080301.xlsx
+2021,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,39,accidentes,774472,738759,30937,4776,2226662,74,3080301.xlsx
+2022,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,58,accidentes,827603,791047,31673,4883,2346392,74,3080301.xlsx
+2023,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,85,accidentes,885380,847971,32306,5103,2470622,74,3080301.xlsx
+2024,Santa Cruz,accidentes_registrados,Vuelcos,detalle_clase_departamento,114,accidentes,937799,904048,28575,5176,2583283,74,3080301.xlsx
+2008,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,4063,accidentes,252010,229821,20713,1476,842857,75,3080301.xlsx
+2009,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,4844,accidentes,273785,251495,20686,1604,905870,75,3080301.xlsx
+2010,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,4282,accidentes,292723,270628,20426,1669,961228,75,3080301.xlsx
+2011,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,4871,accidentes,327917,305954,20098,1865,1082984,75,3080301.xlsx
+2012,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,5968,accidentes,375482,352967,20280,2235,1206751,75,3080301.xlsx
+2013,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,5517,accidentes,419470,395781,20894,2795,1326833,75,3080301.xlsx
+2014,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,5756,accidentes,470378,445497,21387,3494,1456428,75,3080301.xlsx
+2015,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,6168,accidentes,519811,494034,22078,3699,1574552,75,3080301.xlsx
+2016,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,6429,accidentes,577552,546862,26516,4174,1711003,75,3080301.xlsx
+2017,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,6325,accidentes,605540,575872,25549,4119,1800354,75,3080301.xlsx
+2018,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,5418,accidentes,647028,614439,28296,4293,1910127,75,3080301.xlsx
+2019,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,5223,accidentes,686970,653070,29355,4545,2013400,75,3080301.xlsx
+2020,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,3191,accidentes,725549,690905,30018,4626,2109117,75,3080301.xlsx
+2021,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,3071,accidentes,774472,738759,30937,4776,2226662,75,3080301.xlsx
+2022,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,3750,accidentes,827603,791047,31673,4883,2346392,75,3080301.xlsx
+2023,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,4706,accidentes,885380,847971,32306,5103,2470622,75,3080301.xlsx
+2024,Santa Cruz,accidentes_registrados,Colisiones,detalle_clase_departamento,4712,accidentes,937799,904048,28575,5176,2583283,75,3080301.xlsx
+2008,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,227,accidentes,252010,229821,20713,1476,842857,76,3080301.xlsx
+2009,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,252,accidentes,273785,251495,20686,1604,905870,76,3080301.xlsx
+2010,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,135,accidentes,292723,270628,20426,1669,961228,76,3080301.xlsx
+2011,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,172,accidentes,327917,305954,20098,1865,1082984,76,3080301.xlsx
+2012,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,221,accidentes,375482,352967,20280,2235,1206751,76,3080301.xlsx
+2013,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,223,accidentes,419470,395781,20894,2795,1326833,76,3080301.xlsx
+2014,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,182,accidentes,470378,445497,21387,3494,1456428,76,3080301.xlsx
+2015,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,213,accidentes,519811,494034,22078,3699,1574552,76,3080301.xlsx
+2016,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,204,accidentes,577552,546862,26516,4174,1711003,76,3080301.xlsx
+2017,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,292,accidentes,605540,575872,25549,4119,1800354,76,3080301.xlsx
+2018,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,304,accidentes,647028,614439,28296,4293,1910127,76,3080301.xlsx
+2019,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,352,accidentes,686970,653070,29355,4545,2013400,76,3080301.xlsx
+2020,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,112,accidentes,725549,690905,30018,4626,2109117,76,3080301.xlsx
+2021,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,85,accidentes,774472,738759,30937,4776,2226662,76,3080301.xlsx
+2022,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,85,accidentes,827603,791047,31673,4883,2346392,76,3080301.xlsx
+2023,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,93,accidentes,885380,847971,32306,5103,2470622,76,3080301.xlsx
+2024,Santa Cruz,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,130,accidentes,937799,904048,28575,5176,2583283,76,3080301.xlsx
+2008,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,1,accidentes,252010,229821,20713,1476,842857,77,3080301.xlsx
+2009,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,273785,251495,20686,1604,905870,77,3080301.xlsx
+2010,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,292723,270628,20426,1669,961228,77,3080301.xlsx
+2011,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,327917,305954,20098,1865,1082984,77,3080301.xlsx
+2012,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,8,accidentes,375482,352967,20280,2235,1206751,77,3080301.xlsx
+2013,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,5,accidentes,419470,395781,20894,2795,1326833,77,3080301.xlsx
+2014,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,14,accidentes,470378,445497,21387,3494,1456428,77,3080301.xlsx
+2015,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,30,accidentes,519811,494034,22078,3699,1574552,77,3080301.xlsx
+2016,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,95,accidentes,577552,546862,26516,4174,1711003,77,3080301.xlsx
+2017,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,49,accidentes,605540,575872,25549,4119,1800354,77,3080301.xlsx
+2018,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,74,accidentes,647028,614439,28296,4293,1910127,77,3080301.xlsx
+2019,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,54,accidentes,686970,653070,29355,4545,2013400,77,3080301.xlsx
+2020,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,105,accidentes,725549,690905,30018,4626,2109117,77,3080301.xlsx
+2021,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,221,accidentes,774472,738759,30937,4776,2226662,77,3080301.xlsx
+2022,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,518,accidentes,827603,791047,31673,4883,2346392,77,3080301.xlsx
+2023,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,727,accidentes,885380,847971,32306,5103,2470622,77,3080301.xlsx
+2024,Santa Cruz,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,493,accidentes,937799,904048,28575,5176,2583283,77,3080301.xlsx
+2008,Beni,accidentes_registrados,TOTAL,total_departamento,684,accidentes,10511,9,9,0,842857,79,3080301.xlsx
+2009,Beni,accidentes_registrados,TOTAL,total_departamento,1048,accidentes,11930,9,9,0,905870,79,3080301.xlsx
+2010,Beni,accidentes_registrados,TOTAL,total_departamento,1608,accidentes,13222,9,9,0,961228,79,3080301.xlsx
+2011,Beni,accidentes_registrados,TOTAL,total_departamento,1246,accidentes,15919,476,9,18,1082984,79,3080301.xlsx
+2012,Beni,accidentes_registrados,TOTAL,total_departamento,1430,accidentes,21824,963,38,60,1206751,79,3080301.xlsx
+2013,Beni,accidentes_registrados,TOTAL,total_departamento,1631,accidentes,26446,1379,60,167,1326833,79,3080301.xlsx
+2014,Beni,accidentes_registrados,TOTAL,total_departamento,1072,accidentes,32759,2071,66,353,1456428,79,3080301.xlsx
+2015,Beni,accidentes_registrados,TOTAL,total_departamento,771,accidentes,36759,2746,77,420,1574552,79,3080301.xlsx
+2016,Beni,accidentes_registrados,TOTAL,total_departamento,544,accidentes,41051,3093,90,439,1711003,79,3080301.xlsx
+2017,Beni,accidentes_registrados,TOTAL,total_departamento,327,accidentes,44193,3495,92,457,1800354,79,3080301.xlsx
+2018,Beni,accidentes_registrados,TOTAL,total_departamento,221,accidentes,47831,4139,101,481,1910127,79,3080301.xlsx
+2019,Beni,accidentes_registrados,TOTAL,total_departamento,236,accidentes,49419,5055,99,504,2013400,79,3080301.xlsx
+2020,Beni,accidentes_registrados,TOTAL,total_departamento,141,accidentes,50582,5508,104,508,2109117,79,3080301.xlsx
+2021,Beni,accidentes_registrados,TOTAL,total_departamento,168,accidentes,52037,6068,109,534,2226662,79,3080301.xlsx
+2022,Beni,accidentes_registrados,TOTAL,total_departamento,200,accidentes,53420,6966,112,551,2346392,79,3080301.xlsx
+2023,Beni,accidentes_registrados,TOTAL,total_departamento,124,accidentes,54699,8125,107,604,2470622,79,3080301.xlsx
+2024,Beni,accidentes_registrados,TOTAL,total_departamento,170,accidentes,56552,9562,101,608,2583283,79,3080301.xlsx
+2008,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,107,accidentes,10511,9,9,0,842857,80,3080301.xlsx
+2009,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,147,accidentes,11930,9,9,0,905870,80,3080301.xlsx
+2010,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,192,accidentes,13222,9,9,0,961228,80,3080301.xlsx
+2011,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,164,accidentes,15919,476,9,18,1082984,80,3080301.xlsx
+2012,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,196,accidentes,21824,963,38,60,1206751,80,3080301.xlsx
+2013,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,186,accidentes,26446,1379,60,167,1326833,80,3080301.xlsx
+2014,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,146,accidentes,32759,2071,66,353,1456428,80,3080301.xlsx
+2015,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,98,accidentes,36759,2746,77,420,1574552,80,3080301.xlsx
+2016,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,71,accidentes,41051,3093,90,439,1711003,80,3080301.xlsx
+2017,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,39,accidentes,44193,3495,92,457,1800354,80,3080301.xlsx
+2018,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,26,accidentes,47831,4139,101,481,1910127,80,3080301.xlsx
+2019,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,22,accidentes,49419,5055,99,504,2013400,80,3080301.xlsx
+2020,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,16,accidentes,50582,5508,104,508,2109117,80,3080301.xlsx
+2021,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,22,accidentes,52037,6068,109,534,2226662,80,3080301.xlsx
+2022,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,12,accidentes,53420,6966,112,551,2346392,80,3080301.xlsx
+2023,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,14,accidentes,54699,8125,107,604,2470622,80,3080301.xlsx
+2024,Beni,accidentes_registrados,Atropellos,detalle_clase_departamento,22,accidentes,56552,9562,101,608,2583283,80,3080301.xlsx
+2008,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,48,accidentes,10511,9,9,0,842857,81,3080301.xlsx
+2009,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,134,accidentes,11930,9,9,0,905870,81,3080301.xlsx
+2010,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,169,accidentes,13222,9,9,0,961228,81,3080301.xlsx
+2011,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,140,accidentes,15919,476,9,18,1082984,81,3080301.xlsx
+2012,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,149,accidentes,21824,963,38,60,1206751,81,3080301.xlsx
+2013,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,183,accidentes,26446,1379,60,167,1326833,81,3080301.xlsx
+2014,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,143,accidentes,32759,2071,66,353,1456428,81,3080301.xlsx
+2015,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,30,accidentes,36759,2746,77,420,1574552,81,3080301.xlsx
+2016,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,29,accidentes,41051,3093,90,439,1711003,81,3080301.xlsx
+2017,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,2,accidentes,44193,3495,92,457,1800354,81,3080301.xlsx
+2018,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,1,accidentes,47831,4139,101,481,1910127,81,3080301.xlsx
+2019,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,8,accidentes,49419,5055,99,504,2013400,81,3080301.xlsx
+2020,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,10,accidentes,50582,5508,104,508,2109117,81,3080301.xlsx
+2021,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,9,accidentes,52037,6068,109,534,2226662,81,3080301.xlsx
+2022,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,19,accidentes,53420,6966,112,551,2346392,81,3080301.xlsx
+2023,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,4,accidentes,54699,8125,107,604,2470622,81,3080301.xlsx
+2024,Beni,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,10,accidentes,56552,9562,101,608,2583283,81,3080301.xlsx
+2008,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,108,accidentes,10511,9,9,0,842857,82,3080301.xlsx
+2009,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,175,accidentes,11930,9,9,0,905870,82,3080301.xlsx
+2010,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,272,accidentes,13222,9,9,0,961228,82,3080301.xlsx
+2011,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,188,accidentes,15919,476,9,18,1082984,82,3080301.xlsx
+2012,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,188,accidentes,21824,963,38,60,1206751,82,3080301.xlsx
+2013,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,204,accidentes,26446,1379,60,167,1326833,82,3080301.xlsx
+2014,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,168,accidentes,32759,2071,66,353,1456428,82,3080301.xlsx
+2015,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,92,accidentes,36759,2746,77,420,1574552,82,3080301.xlsx
+2016,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,68,accidentes,41051,3093,90,439,1711003,82,3080301.xlsx
+2017,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,50,accidentes,44193,3495,92,457,1800354,82,3080301.xlsx
+2018,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,24,accidentes,47831,4139,101,481,1910127,82,3080301.xlsx
+2019,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,44,accidentes,49419,5055,99,504,2013400,82,3080301.xlsx
+2020,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,26,accidentes,50582,5508,104,508,2109117,82,3080301.xlsx
+2021,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,24,accidentes,52037,6068,109,534,2226662,82,3080301.xlsx
+2022,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,20,accidentes,53420,6966,112,551,2346392,82,3080301.xlsx
+2023,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,14,accidentes,54699,8125,107,604,2470622,82,3080301.xlsx
+2024,Beni,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,28,accidentes,56552,9562,101,608,2583283,82,3080301.xlsx
+2008,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,45,accidentes,10511,9,9,0,842857,83,3080301.xlsx
+2009,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,30,accidentes,11930,9,9,0,905870,83,3080301.xlsx
+2010,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,58,accidentes,13222,9,9,0,961228,83,3080301.xlsx
+2011,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,40,accidentes,15919,476,9,18,1082984,83,3080301.xlsx
+2012,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,52,accidentes,21824,963,38,60,1206751,83,3080301.xlsx
+2013,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,60,accidentes,26446,1379,60,167,1326833,83,3080301.xlsx
+2014,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,25,accidentes,32759,2071,66,353,1456428,83,3080301.xlsx
+2015,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,33,accidentes,36759,2746,77,420,1574552,83,3080301.xlsx
+2016,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,43,accidentes,41051,3093,90,439,1711003,83,3080301.xlsx
+2017,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,20,accidentes,44193,3495,92,457,1800354,83,3080301.xlsx
+2018,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,8,accidentes,47831,4139,101,481,1910127,83,3080301.xlsx
+2019,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,10,accidentes,49419,5055,99,504,2013400,83,3080301.xlsx
+2020,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,10,accidentes,50582,5508,104,508,2109117,83,3080301.xlsx
+2021,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,13,accidentes,52037,6068,109,534,2226662,83,3080301.xlsx
+2022,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,9,accidentes,53420,6966,112,551,2346392,83,3080301.xlsx
+2023,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,1,accidentes,54699,8125,107,604,2470622,83,3080301.xlsx
+2024,Beni,accidentes_registrados,Vuelcos,detalle_clase_departamento,1,accidentes,56552,9562,101,608,2583283,83,3080301.xlsx
+2008,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,346,accidentes,10511,9,9,0,842857,84,3080301.xlsx
+2009,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,522,accidentes,11930,9,9,0,905870,84,3080301.xlsx
+2010,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,864,accidentes,13222,9,9,0,961228,84,3080301.xlsx
+2011,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,679,accidentes,15919,476,9,18,1082984,84,3080301.xlsx
+2012,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,780,accidentes,21824,963,38,60,1206751,84,3080301.xlsx
+2013,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,892,accidentes,26446,1379,60,167,1326833,84,3080301.xlsx
+2014,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,549,accidentes,32759,2071,66,353,1456428,84,3080301.xlsx
+2015,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,403,accidentes,36759,2746,77,420,1574552,84,3080301.xlsx
+2016,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,291,accidentes,41051,3093,90,439,1711003,84,3080301.xlsx
+2017,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,168,accidentes,44193,3495,92,457,1800354,84,3080301.xlsx
+2018,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,135,accidentes,47831,4139,101,481,1910127,84,3080301.xlsx
+2019,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,123,accidentes,49419,5055,99,504,2013400,84,3080301.xlsx
+2020,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,71,accidentes,50582,5508,104,508,2109117,84,3080301.xlsx
+2021,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,96,accidentes,52037,6068,109,534,2226662,84,3080301.xlsx
+2022,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,124,accidentes,53420,6966,112,551,2346392,84,3080301.xlsx
+2023,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,85,accidentes,54699,8125,107,604,2470622,84,3080301.xlsx
+2024,Beni,accidentes_registrados,Colisiones,detalle_clase_departamento,97,accidentes,56552,9562,101,608,2583283,84,3080301.xlsx
+2008,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,10,accidentes,10511,9,9,0,842857,85,3080301.xlsx
+2009,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,34,accidentes,11930,9,9,0,905870,85,3080301.xlsx
+2010,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,34,accidentes,13222,9,9,0,961228,85,3080301.xlsx
+2011,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,33,accidentes,15919,476,9,18,1082984,85,3080301.xlsx
+2012,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,43,accidentes,21824,963,38,60,1206751,85,3080301.xlsx
+2013,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,52,accidentes,26446,1379,60,167,1326833,85,3080301.xlsx
+2014,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,38,accidentes,32759,2071,66,353,1456428,85,3080301.xlsx
+2015,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,113,accidentes,36759,2746,77,420,1574552,85,3080301.xlsx
+2016,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,11,accidentes,41051,3093,90,439,1711003,85,3080301.xlsx
+2017,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,32,accidentes,44193,3495,92,457,1800354,85,3080301.xlsx
+2018,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,24,accidentes,47831,4139,101,481,1910127,85,3080301.xlsx
+2019,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,21,accidentes,49419,5055,99,504,2013400,85,3080301.xlsx
+2020,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,5,accidentes,50582,5508,104,508,2109117,85,3080301.xlsx
+2022,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,2,accidentes,53420,6966,112,551,2346392,85,3080301.xlsx
+2023,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,2,accidentes,54699,8125,107,604,2470622,85,3080301.xlsx
+2024,Beni,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,1,accidentes,56552,9562,101,608,2583283,85,3080301.xlsx
+2008,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,20,accidentes,10511,9,9,0,842857,86,3080301.xlsx
+2009,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,6,accidentes,11930,9,9,0,905870,86,3080301.xlsx
+2010,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,19,accidentes,13222,9,9,0,961228,86,3080301.xlsx
+2011,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,15919,476,9,18,1082984,86,3080301.xlsx
+2012,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,22,accidentes,21824,963,38,60,1206751,86,3080301.xlsx
+2013,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,54,accidentes,26446,1379,60,167,1326833,86,3080301.xlsx
+2014,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,32759,2071,66,353,1456428,86,3080301.xlsx
+2015,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,36759,2746,77,420,1574552,86,3080301.xlsx
+2016,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,31,accidentes,41051,3093,90,439,1711003,86,3080301.xlsx
+2017,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,16,accidentes,44193,3495,92,457,1800354,86,3080301.xlsx
+2018,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,47831,4139,101,481,1910127,86,3080301.xlsx
+2019,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,8,accidentes,49419,5055,99,504,2013400,86,3080301.xlsx
+2020,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,50582,5508,104,508,2109117,86,3080301.xlsx
+2021,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,4,accidentes,52037,6068,109,534,2226662,86,3080301.xlsx
+2022,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,14,accidentes,53420,6966,112,551,2346392,86,3080301.xlsx
+2023,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,4,accidentes,54699,8125,107,604,2470622,86,3080301.xlsx
+2024,Beni,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,11,accidentes,56552,9562,101,608,2583283,86,3080301.xlsx
+2008,Pando,accidentes_registrados,TOTAL,total_departamento,600,accidentes,,,,,842857,88,3080301.xlsx
+2009,Pando,accidentes_registrados,TOTAL,total_departamento,676,accidentes,,,,,905870,88,3080301.xlsx
+2010,Pando,accidentes_registrados,TOTAL,total_departamento,626,accidentes,,,,,961228,88,3080301.xlsx
+2011,Pando,accidentes_registrados,TOTAL,total_departamento,579,accidentes,,,,,1082984,88,3080301.xlsx
+2012,Pando,accidentes_registrados,TOTAL,total_departamento,351,accidentes,,,,,1206751,88,3080301.xlsx
+2013,Pando,accidentes_registrados,TOTAL,total_departamento,416,accidentes,,,,,1326833,88,3080301.xlsx
+2014,Pando,accidentes_registrados,TOTAL,total_departamento,291,accidentes,,,,,1456428,88,3080301.xlsx
+2015,Pando,accidentes_registrados,TOTAL,total_departamento,274,accidentes,,,,,1574552,88,3080301.xlsx
+2016,Pando,accidentes_registrados,TOTAL,total_departamento,252,accidentes,,,,,1711003,88,3080301.xlsx
+2017,Pando,accidentes_registrados,TOTAL,total_departamento,424,accidentes,,,,,1800354,88,3080301.xlsx
+2018,Pando,accidentes_registrados,TOTAL,total_departamento,192,accidentes,,,,,1910127,88,3080301.xlsx
+2019,Pando,accidentes_registrados,TOTAL,total_departamento,495,accidentes,,,,,2013400,88,3080301.xlsx
+2020,Pando,accidentes_registrados,TOTAL,total_departamento,239,accidentes,,,,,2109117,88,3080301.xlsx
+2021,Pando,accidentes_registrados,TOTAL,total_departamento,493,accidentes,,,,,2226662,88,3080301.xlsx
+2022,Pando,accidentes_registrados,TOTAL,total_departamento,547,accidentes,,,,,2346392,88,3080301.xlsx
+2023,Pando,accidentes_registrados,TOTAL,total_departamento,596,accidentes,,,,,2470622,88,3080301.xlsx
+2024,Pando,accidentes_registrados,TOTAL,total_departamento,556,accidentes,,,,,2583283,88,3080301.xlsx
+2008,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,51,accidentes,,,,,842857,89,3080301.xlsx
+2009,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,58,accidentes,,,,,905870,89,3080301.xlsx
+2010,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,53,accidentes,,,,,961228,89,3080301.xlsx
+2011,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,43,accidentes,,,,,1082984,89,3080301.xlsx
+2012,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,31,accidentes,,,,,1206751,89,3080301.xlsx
+2013,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,40,accidentes,,,,,1326833,89,3080301.xlsx
+2014,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,25,accidentes,,,,,1456428,89,3080301.xlsx
+2015,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,37,accidentes,,,,,1574552,89,3080301.xlsx
+2016,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,27,accidentes,,,,,1711003,89,3080301.xlsx
+2017,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,47,accidentes,,,,,1800354,89,3080301.xlsx
+2018,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,18,accidentes,,,,,1910127,89,3080301.xlsx
+2019,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,40,accidentes,,,,,2013400,89,3080301.xlsx
+2020,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,13,accidentes,,,,,2109117,89,3080301.xlsx
+2021,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,32,accidentes,,,,,2226662,89,3080301.xlsx
+2022,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,37,accidentes,,,,,2346392,89,3080301.xlsx
+2023,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,43,accidentes,,,,,2470622,89,3080301.xlsx
+2024,Pando,accidentes_registrados,Atropellos,detalle_clase_departamento,47,accidentes,,,,,2583283,89,3080301.xlsx
+2008,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,14,accidentes,,,,,842857,90,3080301.xlsx
+2009,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,75,accidentes,,,,,905870,90,3080301.xlsx
+2010,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,99,accidentes,,,,,961228,90,3080301.xlsx
+2011,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,67,accidentes,,,,,1082984,90,3080301.xlsx
+2012,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,21,accidentes,,,,,1206751,90,3080301.xlsx
+2013,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,39,accidentes,,,,,1326833,90,3080301.xlsx
+2014,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,22,accidentes,,,,,1456428,90,3080301.xlsx
+2015,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,7,accidentes,,,,,1574552,90,3080301.xlsx
+2016,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,16,accidentes,,,,,1711003,90,3080301.xlsx
+2017,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,1,accidentes,,,,,1800354,90,3080301.xlsx
+2018,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,1,accidentes,,,,,1910127,90,3080301.xlsx
+2019,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,16,accidentes,,,,,2013400,90,3080301.xlsx
+2020,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,39,accidentes,,,,,2109117,90,3080301.xlsx
+2021,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,111,accidentes,,,,,2226662,90,3080301.xlsx
+2022,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,109,accidentes,,,,,2346392,90,3080301.xlsx
+2023,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,138,accidentes,,,,,2470622,90,3080301.xlsx
+2024,Pando,accidentes_registrados,Caída de personas - pasajeros,detalle_clase_departamento,139,accidentes,,,,,2583283,90,3080301.xlsx
+2008,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,132,accidentes,,,,,842857,91,3080301.xlsx
+2009,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,215,accidentes,,,,,905870,91,3080301.xlsx
+2010,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,138,accidentes,,,,,961228,91,3080301.xlsx
+2011,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,141,accidentes,,,,,1082984,91,3080301.xlsx
+2012,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,92,accidentes,,,,,1206751,91,3080301.xlsx
+2013,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,88,accidentes,,,,,1326833,91,3080301.xlsx
+2014,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,72,accidentes,,,,,1456428,91,3080301.xlsx
+2015,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,57,accidentes,,,,,1574552,91,3080301.xlsx
+2016,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,56,accidentes,,,,,1711003,91,3080301.xlsx
+2017,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,72,accidentes,,,,,1800354,91,3080301.xlsx
+2018,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,25,accidentes,,,,,1910127,91,3080301.xlsx
+2019,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,94,accidentes,,,,,2013400,91,3080301.xlsx
+2020,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,48,accidentes,,,,,2109117,91,3080301.xlsx
+2021,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,101,accidentes,,,,,2226662,91,3080301.xlsx
+2022,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,109,accidentes,,,,,2346392,91,3080301.xlsx
+2023,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,98,accidentes,,,,,2470622,91,3080301.xlsx
+2024,Pando,accidentes_registrados,Choque a objeto fijo y vehículo detenido,detalle_clase_departamento,76,accidentes,,,,,2583283,91,3080301.xlsx
+2008,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,10,accidentes,,,,,842857,92,3080301.xlsx
+2009,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,11,accidentes,,,,,905870,92,3080301.xlsx
+2010,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,9,accidentes,,,,,961228,92,3080301.xlsx
+2011,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,12,accidentes,,,,,1082984,92,3080301.xlsx
+2012,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,8,accidentes,,,,,1206751,92,3080301.xlsx
+2013,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,19,accidentes,,,,,1326833,92,3080301.xlsx
+2014,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,7,accidentes,,,,,1456428,92,3080301.xlsx
+2015,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,4,accidentes,,,,,1574552,92,3080301.xlsx
+2016,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,13,accidentes,,,,,1711003,92,3080301.xlsx
+2017,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,23,accidentes,,,,,1800354,92,3080301.xlsx
+2018,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,6,accidentes,,,,,1910127,92,3080301.xlsx
+2019,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,5,accidentes,,,,,2013400,92,3080301.xlsx
+2020,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,8,accidentes,,,,,2109117,92,3080301.xlsx
+2021,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,10,accidentes,,,,,2226662,92,3080301.xlsx
+2022,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,9,accidentes,,,,,2346392,92,3080301.xlsx
+2023,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,7,accidentes,,,,,2470622,92,3080301.xlsx
+2024,Pando,accidentes_registrados,Vuelcos,detalle_clase_departamento,3,accidentes,,,,,2583283,92,3080301.xlsx
+2008,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,304,accidentes,,,,,842857,93,3080301.xlsx
+2009,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,296,accidentes,,,,,905870,93,3080301.xlsx
+2010,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,311,accidentes,,,,,961228,93,3080301.xlsx
+2011,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,305,accidentes,,,,,1082984,93,3080301.xlsx
+2012,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,191,accidentes,,,,,1206751,93,3080301.xlsx
+2013,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,223,accidentes,,,,,1326833,93,3080301.xlsx
+2014,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,159,accidentes,,,,,1456428,93,3080301.xlsx
+2015,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,139,accidentes,,,,,1574552,93,3080301.xlsx
+2016,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,121,accidentes,,,,,1711003,93,3080301.xlsx
+2017,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,202,accidentes,,,,,1800354,93,3080301.xlsx
+2018,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,94,accidentes,,,,,1910127,93,3080301.xlsx
+2019,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,255,accidentes,,,,,2013400,93,3080301.xlsx
+2020,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,115,accidentes,,,,,2109117,93,3080301.xlsx
+2021,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,217,accidentes,,,,,2226662,93,3080301.xlsx
+2022,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,263,accidentes,,,,,2346392,93,3080301.xlsx
+2023,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,287,accidentes,,,,,2470622,93,3080301.xlsx
+2024,Pando,accidentes_registrados,Colisiones,detalle_clase_departamento,261,accidentes,,,,,2583283,93,3080301.xlsx
+2008,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,89,accidentes,,,,,842857,94,3080301.xlsx
+2009,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,21,accidentes,,,,,905870,94,3080301.xlsx
+2010,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,16,accidentes,,,,,961228,94,3080301.xlsx
+2011,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,11,accidentes,,,,,1082984,94,3080301.xlsx
+2012,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,5,accidentes,,,,,1206751,94,3080301.xlsx
+2013,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,7,accidentes,,,,,1326833,94,3080301.xlsx
+2014,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,4,accidentes,,,,,1456428,94,3080301.xlsx
+2015,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,28,accidentes,,,,,1574552,94,3080301.xlsx
+2016,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,13,accidentes,,,,,1711003,94,3080301.xlsx
+2017,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,70,accidentes,,,,,1800354,94,3080301.xlsx
+2018,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,38,accidentes,,,,,1910127,94,3080301.xlsx
+2019,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,83,accidentes,,,,,2013400,94,3080301.xlsx
+2020,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,8,accidentes,,,,,2109117,94,3080301.xlsx
+2021,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,5,accidentes,,,,,2226662,94,3080301.xlsx
+2022,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,10,accidentes,,,,,2346392,94,3080301.xlsx
+2023,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,12,accidentes,,,,,2470622,94,3080301.xlsx
+2024,Pando,accidentes_registrados,"Embarrancamiento, deslizamiento y encunetamiento",detalle_clase_departamento,9,accidentes,,,,,2583283,94,3080301.xlsx
+2008,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,,,,,842857,95,3080301.xlsx
+2009,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,,,,,905870,95,3080301.xlsx
+2010,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,,,,,961228,95,3080301.xlsx
+2011,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,,,,,1082984,95,3080301.xlsx
+2012,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,3,accidentes,,,,,1206751,95,3080301.xlsx
+2013,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,0,accidentes,,,,,1326833,95,3080301.xlsx
+2014,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,,,,,1456428,95,3080301.xlsx
+2015,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,,,,,1574552,95,3080301.xlsx
+2016,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,6,accidentes,,,,,1711003,95,3080301.xlsx
+2017,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,9,accidentes,,,,,1800354,95,3080301.xlsx
+2018,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,10,accidentes,,,,,1910127,95,3080301.xlsx
+2019,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,2,accidentes,,,,,2013400,95,3080301.xlsx
+2020,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,8,accidentes,,,,,2109117,95,3080301.xlsx
+2021,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,17,accidentes,,,,,2226662,95,3080301.xlsx
+2022,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,10,accidentes,,,,,2346392,95,3080301.xlsx
+2023,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,11,accidentes,,,,,2470622,95,3080301.xlsx
+2024,Pando,accidentes_registrados,Otros hechos de tránsito,detalle_clase_departamento,21,accidentes,,,,,2583283,95,3080301.xlsx
